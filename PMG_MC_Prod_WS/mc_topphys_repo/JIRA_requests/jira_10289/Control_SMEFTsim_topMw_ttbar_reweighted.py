@@ -1,0 +1,192 @@
+# Adapted from https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/508xxx/508772/Common_SMEFTsim_topmW_topX_reweighted.py
+
+# TO USE THIS CONTROL FILE:
+# - create a separate JO for your process, e.g. mc.MGPy8_ttll_SMEFTsim_reweighted.py
+# - declare "selected_operators":
+#    A list of SMEFTsim operators that is a subset of the keys of the "eft_dict" below
+#
+# - declare "combinaton_strategy":
+#    A string to determine the combination strategy for activating two operators simultaneously. Available options are:
+#    * 'all': for every possible pair of WCs from "selected_operators", take two values from their value ranges and form four reweighting points. Note that in case the number of selected WCs is large (>20), this would result in a large number of weights (>1000) in the reweighted sample
+#    * 'first20': same as 'all' except only the first 20 operators in the list are considered for the combination to avoid going beyond 1000 weights
+#    * 'first30_2rwpoints': similar to 'all' but only the first 30 operators in the list are included for the combination, and for each pair only two reweighting points are assigned instead of four.
+#    * 'customize': to use this strategy, another list 'selected_operators_comb' has to be defined. The combination will only use the operators in the 'selected_operators_comb', and for each pair four reweighting points are assigned.
+#
+# - declare "process_definition":
+#    A string that will be appended to "process" below and MUST contain at least the relevant MG generate command
+#
+# - declare "safety_factor":
+#    A float as a scale factor to determine the actual number of events to generate. Without any filter, safety_factor = 1.1 is a good choice. With an event filter, set safety_factor to at least 1/filter_efficiency
+#
+# - declare "fixed_scale":
+#    A float to fix muR=muF (because MG doesn't run the WCs). Recommended: = sum(masses)_{final state particles}
+#
+# - declare "gridpack":
+#    A bool indicating whether generation (and possibly reweighting) is to be run from a gridpack
+#
+# - declare "evgenConfig.description":
+#    A sufficiently descriptive string for the sample metadata, e.g. 'SMEFTsim 3.0 tt+ll, top model, inclusive, reweighted, EFT vertices, no propagator correction'
+#
+# - include this file, using the appropriate relative path
+
+from MadGraphControl.MadGraphUtils import *
+from MCJobOptionUtils.JOsupport import get_physics_short
+
+import shutil
+
+# general parameters
+nevents     = runArgs.maxEvents if runArgs.maxEvents>0 else evgenConfig.nEventsPerJob
+nevents    *= safety_factor
+mllcut      = 5
+lhe_version = 3
+
+# process definition
+model = "SMEFTsim_top_MwScheme_UFO-massless_topX"
+if "_prop" in get_physics_short():
+    model = "SMEFTsim_top_MwScheme_PropCorr_UFO-massless_topX"
+
+process = '''
+import model ''' + model + '''
+define p = g u c d s b u~ c~ d~ s~ b~
+define j = g u c d s b u~ c~ d~ s~ b~
+define w = w+ w-
+define l+ = e+ mu+ ta+
+define l- = e- mu- ta-
+define wdec = l+ l- vl vl~ j
+''' + process_definition + '''
+output -f
+'''
+process_dir = new_process(process)
+
+# run card settings
+settings = {
+    'nevents'               : nevents,
+    'maxjetflavor'          : 5,
+    'pdlabel'               : 'lhapdf',
+    'lhaid'                 : 262000,
+    'use_syst'              : 'False',
+    'ptj'                   : '0.0',
+    'ptl'                   : '0.0',
+    'etaj'                  : '-1.0',
+    'etal'                  : '-1.0',
+    'drjj'                  : '0.0',
+    'drll'                  : '0.0',
+    'drjl'                  : '0.0',
+    'mmll'                  : mllcut,
+    'dynamical_scale_choice': '0',
+    'fixed_ren_scale'       : 'True',
+    'fixed_fac_scale'       : 'True',
+    'scale'                 : fixed_scale,
+    'dsqrt_q2fact1'         : fixed_scale,
+    'dsqrt_q2fact2'         : fixed_scale,
+}
+
+modify_run_card(process_dir=process_dir,
+                runArgs=runArgs,
+                settings=settings)
+
+# param card settings
+
+# SM param card settings
+params = dict()
+params['mass'] = dict()
+params['mass']['6'] = '1.725000e+02'
+params['mass']['23'] = '9.118760e+01'
+params['mass']['24'] = '8.039900e+01'
+params['mass']['25'] = '1.250000e+02'
+params['yukawa'] = dict()
+params['yukawa']['6'] = '1.725000e+02'
+params['DECAY'] = dict()
+params['DECAY']['23'] = 'DECAY  23   2.495200e+00'
+params['DECAY']['24'] = '''DECAY  24   2.085000e+00
+   3.377000e-01   2   -1   2
+   3.377000e-01   2   -3   4
+   1.082000e-01   2  -11  12
+   1.082000e-01   2  -13  14
+   1.082000e-01   2  -15  16'''
+params['DECAY']['25'] = 'DECAY  25   6.382339e-03'
+
+modify_param_card(process_dir=process_dir,params=params)
+
+# EFT param card settings
+params = dict() 
+params['SMEFTcutoff'] = dict()
+params['SMEFTcutoff']['1'] = '1.000000e+03'
+modify_param_card(process_dir=process_dir,params=params)
+
+eft_dict={'cG': ('SMEFT', 1, [-0.5, -0.3, 0.3, 0.5]), 'ctGRe': ('SMEFT', 15, [-0.8, -0.5, -0.2, 0.2]), 'ctWRe': ('SMEFT', 17, [-1.1, -0.7, 0.7, 1.1]), 'ctBRe': ('SMEFT', 19, [-0.9, -0.3, 0.3, 0.9]), 'cbWRe': ('SMEFT', 23, [-4.0, -1.0, 1.0, 4.0]), 'cHQ1': ('SMEFT', 27, [-5, -1, 1, 5]), 'cHQ3': ('SMEFT', 29, [-5, -1, 1, 5]), 'cHt': ('SMEFT', 31, [-5, -1, 1, 5]), 'cHtbRe': ('SMEFT', 35, [-5, -1, 1, 5]), 'cQj11': ('SMEFT', 40, [-0.5, -0.3, 0.3, 0.5]), 'cQj18': ('SMEFT', 41, [-1.3, -0.9, 0.3, 0.7]), 'cQj31': ('SMEFT', 42, [-0.5, -0.4, 0.3, 0.5]), 'cQj38': ('SMEFT', 43, [-1, -0.4, 0.5, 1.2]), 'cQQ1': ('SMEFT', 44, [-1.4, -1, 0.4, 0.9]), 'cQQ8': ('SMEFT', 45, [-1.4, -1, 0.4, 0.9]), 'ctu1': ('SMEFT', 49, [-0.5, -0.2, 0.1, 0.4]), 'ctu8': ('SMEFT', 50, [-1.5, -0.8, 0.3, 0.8]), 'ctd1': ('SMEFT', 58, [-0.6, -0.3, 0.3, 0.6]), 'ctd8': ('SMEFT', 62, [-2.0, -1, 0.6, 1.2]), 'cQu1': ('SMEFT', 67, [-0.7, -0.3, 0.1, 0.3]), 'cQu8': ('SMEFT', 69, [-1.9, -1.5, -0.1, 0.4]), 'ctj1': ('SMEFT', 70, [-0.4, -0.2, 0.2, 0.4]), 'ctj8': ('SMEFT', 71, [-1.4, -1, -0.5, 0.5]), 'cQt1': ('SMEFT', 72, [-1.4, -1, 0.4, 0.9]), 'cQt8': ('SMEFT', 73, [-1.4, -1, 0.4, 0.9]), 'cQd1': ('SMEFT', 76, [-0.7, -0.3, 0.2, 0.6]), 'cQd8': ('SMEFT', 77, [-2.5, -1, 0.4, 1.3]), 'cQl111': ('SMEFT', 133, [-5, -1, 1, 5]), 'cQl122': ('SMEFT', 134, [-5, -1, 1, 5]), 'cQl133': ('SMEFT', 135, [-5, -3, 3, 5]), 'cQl311': ('SMEFT', 136, [-5, -1, 1, 5]), 'cQl322': ('SMEFT', 137, [-1.1, -0.6, 0.6, 1.1]), 'cQl333': ('SMEFT', 138, [-5, -1, 1, 3, 5]), 'cte11': ('SMEFT', 148, [-2.4, -1, 1, 3]), 'cte22': ('SMEFT', 149, [-3, -1, 1, 5]), 'cte33': ('SMEFT', 150, [-5, -1, 1, 5]), 'cQe11': ('SMEFT', 160, [-2.4, -1, 1, 3]), 'cQe22': ('SMEFT', 161, [-3, -1, 1, 5]), 'cQe33': ('SMEFT', 162, [-5, -1, 1, 5]), 'ctl11': ('SMEFT', 166, [-2.4, -1, 1, 3]), 'ctl22': ('SMEFT', 167, [-3, -1, 1, 5]), 'ctl33': ('SMEFT', 168, [-5, -1, 1, 5]), 'ctGIm': ('SMEFTcpv', 8, [-1.5, -0.7, 0.7, 1.5]), 'ctWIm': ('SMEFTcpv', 10, [-1.4, -0.8, 0.6, 1.2]), 'ctBIm': ('SMEFTcpv', 12, [-1.8, -0.6, 0.6, 1.8]), 'cbWIm': ('SMEFTcpv', 16, [-4.0, -1.0, 1.0, 4.0]), 'cHtbIm': ('SMEFTcpv', 24, [-5, -1, 1, 5])}
+
+# convert operator values to text format
+def value_to_string(value):
+    if value > 0:
+        string = "p"
+    else:
+        string = "m"
+    string += "{:.1f}".format(abs(value)).replace(".","p")
+    return string
+
+# define reweighting points
+reweight_commands = "change rwgt_dir rwgt\n"
+reweight_commands += "change helicity False\n"
+for operator in selected_operators:
+    block = eft_dict[operator][0]
+    idnumber = eft_dict[operator][1]
+    for value in eft_dict[operator][2]:
+        reweight_commands += "launch --rwgt_info=" + operator + "_" + value_to_string(value) + "\n"
+        reweight_commands += "set "+ block + " " +str(idnumber) + " " + str(value) + "\n"
+
+# Activate two operators simultaneously
+operators_for_combination = selected_operators # default 'all'
+if combinaton_strategy == 'first20':
+    iend = min(20, len(selected_operators))
+    operators_for_combination = selected_operators[:iend]
+elif combinaton_strategy == 'first30_2rwpoints':
+    iend = min(30, len(selected_operators))
+    operators_for_combination = selected_operators[:iend]
+elif combinaton_strategy == 'customize':
+    operators_for_combination = selected_operators_comb
+
+for i,operator1 in enumerate(operators_for_combination):
+    block1, idnumber1, valrange1 = eft_dict[operator1]
+    for operator2 in operators_for_combination[i+1:]:
+        block2, idnumber2, valrange2 = eft_dict[operator2]
+
+        if combinaton_strategy in ['first30_2rwpoints']:
+            # Two reweighting points for each pair of WCs
+            for value1, value2 in zip(valrange1[1:3], valrange2[1:3]):
+                reweight_commands += "launch --rwgt_info=" + operator1 + "_" + value_to_string(value1) + "_" + operator2 + "_" + value_to_string(value2) + "\n"
+                reweight_commands += "set "+ block1 + " " + str(idnumber1) + " " + str(value1) + "\n"
+                reweight_commands += "set "+ block2 + " " + str(idnumber2) + " " + str(value2) + "\n"
+        else:
+            # Four reweighting points for each pair of WCs
+            for value1 in valrange1[1:3]: # the middle two in the value list
+                for value2 in valrange2[1:3]: # the middle two in the value list
+                    reweight_commands += "launch --rwgt_info=" + operator1 + "_" + value_to_string(value1) + "_" + operator2 + "_" + value_to_string(value2) + "\n"
+                    reweight_commands += "set "+ block1 + " " + str(idnumber1) + " " + str(value1) + "\n"
+                    reweight_commands += "set "+ block2 + " " + str(idnumber2) + " " + str(value2) + "\n"
+
+# write to reweight card
+reweight_card   = process_dir+'/Cards/reweight_card.dat'
+reweight_card_f = open(reweight_card,'w')
+reweight_card_f.write(reweight_commands)
+reweight_card_f.close()
+
+print_cards()
+
+generate(process_dir=process_dir,
+         grid_pack=gridpack,
+         gridpack_compile=False,
+         required_accuracy=0.001,
+         runArgs=runArgs)
+
+outputDS = arrange_output(process_dir=process_dir,
+                          runArgs=runArgs,
+                          saveProcDir=True,
+                          lhe_version=lhe_version)
+
+evgenConfig.contact          = ['zhengcheng.tao@cern.ch']
+evgenConfig.generators       = ['MadGraph','EvtGen','Pythia8']
+
+check_reset_proc_number(opts)
+include("Pythia8_i/Pythia8_A14_NNPDF23LO_EvtGen_Common.py")
+include("Pythia8_i/Pythia8_MadGraph.py")
