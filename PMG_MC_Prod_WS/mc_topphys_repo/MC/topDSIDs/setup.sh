@@ -1,0 +1,2 @@
+setupATLAS
+lsetup git
