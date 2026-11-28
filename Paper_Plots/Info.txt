@@ -1,0 +1,30 @@
+Running the routine Rivet_tty_TOPQ_18_24.cc
+
+# Setup used for validation
+
+    setupATLAS -c centos7
+    asetup 21.6.100,AthGeneration
+    source setupRivet.sh
+
+
+# Validation plots
+
+    MC used to produce Rivet_tty_TOPQ_18_24_val.yoda:
+
+        mc16_13TeV.504554.aMCPy8EG_tty_yprod.merge.EVNT.e8261_e7400
+    
+    Cross-section: 1.5738428 pb
+
+    Validation plots are summarised in file validation_plots_tty-production_all.pdf, produced with AthGeneration 23.6.23.
+
+
+# Details about the paper (HEPData not yet public)
+Reference plots in file: ttgamma-PROD-abs-norm-pred-yoda-from-hepdata_val.yoda
+
+https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/TOPQ-2018-24/
+
+Title: Measurements of inclusive and differential cross-sections of $t\bar{t}\gamma$ production in $pp$ collisions at $\sqrt{s}=13$ TeV with the ATLAS detector
+
+Inclusive and differential cross-sections are measured at particle level for the associated production of a top quark pair and a photon ($t\bar{t}\gamma$). The analysis is performed using an integrated luminosity of 140 fb$^{-1}$ of proton-proton collisions at a centre-of-mass energy of 13 TeV collected by the ATLAS detector. The measurements are performed in the single-lepton and dilepton top quark pair decay channels focusing on $t\bar{t}\gamma$ topologies where the photon is radiated from an initial-state parton or one of the top quarks. The absolute and normalised differential cross-sections are measured for several variables characterising the photon, lepton and jet  kinematics as well as the angular separation between those objects. 
+
+

@@ -1,0 +1,78 @@
+4c4
+< mode=2
+---
+> mode=0
+14a15
+> 
+16d16
+< ttgamma = [410395]
+19c19,24
+< if DSID == 410395:
+---
+> if DSID == 410394:
+>     mgproc="""generate p p > t t~ > uc ds~ b ds uc~ b~ a QCD=2 QED=6"""
+>     name='ttgamma_allhadronic'
+>     keyword=['SM','top', 'ttV', 'photon', 'jets', 'allHadronic']
+> 
+> elif DSID == 410389:
+24c29
+<     keyword=['SM','top', 'ttV', 'photon', 'lepton']
+---
+>     keyword=['SM','top', 'ttV', 'photon', 'lepton','jets']
+26c31
+< else: 
+---
+> else:
+51c56
+< else: 
+---
+> else:
+81c86,88
+< build_run_card(run_card_old=get_default_runcard(proc_dir=process_dir),run_card_new='run_card.dat', nevts=nevents,rand_seed=runArgs.randomSeed,beamEnergy=beamEnergy,xqcut=0., extras=extras)
+---
+> build_run_card(run_card_old=get_default_runcard(proc_dir=process_dir),run_card_new='run_card.dat',
+>                nevts=nevents,rand_seed=runArgs.randomSeed,beamEnergy=beamEnergy,xqcut=0.,
+>                 extras=extras)
+95,100c102,103
+< #--------------------------------------------------------------
+< # EVGEN Configuration
+< #--------------------------------------------------------------
+< evgenConfig.generators += ["MadGraph", "Herwig7", "EvtGen"]
+< evgenConfig.tune        = "MMHT2014"
+< evgenConfig.description = 'MadGraph+Herwig704_ttgamma_nonallhadronic parton showering systematics'
+---
+> ##shower
+> evgenConfig.description = 'MadGraph_'+str(name)
+102c105
+< evgenConfig.contact = [ 'yichen.li@cern.de','amartya.rej@cern.ch' ]
+---
+> evgenConfig.contact = ["mazoza.ghneimat@cern.ch","Shu.Li@cern.ch","atlas-generators-madgraphcontrol@cern.ch"]
+104,128c107,108
+< # Striping PDF and scale factor weights
+< include("Herwig7_i/Herwig7_701_StripWeights.py")
+< 
+< #--------------------------------------------------------------
+< # Herwig7 (H7UE) showering
+< #--------------------------------------------------------------
+< # initialize Herwig7 generator configuration for showering of LHE files
+< include("Herwig7_i/Herwig7_LHEF.py")
+< 
+< # configure Herwig7
+< Herwig7Config.me_pdf_commands(order="NLO", name="NNPDF30_nlo_as_0118")
+< Herwig7Config.tune_commands()
+< Herwig7Config.lhef_mg5amc_commands(lhe_filename=runArgs.inputGeneratorFile, me_pdf_order="NLO")
+< 
+< # add EvtGen
+< include("Herwig7_i/Herwig7_EvtGen.py")
+< 
+< Herwig7Config.add_commands("""
+< set /Herwig/Shower/LtoLGammaSudakov:pTmin 0.000001
+< set /Herwig/Shower/QtoGammaQSudakov:Alpha /Herwig/Shower/AlphaQED 
+< """)
+< 
+< # run Herwig7
+< Herwig7Config.run()
+< 
+---
+> include("Pythia8_i/Pythia8_A14_NNPDF23LO_EvtGen_Common.py")
+> include("Pythia8_i/Pythia8_MadGraph.py")

@@ -1,0 +1,341 @@
+{
+    "channels": [
+        {
+            "name": "BDT_Output70_pcbt",
+            "samples": [
+                {
+                    "data": [
+                        11.733146078646541,
+                        20.229053767782055,
+                        28.54972231042009
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.049308108726158525,
+                                0.06470216331233747,
+                                0.07667188032472506
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "SigXsecOverSM",
+                            "type": "normfactor"
+                        }
+                    ],
+                    "name": "ttyy1.1"
+                },
+                {
+                    "data": [
+                        1.2447380554602794,
+                        2.098042501922391,
+                        2.1654553820762033
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.1501950227994793,
+                                0.20870568913042897,
+                                0.20395131262274183
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Hfakes_tty_dec3.1"
+                },
+                {
+                    "data": [
+                        0.04820429607437317,
+                        0.05019550714427155,
+                        0.049158822829223105
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.0035617938903079877,
+                                0.003739435901419708,
+                                0.003534741307162623
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Hfakes_ttyy_3.1"
+                },
+                {
+                    "data": [
+                        2.729135730453441,
+                        2.3897739060741534,
+                        2.4283102353548185
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.4808168514204679,
+                                0.5063487503123761,
+                                0.4561121538756269
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Hfakes3.1"
+                },
+                {
+                    "data": [
+                        0.49670718821060206,
+                        0.13253380451686894,
+                        0.010270047857278192
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.2935951828903557,
+                                0.14564008238523707,
+                                0.006164013440140599
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Combinedfakes1.1"
+                },
+                {
+                    "data": [
+                        0.2466292916550858,
+                        0.3353647148501828,
+                        9.999982817751516e-07
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.24581125656887862,
+                                0.23846735618020606,
+                                0.23846735618020606
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Combinedfakes2.1"
+                },
+                {
+                    "data": [
+                        0.23373008788114544,
+                        0.15597252936553074,
+                        0.06501866947256317
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.007419898888692762,
+                                0.0062161340555043545,
+                                0.003975622789794413
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Efakes_ttyy_3.1"
+                },
+                {
+                    "data": [
+                        4.045498998356932,
+                        3.319988766338526,
+                        1.9341383653530304
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.25728042256789363,
+                                0.24098487681138997,
+                                0.18020611975028902
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Efakes_tty_dec3.1"
+                },
+                {
+                    "data": [
+                        7.98762939216512,
+                        3.390083038264065,
+                        1.978526806382402
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.8919982049179332,
+                                0.5265623890853955,
+                                0.39104944263300057
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Efakes3.1"
+                },
+                {
+                    "data": [
+                        0.31755326896438013,
+                        0.46347507352368195,
+                        0.4264702031417244
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.1516995942903258,
+                                0.14217455074324603,
+                                0.12560999987496688
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.07,
+                                "lo": 0.93
+                            },
+                            "name": "tty_prod_XsecNorm",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "Other_Prompt_tty_Prod1.1"
+                },
+                {
+                    "data": [
+                        0.29338771272896913,
+                        0.32637923976411637,
+                        0.5378138592605607
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.06645777012122518,
+                                0.0675398408137583,
+                                0.08715691887929937
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        }
+                    ],
+                    "name": "Other_Prompt_tty_dec1.1"
+                },
+                {
+                    "data": [
+                        4.555954615656022,
+                        5.675718134753223,
+                        4.96290129460984
+                    ],
+                    "modifiers": [
+                        {
+                            "data": null,
+                            "name": "lumi",
+                            "type": "lumi"
+                        },
+                        {
+                            "data": [
+                                0.5225416972353321,
+                                0.551464738438889,
+                                0.35483034888153847
+                            ],
+                            "name": "staterror_BDT_Output70_pcbt",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.00148,
+                                "lo": 0.998517
+                            },
+                            "name": "ttbar_XsecNorm",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi_data": [
+                                    4.565748960644292,
+                                    5.673270846573354,
+                                    4.9555542378014374
+                                ],
+                                "lo_data": [
+                                    4.546131181579416,
+                                    5.678172691349931,
+                                    4.970270172089739
+                                ]
+                            },
+                            "name": "ttbar_XsecNorm",
+                            "type": "histosys"
+                        }
+                    ],
+                    "name": "Other_Prompt_1.1"
+                }
+            ]
+        }
+    ],
+    "data": {
+        "BDT_Output70_pcbt": [
+            122.0,
+            112.0,
+            100
+        ]
+    }
+}
