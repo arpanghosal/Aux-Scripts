@@ -1,0 +1,65 @@
+********************mc16a********************
+We would like to request a ttbar validation sample for the new shower splitting kernel variations in PP8. We'd like to have this (fast) simulated so that comparisons can also be made at reco level. The production is requested with 22.6.23, for a total of 10M events. This is an mc16a request, for which we are requesting priority 2. Mc16d and mc16e will be requested soon.
+
+Details:
+
+950502, PhPy8EG_showervars_ttbar_nonallhad_valid, 2.60M, EVGEN+FastSim
+
+Input files:
+
+950502:  mc15_13TeV.410450.Powheg_ttbar_hdamp258p75_LHE.evgen.TXT.e6078 
+
+Handshake: The top conveners signed-off on this request
+
+DSID(s): 950502
+Events: 2.60M events
+Priority: 2
+Details: mc16a, AthGeneration-22.6.23, EVGEN+FastSim, use input TXT
+JIRA: https://its.cern.ch/jira/browse/ATLMCPROD-10504
+Spreadsheet: https://docs.google.com/spreadsheets/d/1eWmtU5mUqIkbYibRnkZGBIjmws_xMyayKrvXwu51aTI
+
+********************mc16d********************
+We would like to request a ttbar validation sample for the new shower splitting kernel variations in PP8. We'd like to have this (fast) simulated so that comparisons can also be made at reco level. The production is requested with 22.6.23, for a total of 10M events. This is an mc16d request, for which we are requesting priority 2. Mc16e will be requested soon.
+
+mc16a was requested here: 
+
+Details:
+
+950502, PhPy8EG_showervars_ttbar_nonallhad_valid, 3.20M, EVGEN+FastSim
+
+Input files:
+
+950502:  mc15_13TeV.410450.Powheg_ttbar_hdamp258p75_LHE.evgen.TXT.e6078 
+
+Handshake: The top conveners signed-off on this request
+
+DSID(s): 950502
+Events: 3.20M events
+Priority: 2
+Details: mc16d, AthGeneration-22.6.23, EVGEN+FastSim, use input TXT
+JIRA: https://its.cern.ch/jira/browse/ATLMCPROD-10504
+Spreadsheet: https://docs.google.com/spreadsheets/d/1-1A4L9mRASd9zr3F5uhNjIqVnJFXfvQyNzXZSMzmE5Y
+
+********************mc16e********************
+We would like to request a ttbar validation sample for the new shower splitting kernel variations in PP8. We'd like to have this (fast) simulated so that comparisons can also be made at reco level. The production is requested with 22.6.23, for a total of 10M events. This is an mc16e request, for which we are requesting priority 2. 
+
+mc16a was requested here: 
+mc16d was requested here: 
+
+Details:
+
+950502, PhPy8EG_showervars_ttbar_nonallhad_valid, 4.20M, EVGEN+FastSim
+
+Input files:
+
+950502:  mc15_13TeV.410450.Powheg_ttbar_hdamp258p75_LHE.evgen.TXT.e6078 
+
+Handshake: The top conveners signed-off on this request
+
+DSID(s): 950502
+Events: 4.20M events
+Priority: 2
+Details: mc16e, AthGeneration-22.6.23, EVGEN+FastSim, use input TXT
+JIRA: https://its.cern.ch/jira/browse/ATLMCPROD-10504
+Spreadsheet: https://docs.google.com/spreadsheets/d/1wvNsYpY0dlkQwX-b8MYJ6NuMLycCp2UZMgDzolOjLaM
+

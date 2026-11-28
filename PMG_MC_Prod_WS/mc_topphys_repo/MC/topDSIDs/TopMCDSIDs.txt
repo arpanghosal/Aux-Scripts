@@ -1,0 +1,90 @@
+%CERTIFY%
+---+!!<nop>%TOPIC%
+%TOC%     <!-- this line is optional -->
+%STARTINCLUDE%
+
+---+ Introduction
+
+This page is used as a booking system for Top group DSIDs for Run I: 110xxx and 117xxx, 192xxx and for Run II: 410xxx. The page reports whether a DSID has been assigned for use or whether it is free to use or even if it has been reserved by the Top MC contacts. The output shows the both the status for MC11 and MC12. Remember that if the DSID has been used for MC11 then the general practice is to only re-use that DSID in MC12 for the same sample (i.e. same generator and config). Exceptions are made when it is only the UE tune that has been updated to a newer version (e.g. P2011 -&gt; P12).
+
+---+ How the page is generated
+
+This page is generated automatically using a python script ([[https://svnweb.cern.ch/trac/atlasphys/browser/Physics/Top/Software/Production/TopMC12twiki/topDSIDs/generateTopDSIDtwiki.py][generateTopDSIDtwiki.py]]) which is in the [[https://svnweb.cern.ch/trac/atlasphys/browser/Physics/Top/Software/Production/TopMC12twiki/topDSIDs][TopMC12twiki repository]]. To generate the page you have to do:
+
+<pre>
+svn co svn+ssh://svn.cern.ch/reps/atlasphys/Physics/Top/Software/Production/TopMC12twiki/topDSIDs/ topDSIDs
+cd topDSIDs
+python generateTopDSIDtwiki.py
+</pre>
+
+A new text file will be generated (=TopMCDSIDs_twiki.txt=). This text file is then transfered automatically to the webserver. As simple as this!
+
+The only important manual intervention is to fill properly the files =reservedDSIDs_MC11.txt= and =reservedDSIDs_MC12.txt=. These files are used to know which DSIDs have been reserved by the Top MC contacts for productions which are on going. The structure of these files are very simple: ="DSID, comment"=. If there is an entry for a given DSID but its corresponding jobOptions exists, then this "reserved" entry will be ignored. 
+
+---++ Important note:
+" .. DSNs are not supposed to be re-used between MC campains and that
+any changes to a JO would require the allocation of a new DSN" The JO
+registration team.
+
+---+ Run II DSID 411xxx
+
+DSIDs for 411xxx block (MC15)
+
+xxxDSIDs411xxx
+
+---+ Run II DSID 412xxx
+
+DSIDs for 412xxx block (MC15)
+
+xxxDSIDs412xxx
+
+---+ Run II DSID 413xxx
+
+DSIDs for 413xxx block (MC15)
+
+xxxDSIDs413xxx
+
+---+ Run II DSID 414xxx
+
+DSIDs for 414xxx block (MC15)
+
+xxxDSIDs414xxx
+
+---+ Run II DSID 410xxx
+
+DSIDs for 410xxx block (MC15)
+
+xxxDSIDs410xxx
+
+
+---+ Run I DSIDs 110xxx
+
+DSIDs for 110xxx block (DSID: MC11, MC12)
+
+xxxDSIDs110xxx
+
+---+ Run I DSIDs 117xxx
+
+DSIDs for 117xxx block (DSID: MC11, MC12)
+
+xxxDSIDs117xxx
+
+---+ Run I DSIDs 192xxx
+
+DSIDs for 192xxx block (DSID: MC11, MC12)
+
+xxxDSIDs192xxx
+
+
+<!-- For significant updates to the topic, consider adding your 'signature' (beneath this editing box) -->
+*Major updates*:%BR%
+-- Main.CarlosEscobar - 17-Jun-2013
+
+<!-- Person responsible for the page: 
+Either leave as is - the creator's name will be inserted; 
+Or replace the complete REVINFO tag (including percentages symbols) with a name in the form Main.TwikiUsersName -->
+%RESPONSIBLE% %REVINFO{"$wikiusername" rev="1.1"}% %BR%
+<!-- Once this page has been reviewed, please add the name and the date e.g. Main.StephenHaywood - 31 Oct 2006 -->
+%REVIEW% *Never reviewed*
+
+%STOPINCLUDE%

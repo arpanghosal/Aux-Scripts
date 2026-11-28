@@ -1,0 +1,666 @@
+# =================================================================
+# DSIDs 110xxx
+# =================================================================
+110068, singletop t-ch (lept.) AcerMC with scale 60 GeV
+110069, singletop t-ch (lept.) AcerMC with scale 115 GeV
+117271, ttbar (all-nonhad) Powheg+Pythia sample with top width 0.1 GeV
+117272, ttbar (all-nonhad) Powheg+Pythia sample with top width 0.7 GeV
+117273, ttbar (all-nonhad) Powheg+Pythia sample with top width 3.0 GeV
+117274, ttbar (all-nonhad) Powheg+Pythia sample with top width 5.0 GeV
+110012, ttbar + Z + Np0 (excl.) with four lepton filter
+110013, ttbar + Z + Np1 (excl.) with four lepton filter
+110014, ttbar + Z + Np2 (incl.) with four lepton filter
+110015, Madgraph+Pythia W Color Octet
+110016, Madgraph+Pythia W Color Octet spare
+110017, Madgraph+Pythia W Color Octet spare
+110018, Madgraph+Pythia W Color Octet spare
+110019, Madgraph+Pythia W Color Octet spare     
+110035,	tt Herwig++ nonallhad scale up
+110036, tt Herwig++ nonallhad scale down
+110037,	tt Pythia8 nonallhad scale up
+110038,	tt Pythia8 nonallhad scale down
+110039, singletop t-ch AcerMC+Herwig with CTEQ6L1
+110040, singletop s-ch (lept.) with fac_scale=2, ren_scale=2
+110041, singletop s-ch (lept.) with fac_scale=2,ren_scale=1
+110042, singletop s-ch (lept.) with fac_scale=1,ren_scale=2
+110043, singletop s-ch (lept.) with fac_scale=0.5,ren_scale=1
+110044, singletop s-ch (lept.) with fac_scale=1,ren_scale=0.5
+110045, singletop s-ch (lept.) with fac_scale=0.5,ren_scale=0.5
+110046, singletop Wt-ch (incl.) DR with fac_scale=2, ren_scale=2
+110047, singletop Wt-ch (incl.) DR with fac_scale=2,ren_scale=1
+110048, singletop Wt-ch (incl.) DR with fac_scale=1,ren_scale=2
+110049, singletop Wt-ch (incl.) DR with fac_scale=0.5,ren_scale=1
+110050, singletop Wt-ch (incl.) DR with fac_scale=1,ren_scale=0.5
+110051, singletop Wt-ch (incl.) DR with fac_scale=0.5,ren_scale=0.5
+110052, singletop t-ch (lept.) with scale variations
+110053, singletop t-ch (lept.) with scale variations
+110054, singletop t-ch (lept.) with scale variations
+110055, singletop t-ch (lept.) with scale variations
+110056, singletop t-ch (lept.) with scale variations
+110057, singletop t-ch (lept.) with scale variations
+110058, singletop t-ch (lept.) with scale variations
+110059, singletop t-ch (lept.) with scale variations
+110060, singletop t-ch (lept.) with scale variations
+110061, singletop t-ch (lept.) with scale variations
+110062, singletop t-ch (lept.) with scale variations
+110063, singletop t-ch (lept.) with scale variations
+110064, singletop t-ch (lept.) with scale variations
+110065, singletop t-ch (lept.) with scale variations
+110066, singletop t-ch (lept.) with scale variations
+110067, singletop t-ch (lept.) with scale variations
+110070, !Powheg+Pythia P2012 t-channel single top (2->3) (top) 
+110071, !Powheg+Pythia P2012 t-channel single top (2->3) (antitop) 
+110072, !Powheg+Pythia P2012mpiHi t-channel single top (2->3) (top) 
+110073, !Powheg+Pythia P2012mpiHi t-channel single top (2->3) (antitop) 
+110074, !Powheg+Pythia P2012loCR t-channel single top (2->3) (top) 
+110075, !Powheg+Pythia P2012loCR t-channel single top (2->3) (antitop) 
+110076, !aMC@NLO + fHerwig ttbar inclusive
+110077, !aMC@NLO + fHerwig ttbar allhad
+110078, !aMC@NLO + fHerwig ttbar noallhad
+110079, !aMC@NLO + fHerwig ttbar single lepton
+110080, !aMC@NLO + fHerwig ttbar dilepton
+110081, !aMC@NLO + Herwig++ ttbar inclusive
+110082, !aMC@NLO + Herwig++ ttbar allhad
+110083, !aMC@NLO + Herwig++ ttbar noallhad
+110084, !aMC@NLO + Herwig++ ttbar single lepton
+110085, !aMC@NLO + Herwig++ ttbar dilepton
+110086, !Powheg+Herwig t-channel single top (2->3) (top)
+110087, !Powheg+Herwig t-channel single top (2->3) (antitop)
+110088, !Powheg+Herwig++ t-channel single top (2->3) (top)
+110089, !Powheg+Herwig++ t-channel single top (2->3) (antitop)
+110092, !Powheg+Pythia8 t-channel single top (2->3) (top)
+110093, !Powheg+Pythia8 t-channel single top (2->3) (antitop)
+110094, !aMC@NLO + Pythia6 t-channel single top (2->3)
+110096, !aMC@NLO + Pythia8 t-channel single top (2->3)
+110120, !aMC@NLO + Jimmy s-channel single top
+110121, !aMC@NLO + fHerwig t-channel single top
+110122, !aMC@NLO + Herwig++ t-channel single top
+110180, Monotop (new models)
+110181, Monotop (new models)
+110182, Monotop (new models)
+110183, Monotop (new models)
+110184, Monotop (new models)
+110185, Monotop (new models)
+110186, Monotop (new models)
+110187, Monotop (new models)
+110188, Monotop (new models)
+110189, Monotop (new models)
+110190, Monotop (new models)
+110191, Monotop (new models)
+110192, Monotop (new models)
+110193, Monotop (new models)
+110194, Monotop (new models)
+110195, Monotop (new models)
+110196, Monotop (new models)
+110197, Monotop (new models)
+110203, dilepton 8TeV Powheg+Pythia, no photos, no tauola
+110205, dilepton 8TeV Powheg+Pythia+EvtGen, no photos, no tauola
+110210, Thorsten ttbar Powheg + C++ generators 
+110211, Thorsten ttbar Powheg + C++ generators 
+110212, Thorsten ttbar Powheg + C++ generators 
+110213, Thorsten ttbar Powheg + C++ generators a
+110268,	singletop t-ch (lept.) Powheg+PythiaP2011C (top) with m_t = 165.0 GeV
+110269,	singletop t-ch (lept.) Powheg+PythiaP2011C (antitop) with m_t = 165.0 GeV
+110270,	singletop t-ch (lept.) Powheg+PythiaP2011C (top) with m_t = 167.5 GeV
+110271,	singletop t-ch (lept.) Powheg+PythiaP2011C (antitop) with m_t = 167.5 GeV
+110272,	singletop t-ch (lept.) Powheg+PythiaP2011C (top) with m_t = 170.0 GeV
+110273,	singletop t-ch (lept.) Powheg+PythiaP2011C (antitop) with m_t = 170.0 GeV
+110274,	singletop t-ch (lept.) Powheg+PythiaP2011C (top) with m_t = 175.0 GeV
+110275,	singletop t-ch (lept.) Powheg+PythiaP2011C (antitop) with m_t = 175.0 GeV
+110276,	singletop t-ch (lept.) Powheg+PythiaP2011C (top) with m_t = 177.5 GeV
+110277,	singletop t-ch (lept.) Powheg+PythiaP2011C (antitop) with m_t = 177.5 GeV
+110278,	singletop t-ch (lept.) Powheg+PythiaP2011C (top) with m_t = 180.0 GeV
+110279,	singletop t-ch (lept.) Powheg+PythiaP2011C (antitop) with m_t = 180.0 GeV
+110302, s-channel (lept.) Powheg+Pythia with P2012 tune
+110303, s-channel (lept.) Powheg+Pythia with P2012mpiHi tune
+110304, s-channel (lept.) Powheg+Pythia with P2012loCR tune
+110305, Wt-channel (incl.) DR Powheg+Pythia with P2012 tune
+110306, Wt-channel (incl.) DR Powheg+Pythia with P2012mpiHi tune
+110307, Wt-channel (incl.) DR Powheg+Pythia with P2012loCR tune
+110340, ttbar Powheg+Pythia ttbar noallhad production with hdamp
+110341, ttbar Powheg+Pythia ttbar noallhad production with hdamp
+110342, ttbar Powheg+Pythia ttbar noallhad production with hdamp
+110343, ttbar Powheg+Pythia ttbar noallhad production with hdamp
+110354, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110355, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110356, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110357, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110358, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110359, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110361, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110362, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110363, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110364, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110365, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110366, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110367, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110368, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110369, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110370, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110371, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110372, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110373, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110374, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110375, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110390, Powheg-OTF all-had slice mttbar 1100-1300, hdamp, CT10
+110391,	Powheg-OTF	all-had	slice mttbar 1300-1500,	hdamp, CT10
+110392,	Powheg-OTF	all-had	slice mttbar 1500-1700,	hdamp, CT10
+110393,	Powheg-OTF	all-had	slice mttbar 1700-2000,	hdamp, CT10
+110394,	Powheg-OTF	all-had	slice mttbar 2000,	hdamp, CT10
+110395,	Powheg-OTF	non all-had slice mttbar 1100-1300,	hdamp, CT10
+110396,	Powheg-OTF	non all-had slice mttbar 1300-1500,	hdamp, CT10
+110397,	Powheg-OTF	non all-had slice mttbar 1500-1700,	hdamp, CT10
+110398,	Powheg-OTF	non all-had slice mttbar 1700-2000,	hdamp, CT10
+110399,	Powheg-OTF	non all-had slice mttbar 2000+,	hdamp, CT10
+110403, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110404, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110405, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110406, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110407, Powheg-OTF: hdamp=mtop,mu=2
+110408, Powheg-OTF: hdamp=2mtop,mu=0.5
+110409, Powheg-OTF: hdamp=mtop, dilepton
+110411, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110412, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110413, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110414, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110415, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110416, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110417, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110418, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110419, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110420, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110421, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110422, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110423, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110424, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110425, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110451, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110452, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110453, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110454, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110455, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110456, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110457, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110458, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110459, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110460, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110461, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110462, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110463, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110464, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110465, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110466, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110467, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110468, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110469, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110470, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110471, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110472, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110473, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110474, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110475, Powheg-OTF: 25 DSIDs per final state allhad,nonallhda,dilepton
+110491, aMCatNLO: t+Z
+110492, aMCatNLO: t+Z
+110502, st_tchan_lept_VG_1165_0_0_018_bothVtx_CTEQ6L1
+110503, st_tchan_lept_VG_1065_0_0_007_bothVtx_CTEQ6L1
+110504, st_tchan_lept_VG_0925_0_0_N0075_bothVtx_CTEQ6L1
+110505, st_tchan_lept_VG_0867_0_0_N01312_bothVtx_CTEQ6L1
+110506, st_tchan_lept_VG_07258_0_0_N02603_bothVtx_CTEQ6L1
+110507, st_tchan_lept_VG_0866_050_0_0_bothVtx_CTEQ6L1
+110508, st_tchan_lept_VG_0968_025_0_0_bothVtx_CTEQ6L1
+110509, single top anom coupling  
+110510, single top anom	coupling
+110511, single top anom	coupling
+110512, single top anom	coupling
+110594, tHQ production
+110595, FCNC hadronic mode (ttbar -> bWqZ (W->jj, Z->ll))
+110596, FCNC hadronic mode (ttbar -> bWqZ (W->jj, Z->ll)) - diff mt
+110597, FCNC hadronic mode (ttbar -> bWqZ (W->jj, Z->ll)) - diff mt
+110598, FCNC hadronic mode (ttbar -> bWqZ (W->jj, Z->ll)) - !LessPS
+110599, FCNC hadronic mode (ttbar -> bWqZ (W->jj, Z->ll)) - !MorePS
+110606, ttbar Protos+Pythia P2011C
+110607, ttbar Protos+Pythia P2011C
+110669, H+ -> tb samples with 1200 !GeV
+110670, H+ -> tb samples with 1400 !GeV
+110671, H+ -> tb samples with 1600 !GeV
+110672, H+ -> tb samples with 1800 !GeV
+110673, H+ -> tb samples with 2000 !GeV
+110674, H+ -> tb samples with 200 !GeV
+110675, H+ -> tb samples with 400 !GeV
+110676, H+ -> tb samples with 600 !GeV
+110677, H+ -> tb samples with 800 !GeV
+110678, H+ -> tb samples with 1000 !GeV
+110679, W'&rarr;tb
+110680, W'&rarr;tb
+110681, W'&rarr;tb
+110682, W'&rarr;tb
+110683, W'&rarr;tb
+110684, W'&rarr;tb
+110685, W'&rarr;tb
+110686, W'&rarr;tb
+110687, W'&rarr;tb
+110688, W'&rarr;tb
+110689, W'&rarr;tb
+110690, W'&rarr;tb
+110691, W'&rarr;tb
+110692, W'&rarr;tb
+110693, W'&rarr;tb
+110694, W'&rarr;tb
+110695, W'&rarr;tb
+110696, W'&rarr;tb
+110697, W'&rarr;tb
+110698, W'&rarr;tb
+110699, W'&rarr;tb
+110700, W'&rarr;tb
+110703, FCNC ugt, MEtopPythia+Pythia, P2011C tune (still needed?)
+110704, FCNC cgt, MEtopPythia+Pythia, P2011C tune (still needed?)
+110705, FCNC ugt, morePS, MEtopPythia+Pythia, P2011C tune (still needed?)
+110706, FCNC ugt, lessPS, MEtopPythia+Pythia, P2011C tune (still needed?)
+110707, FCNC cgt, morePS, MEtopPythia+Pythia, P2011C tune (still needed?)
+110708, FCNC cgt, lessPS, MEtopPythia+Pythia, P2011C tune (still needed?)
+110713, FCNC ugt, MEtopPythia+Pythia, P2012 tune
+110714, FCNC cgt, MEtopPythia+Pythia, P2012 tune
+110715, FCNC ugt, radHi, MEtopPythia+Pythia, P2012 tune
+110716, FCNC ugt, radLo, MEtopPythia+Pythia, P2012 tune
+110717, FCNC cgt, radHi, MEtopPythia+Pythia, P2012 tune
+110718, FCNC cgt, radLo, MEtopPythia+Pythia, P2012 tune
+110732, W'&rarr;tb (right-handed) mW' = 1.75 TeV, coupling g'/g=2
+110733, W'&rarr;tb (right-handed) mW' = 2.00 TeV, coupling g'/g=2
+110734, W'&rarr;tb (right-handed) mW' = 2.00 TeV, coupling g'/g=3
+110735, W'&rarr;tb (right-handed) mW' = 2.25 TeV, coupling g'/g=2
+110736, W'&rarr;tb (right-handed) mW' = 2.25 TeV, coupling g'/g=3
+110737, W'&rarr;tb (right-handed) mW' = 2.50 TeV, coupling g'/g=4
+110738, W'&rarr;tb (right-handed) mW' = 2.75 TeV, coupling g'/g=4
+110739, W'&rarr;tb (right-handed) mW' = 2.75 TeV, coupling g'/g=5
+110740, W'&rarr;tb (right-handed) mW' = 3.00 TeV, coupling g'/g=5
+110741, W'&rarr;tb (left-handed) mW' = 1.75 TeV, coupling g'/g=2
+110742, W'&rarr;tb (left-handed) mW' = 2.00 TeV, coupling g'/g=2
+110743, W'&rarr;tb (left-handed) mW' = 2.00 TeV, coupling g'/g=3
+110744, W'&rarr;tb (left-handed) mW' = 2.25 TeV, coupling g'/g=2
+110745, W'&rarr;tb (left-handed) mW' = 2.25 TeV, coupling g'/g=3
+110746, W'&rarr;tb (left-handed) mW' = 2.50 TeV, coupling g'/g=4
+110747, W'&rarr;tb (left-handed) mW' = 2.75 TeV, coupling g'/g=4
+110748, W'&rarr;tb (left-handed) mW' = 2.75 TeV, coupling g'/g=5
+110749, W'&rarr;tb (left-handed) mW' = 3.00 TeV, coupling g'/g=5
+110750, W'&rarr;tb
+110751, W'&rarr;tb
+110752, W'&rarr;tb
+110753, W'&rarr;tb
+110765, W'&rarr;tb
+110766, W'&rarr;tb
+110767, W'&rarr;tb
+110768, W'&rarr;tb
+110769, W'&rarr;tb
+110770, W'&rarr;tb
+110771, W'&rarr;tb
+110772, W'&rarr;tb
+110773, W'&rarr;tb
+110774, W'&rarr;tb
+110775, W'&rarr;tb
+110776, W'&rarr;tb
+110777, W'&rarr;tb
+110778, W'&rarr;tb
+110779, W'&rarr;tb
+110780, W'&rarr;tb
+110781, W'&rarr;tb
+110782, W'&rarr;tb
+110783, W'&rarr;tb
+110784, W'&rarr;tb
+110785, W'&rarr;tb
+110786, W'&rarr;tb
+110787, !WprimeSTs tb left hadronic, for a given mass point
+110788, !WprimeSTs tb left hadronic, for a given mass point
+110789, !WprimeSTs tb left hadronic, for a given mass point
+110790, !WprimeSTs tb left hadronic, for a given mass point
+110791, !WprimeSTs tb left hadronic, for a given mass point
+110792, !WprimeSTs tb left hadronic, for a given mass point
+110793, !WprimeSTs tb left hadronic, for a given mass point
+110794, !WprimeSTs tb left hadronic, for a given mass point
+110795, !WprimeSTs tb left hadronic, for a given mass point
+110796, !WprimeSTs tb left hadronic, for a given mass point
+110797, !WprimeSTs tb left hadronic, for a given mass point
+110843, Wprime_g3_SM_right_tb_leptonic_M500
+110844, Wprime_g3_SM_right_tb_leptonic_M1500
+110845, Wprime_g3_SM_right_tb_leptonic_M2500
+110846, Wprime_g5_SM_right_tb_leptonic_M500
+110847, Wprime_g5_SM_right_tb_leptonic_M1500
+110848, Wprime_g5_SM_right_tb_leptonic_M2500
+110849, Wprime_g3_SM_left_tb_leptonic_M500
+110850, Wprime_g3_SM_left_tb_leptonic_M1500
+110851, Wprime_g3_SM_left_tb_leptonic_M2500
+110852, Wprime_g5_SM_left_tb_leptonic_M500
+110853, Wprime_g5_SM_left_tb_leptonic_M1500
+110854, Wprime_g5_SM_left_tb_leptonic_M2500
+110855, Wprime_g3_SM_right_tb_hadronic_M500
+110856, Wprime_g3_SM_right_tb_hadronic_M1500
+110857, Wprime_g3_SM_right_tb_hadronic_M2500
+110858, Wprime_g5_SM_right_tb_hadronic_M500
+110859, Wprime_g5_SM_right_tb_hadronic_M1500
+110860, Wprime_g5_SM_right_tb_hadronic_M2500
+110861, Wprime_g3_SM_left_tb_hadronic_M500
+110862, Wprime_g3_SM_left_tb_hadronic_M1500
+110863, Wprime_g3_SM_left_tb_hadronic_M2500
+110864, Wprime_g5_SM_left_tb_hadronic_M500
+110865, Wprime_g5_SM_left_tb_hadronic_M1500
+110866, Wprime_g5_SM_left_tb_hadronic_M2500
+110867, MadgrapPythia,Monotop,resonance model, 1TeV
+110868,	MadgrapPythia,Monotop,resonance model, 1.5TeV
+110869,	MadgrapPythia,Monotop,non-resonance model, 1.5TeV
+110870, Madgraph ttbar development
+110871, Madgraph ttbar development
+110872, Madgraph ttbar development
+110873, Madgraph ttbar development
+110874, Madgraph ttbar development
+110875, Madgraph ttbar development
+110876, Madgraph ttbar development
+110877, Madgraph ttbar development
+110878, Madgraph ttbar development
+110879, Madgraph ttbar development
+110880, Madgraph ttbar development
+110881, Madgraph ttbar development
+110882, Madgraph ttbar development
+110883, Madgraph ttbar development
+110884, Madgraph ttbar development
+110885, Madgraph ttbar development
+110886, Madgraph ttbar development
+110887, Madgraph ttbar development
+110888, Madgraph ttbar development
+110889, Madgraph ttbar development
+110890, Madgraph ttbar development
+110898, new Z' sample
+110899, new Z' sample
+110965, W'&rarr;tb
+110966, W'&rarr;tb
+110967, W'&rarr;tb
+110968, W'&rarr;tb
+110969, W'&rarr;tb
+110970, W'&rarr;tb
+110971, W'&rarr;tb
+110972, W'&rarr;tb
+110973, W'&rarr;tb
+110974, W'&rarr;tb
+110975, W'&rarr;tb 
+110976, W'&rarr;tb
+110977, W'&rarr;tb
+110978, W'&rarr;tb
+110979, W'&rarr;tb
+110980, W'&rarr;tb
+110981, W'&rarr;tb
+110982, W'&rarr;tb
+110983, W'&rarr;tb
+110984, W'&rarr;tb
+110985, W'&rarr;tb
+110986, W'&rarr;tb
+# =================================================================
+# DSIDs 117xxx
+# =================================================================
+117001, ttbar no-allhad, !PowhegPythiaP2011C, !HERAPDF15NLO (60700)
+117002, ttbar no-allhad, !PowhegPythiaP2011C, !HERAPDF15NLO (60759)
+117003, ttbar no-allhad, !PowhegPythiaP2011C, !HERAPDF15NLO (60760)
+117004, ttbar no-allhad, !PowhegPythiaP2011C, !HERAPDF15NLO (60761)
+117046, ttbar no-allhad, !PowhegPythia8, !CT10, !A14tune
+117048, ttbar no-allhad, !Powheg+Herwig with newer inputs than 105860 
+117071, ttbar Powheg OTF r2330 Pythia non-allhad spin corr
+117072, ttbar Powheg OTF r2330 Pythia non-allhad no spin corr
+117073, ttbar Powheg OTF r2330 spare
+117074, ttbar Powheg OTF r2330 spare
+117075, ttbar Powheg OTF r2330 Pythia mtt-sliced
+117076, ttbar Powheg OTF r2330 Pythia mtt-sliced
+117077, ttbar Powheg OTF r2330 Pythia mtt-sliced
+117078, ttbar Powheg OTF r2330 Pythia mtt-sliced
+117079, ttbar Powheg OTF r2330 Pythia mtt-sliced
+117173, ttbar Powheg OTF r2330 spare
+117174, ttbar Powheg OTF r2330 spare
+117175, ttbar Powheg OTF r2330 Pythia mtt-sliced all-had
+117176, ttbar Powheg OTF r2330 Pythia mtt-sliced all-had                                                                                                       
+117177, ttbar Powheg OTF r2330 Pythia mtt-sliced all-had                                                                                                       
+117178, ttbar Powheg OTF r2330 Pythia mtt-sliced all-had                                                                                                       
+117179, ttbar Powheg OTF r2330 Pythia mtt-sliced all-had
+117279, ttbar ljets (plus) (7TeV), MEPS@NLO
+117280, ttbar dilepton (7TeV), NLO+PS: tt@NLO
+117281, ttbar dilepton (7TeV), MEPS@LO: tt+0,1,2,3j@LO
+117282, ttbar dilepton (7TeV), MEPS@NLO: tt+0,1j@NLO+2,3,4@LO
+117283, ttbar ljets (minus) (7TeV), MEPS@NLO 
+117312, !Powheg+fHerwig t-channel single top (2->2)
+117315, !Powheg+fPythia t-channel single top (2->2)
+117399, ttbar+gamma with Whizard+Pythia6, Perugia2011C
+117478, ttbar+gamma MadGraph+Pythia6 Perugia2011C ttgamma, noallhad
+117479, ttbar+gamma MadGraph+Pythia (Liza) - mc12b/c
+117480, ttbar+gamma MadGraph+Pythia radHi
+117481, ttbar+gamma MadGraph+Pythia radLo
+117482, ttbar+gamma MadGraph+fHerwig (+Jimmy,Photos,Tauola)
+117487, ttbar+gamma spare
+117488, ttbar+gamma spare
+117489, ttbar+gamma spare
+117490, ttbar+gamma spare
+117491, ttbar+gamma spare
+117492, ttbar+gamma spare
+117493, ttbar+gamma spare               
+117512, ttbar no allhadr. Powheg+Pythia P2011C with color flip
+117513, ttbar singlelept. Powheg+Pythia P2011C with color flip
+117514, ttbar dilept. Powheg+Pythia P2011C with color flip
+117515, ttbar no allhadr. Powheg+Herwig AUET2 with color flip
+117516, ttbar singlelept. Powheg+Herwig AUET2 with color flip
+117517, ttbar dilept. Powheg+Herwig AUET2 with color flipcolor flip
+117580, Sherpa MEPS@NLO ttbar+2jets, mumu
+117581, Sherpa MEPS@NLO ttbar+1jets, Dilelpton
+117640, Alpgen+Herwig (Auto) W+gamma + NP0 (lep/gamma filter)
+117641, Alpgen+Herwig (Auto) W+gamma + NP1 (lep/gamma filter)
+117642, Alpgen+Herwig (Auto) W+gamma + NP2 (lep/gamma filter)
+117643, Alpgen+Herwig (Auto) W+gamma + NP3 (lep/gamma filter)
+117644, Alpgen+Herwig (Auto) W+gamma + NP4
+117645, Alpgen+Herwig (Auto) W+gamma + NP5
+117788, t-channel ProtosPythia P2011C tune SM lept bothVtx
+117789, t-channel ProtosPythia P2011C tune AFBN01 lept bothVtx
+117790, t-channel ProtosPythia P2011C tune AFBNM01 lept bothVtx
+117791, t-channel ProtosPythia P2011C tune AFBN005 lept bothVtx
+117792, t-channel ProtosPythia P2011C tune AFBNM005 lept bothVtx
+117793, single top s-channel W-&gt;enu mt=185
+117794, single top s-channel W-&gt;munu mt=185
+117795, single top s-channel W-&gt;taunu mt=185
+117796, single top Wt-channel mt=185
+# =================================================================
+# DSIDs 192xxx
+# =================================================================
+192000,  W+jets systematic variations (Thorsten)
+192001,  W+jets systematic variations (Thorsten)
+192002,  W+jets systematic variations (Thorsten)
+192003,  W+jets systematic variations (Thorsten)
+192004,  W+jets systematic variations (Thorsten)
+192005,  W+jets systematic variations (Thorsten)
+192006,  W+jets systematic variations (Thorsten)
+192007,  W+jets systematic variations (Thorsten)
+192008,  W+jets systematic variations (Thorsten)
+192009,  W+jets systematic variations (Thorsten)
+192010,  W+jets systematic variations (Thorsten)
+192011,  W+jets systematic variations (Thorsten)
+192012,  W+jets systematic variations (Thorsten)
+192013,  W+jets systematic variations (Thorsten)
+192014,  W+jets systematic variations (Thorsten)
+192015,  W+jets systematic variations (Thorsten)
+192016,  W+jets systematic variations (Thorsten)
+192017,  W+jets systematic variations (Thorsten)
+192018,  W+jets systematic variations (Thorsten)
+192019,  W+jets systematic variations (Thorsten)
+192020,  W+jets systematic variations (Thorsten)
+192021,  W+jets systematic variations (Thorsten)
+192022,  W+jets systematic variations (Thorsten)
+192023,  W+jets systematic variations (Thorsten)
+192024,  W+jets systematic variations (Thorsten)
+192025,  W+jets systematic variations (Thorsten)
+192026,  W+jets systematic variations (Thorsten)
+192027,  W+jets systematic variations (Thorsten)
+192028,  W+jets systematic variations (Thorsten)
+192029,  W+jets systematic variations (Thorsten)
+192030,  W+jets systematic variations (Thorsten)
+192031,  W+jets systematic variations (Thorsten)
+192032,  W+jets systematic variations (Thorsten)
+192033,  W+jets systematic variations (Thorsten)
+192034,  W+jets systematic variations (Thorsten)
+192035,  W+jets systematic variations (Thorsten)
+192036,  W+jets systematic variations (Thorsten)
+192037,  W+jets systematic variations (Thorsten)
+192038,  W+jets systematic variations (Thorsten)
+192039,  W+jets systematic variations (Thorsten)
+192040,  W+jets systematic variations (Thorsten)
+192041,  W+jets systematic variations (Thorsten)
+192042,  W+jets systematic variations (Thorsten)
+192043,  W+jets systematic variations (Thorsten)
+192044,  W+jets systematic variations (Thorsten)
+192045,  W+jets systematic variations (Thorsten)
+192046,  W+jets systematic variations (Thorsten)
+192047,  W+jets systematic variations (Thorsten)
+192048,  W+jets systematic variations (Thorsten)
+192049,  W+jets systematic variations (Thorsten)
+192050,  W+jets systematic variations (Thorsten)
+192051,  W+jets systematic variations (Thorsten)
+192052,  W+jets systematic variations (Thorsten)
+192053,  W+jets systematic variations (Thorsten)
+192054,  W+jets systematic variations (Thorsten)
+192055,  W+jets systematic variations (Thorsten)
+192056,  W+jets systematic variations (Thorsten)
+192057,  W+jets systematic variations (Thorsten)
+192058,  W+jets systematic variations (Thorsten)
+192059,  W+jets systematic variations (Thorsten)
+192060,  W+jets systematic variations (Thorsten)
+192061,  W+jets systematic variations (Thorsten)
+192062,  W+jets systematic variations (Thorsten)
+192063,  W+jets systematic variations (Thorsten)
+192064,  W+jets systematic variations (Thorsten)
+192065,  W+jets systematic variations (Thorsten)
+192066,  W+jets systematic variations (Thorsten)
+192067,  W+jets systematic variations (Thorsten)
+192068,  W+jets systematic variations (Thorsten)
+192069,  W+jets systematic variations (Thorsten)
+192070,  W+jets systematic variations (Thorsten)
+192071,  W+jets systematic variations (Thorsten)
+192072,  W+jets systematic variations (Thorsten)
+192073,  W+jets systematic variations (Thorsten)
+192074,  W+jets systematic variations (Thorsten)
+192075,  W+jets systematic variations (Thorsten)
+192076,  W+jets systematic variations (Thorsten)
+192077,  W+jets systematic variations (Thorsten)
+192078,  W+jets systematic variations (Thorsten)
+192079,  W+jets systematic variations (Thorsten)
+192080,  W+jets systematic variations (Thorsten)
+192081,  W+jets systematic variations (Thorsten)
+192082,  W+jets systematic variations (Thorsten)
+192083,  W+jets systematic variations (Thorsten)
+192084,  W+jets systematic variations (Thorsten)
+192085,  W+jets systematic variations (Thorsten)
+192086,  W+jets systematic variations (Thorsten)
+192087,  W+jets systematic variations (Thorsten)
+192088,  W+jets systematic variations (Thorsten)
+192089,  W+jets systematic variations (Thorsten)
+192090,  W+jets systematic variations (Thorsten)
+192091,  W+jets systematic variations (Thorsten)
+192092,  W+jets systematic variations (Thorsten)
+192093,  W+jets systematic variations (Thorsten)
+192094,  W+jets systematic variations (Thorsten)
+192095,  W+jets systematic variations (Thorsten)
+192096,  W+jets systematic variations (Thorsten)
+192097,  W+jets systematic variations (Thorsten)
+192098,  W+jets systematic variations (Thorsten)
+192099,  W+jets systematic variations (Thorsten)
+192100,  W+jets systematic variations (Thorsten)
+192101,  W+jets systematic variations (Thorsten)
+192102,  W+jets systematic variations (Thorsten)
+192103,  W+jets systematic variations (Thorsten)
+192104,  W+jets systematic variations (Thorsten)
+192105,  W+jets systematic variations (Thorsten)
+192106,  W+jets systematic variations (Thorsten)
+192107,  W+jets systematic variations (Thorsten)
+192108,  W+jets systematic variations (Thorsten)
+192109,  W+jets systematic variations (Thorsten)
+192110,  W+jets systematic variations (Thorsten)
+192111,  W+jets systematic variations (Thorsten)
+192112,  W+jets systematic variations (Thorsten)
+192113,  W+jets systematic variations (Thorsten)
+192114,  W+jets systematic variations (Thorsten)
+192115,  W+jets systematic variations (Thorsten)
+192116,  W+jets systematic variations (Thorsten)
+192117,  W+jets systematic variations (Thorsten)
+192118,  W+jets systematic variations (Thorsten)
+192119,  W+jets systematic variations (Thorsten)
+192120,  W+jets systematic variations (Thorsten)
+192121,  W+jets systematic variations (Thorsten)
+192122,  W+jets systematic variations (Thorsten)
+192123,  W+jets systematic variations (Thorsten)
+192124,  W+jets systematic variations (Thorsten)
+192125,  W+jets systematic variations (Thorsten)
+192126,  W+jets systematic variations (Thorsten)
+192127,  W+jets systematic variations (Thorsten)
+192128,  W+jets systematic variations (Thorsten)
+192129,  W+jets systematic variations (Thorsten)
+192130,  W+jets systematic variations (Thorsten)
+192131,  W+jets systematic variations (Thorsten)
+192132,  W+jets systematic variations (Thorsten)
+192133,  W+jets systematic variations (Thorsten)
+192134,  W+jets systematic variations (Thorsten)
+192135,  W+jets systematic variations (Thorsten)
+192136,  W+jets systematic variations (Thorsten)
+192137,  W+jets systematic variations (Thorsten)
+192138,  W+jets systematic variations (Thorsten)
+192139,  W+jets systematic variations (Thorsten)
+192140,  W+jets systematic variations (Thorsten)
+192141,  W+jets systematic variations (Thorsten)
+192142,  W+jets systematic variations (Thorsten)
+192143,  W+jets systematic variations (Thorsten)
+192144,  W+jets systematic variations (Thorsten)
+192145,  W+jets systematic variations (Thorsten)
+192146,  W+jets systematic variations (Thorsten)
+192147,  W+jets systematic variations (Thorsten)
+192148,  W+jets systematic variations (Thorsten)
+192149,  W+jets systematic variations (Thorsten)
+192150,  W+jets systematic variations (Thorsten)
+192151,  W+jets systematic variations (Thorsten)
+192152,  W+jets systematic variations (Thorsten)
+192153,  W+jets systematic variations (Thorsten)
+192154,  W+jets systematic variations (Thorsten)
+192155,  W+jets systematic variations (Thorsten)
+192156,  W+jets systematic variations (Thorsten)
+192157,  W+jets systematic variations (Thorsten)
+192158,  W+jets systematic variations (Thorsten)
+192159,  W+jets systematic variations (Thorsten)
+192160,  W+jets systematic variations (Thorsten)
+192161,  W+jets systematic variations (Thorsten)
+192162,  W+jets systematic variations (Thorsten)
+192163,  W+jets systematic variations (Thorsten)
+192164,  W+jets systematic variations (Thorsten)
+192165,  W+jets systematic variations (Thorsten)
+192166,  W+jets systematic variations (Thorsten)
+192167,  W+jets systematic variations (Thorsten)
+192168,  W+jets systematic variations (Thorsten)
+192169,  W+jets systematic variations (Thorsten)
+192170,  W+jets systematic variations (Thorsten)
+192171,  W+jets systematic variations (Thorsten)
+192172,  W+jets systematic variations (Thorsten)
+192173,  W+jets systematic variations (Thorsten)
+192174,  W+jets systematic variations (Thorsten)
+192175,  W+jets systematic variations (Thorsten)
+192176,  W+jets systematic variations (Thorsten)
+192177,  W+jets systematic variations (Thorsten)
+192178,  W+jets systematic variations (Thorsten)
+192179,  W+jets systematic variations (Thorsten)
+192180,  W+jets systematic variations (Thorsten)
+192181,  W+jets systematic variations (Thorsten)
+192182,  W+jets systematic variations (Thorsten)
+192183,  W+jets systematic variations (Thorsten)
+192184,  W+jets systematic variations (Thorsten)
+192185,  W+jets systematic variations (Thorsten)
+192186,  W+jets systematic variations (Thorsten)
+192187,  W+jets systematic variations (Thorsten)
+192188,  W+jets systematic variations (Thorsten)
+192189,  W+jets systematic variations (Thorsten)
+192190,  W+jets systematic variations (Thorsten)
+192191,  W+jets systematic variations (Thorsten)
+192192,  W+jets systematic variations (Thorsten)
+192193,  W+jets systematic variations (Thorsten)
+192194,  W+jets systematic variations (Thorsten)
+192195,  W+jets systematic variations (Thorsten)
+192196,  W+jets systematic variations (Thorsten)
+192197,  W+jets systematic variations (Thorsten)
+192198,  W+jets systematic variations (Thorsten)
+192199,  W+jets systematic variations (Thorsten)
+
+

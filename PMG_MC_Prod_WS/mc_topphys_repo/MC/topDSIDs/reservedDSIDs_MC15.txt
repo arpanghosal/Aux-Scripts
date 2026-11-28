@@ -1,0 +1,1750 @@
+# =================================================================
+# DSIDs 410xxx
+# =================================================================
+410000, ttbar PowPy6, hdamp=mtop
+410001,	ttbar PowPy6, hdamp, scale, rad up
+410002,	ttbar PowPy6, hdamp, scale, rad down
+410003,	ttbar aMCatNLO+Herwig++
+410004,	ttbar Powheg+Herwig++
+410005,	ttbar Sherpa ttbar+jets
+410006,	ttbar Powheg+Pythia8
+410007, ttbar allhad PowPy6, hdamp=mtop
+410008, ttbar allhad aMCatNLO+Herwig++
+410009, ttbar PowPy6 with dilepton filter
+410010,	single top t-channel (top)
+410011,	single top t-channel (antitop)
+410012,	single top s-channel
+410013,	single top Wt-channel inclusive (top)
+410014,	single top Wt-channel inclusive (antitop)
+410015, single top Wt-channel dilepton (top)
+410016, single top Wt-channel dilepton (antitop)
+410017, single top t-channel (top), scale up
+410018,	single top t-channel (top), scale down
+410019,	single top t-channel (antitop), scale up
+410020,	single top t-channel (antitop), scale down
+410021,	MC15 Sherpa ttbar SingleLepton (dilepton)
+410022,	MC15 Sherpa ttbar SingleLepton (semi +)
+410023,	MC15 Sherpa ttbar SingleLepton (semi -)
+410024,	MC15 Sherpa ttbar SingleLepton (allhad)
+410025,	MC15 13 TeV single top s-channel Powheg+Pythia nominal (top)
+410026,	MC15 13 TeV single top s-channel Powheg+Pythia nominal (anti-top)
+410027,   top FCNC decays ttbar_bWuZlepDim5 at 14 TeV with Protos for HL-LHC
+410028, ttbar dilepton FSR (28/02/18, ATLMCPROD-5699)
+410029, ttbar dilepton FSR (28/02/18, ATLMCPROD-5699)
+410030,   top FCNC decays ttbar_bWuZlepDim6 at 14 TeV with Protos for HL-LHC
+410033,   top FCNC decays ttbar_bWuGamma at 14 TeV with Protos for HL-LHC
+410036,   top FCNC decays ttbar_bWuHincl at 14 TeV with Protos for HL-LHC
+410037, mass variation samples
+410038, mass variation samples
+410039, mass variation samples
+410040, mass variation samples
+410041, mass variation samples
+410042, mass variation samples
+410043, mass variation samples
+410044, mass variation samples
+410045, mass variation samples
+410046, mass variation samples
+410047, Powheg+Herwig++ t-channel
+410048, Powheg+Herwig++ t-channel
+410050,	tZ production
+410051,	Sherpa ttbb MCatNLO_dimuons_NPon_nominal
+410052,	Sherpa ttbb SMCatNLO_dimuons_NPon_CSSKIN
+410053,	Sherpa ttbb SMCatNLO_dimuons_NPon_MSTW
+410054,	Sherpa ttbb SMCatNLO_dimuons_NPon_NNPDF
+410055,	Sherpa ttbb SMCatNLO_dimuons_NPon_QCMMPS
+410056,	Sherpa ttbb SMCatNLO_dimuons_NPon_RX05
+410057,	Sherpa ttbb SMCatNLO_dimuons_NPon_RX2
+410058,	Sherpa ttbb SMCatNLO_dimuons_NPon_glosoft
+410059, ATLMCPROD-8837 by Baptiste Ravina 16/10/2020
+410060,   PowhegHerwigEvtGen_P2012_ttbar_hdamp172p5_nonallhad (for the flavor tagging group)
+410061,   PowhegHerwigEvtGen_P2012_ttbar_hdamp172p5_allhad  (for the flavor tagging group)
+410062, Single top Wt PowPy6, DS (inclusive top)
+410063,	Single top Wt PowPy6, DS (inclusive antitop)
+410064,	Single top Wt PowPy6, DS (dilepton top)
+410065,	Single top Wt PowPy6, DS (dilepton antitop)
+410066, tt+W Np0
+410067, tt+W Np1
+410068, tt+W Np2
+410069, tt+Z(ll-onshell) Np0
+410070,	tt+Z(ll-onshell) Np1
+410071, tt+X
+410072, tt+X
+410073, tt+Z(nn,qq) Np0
+410074,	tt+Z(nn,qq) Np1
+410075,	tt+Z(nn,qq) Np2
+410076, tt+Z(qq) Np0 fixed
+410077, tt+Z(qq) Np1 fixed
+410078, tt+Z(qq) Np2 fixed
+410080, tttt
+410081,	tt+WW
+410082, tt+gamma
+410083,	tt+gamma
+410084,	tt+gamma
+410085,	tt+gamma
+410086,	tt+gamma
+410087,	tt+gamma
+410088,	tt+gamma
+410089,	tt+gamma
+410090,	tt+gamma
+410091, single top t-chan PowPy8
+410092, single top t-chan PowPy8
+410093, single top Wt inclusive top PowPy8
+410094, single top Wt inclusive	antitop PowPy8
+410095, single top Wt dilepton top PowPy8
+410096, single top Wt dilepton antitop PowPy8
+410097, single top s-chan noallhad PowPy8
+410098, single antitop s-chan noallhad PowPy8
+410099, single top Wt inclusive PowPy6 RadHi
+410100, single top Wt inclusive	PowPy6 RadLo
+410101, single antitop Wt inclusive PowPy6 RadHi
+410102, single antitop Wt inclusive PowPy6 RadLo
+410103, single top Wt dilepton PowPy6 RadHi
+410104, single top Wt dilepton PowPy6 RadLo
+410105, single antitop Wt dilepton PowPy6 RadHi
+410106, single antitop Wt dilepton PowPy6 RadLo
+410107, single top s-chan noallhad PowPy6 RadHi
+410108, single top s-chan noallhad PowPy6 RadLo
+410109, single antitop s-chan noallhad PowPy6 RadHi
+410110, single antitops-chan noallhad PowPy6 RadLo
+410111, tt+Z(->ll) on-shell and off-shell split by lepton flavor and Np0 and Np1
+410112, tt+Z(->ll) on-shell and off-shell split by lepton flavor and Np0 and Np1
+410113, tt+Z(->ll) on-shell and off-shell split by lepton flavor and Np0 and Np1
+410114, tt+Z(->ll) on-shell and off-shell split by lepton flavor and Np0 and Np1
+410115, tt+Z(->ll) on-shell and off-shell split by lepton flavor and Np0 and Np1
+410116, tt+Z(->ll) on-shell and off-shell split by lepton flavor and Np0 and Np1
+410117, tt+Z(nn) Np0 fixed
+410118, tt+Z(nn) Np1 fixed
+410119, tt+Z(nn) Np2 fixed
+410120, tt+HF
+410121,	tt+HF+dilepton
+410122,	tt+HF
+410123,	tt+HF
+410124,	tt+HF
+410125,	tt+HF
+410126,	tt+HF
+410127,	tt+HF
+410128,	tt+HF
+410129,	tt+HF
+410130,	tt+HF
+410131,	tt+HF
+410132,	tt+HF
+410133,	tt+HF
+410134,	tt+HF
+410135,	tt+HF
+410136,	tt+HF
+410137,	tt+HF
+410138,	tt+HF
+410139,	tt+HF
+410140,	tt+HF
+410141, single top t-channel aMC@NLO+Herwig++
+410142, Sherpa tt+V
+410143,	Sherpa tt+V
+410144,	Sherpa tt+V
+410145, Powheg+Herwigpp+EvtGen Wt dilepton (top)
+410146, Powheg+Herwigpp+EvtGen Wt dilepton (anti-top)
+410147, Powheg+Herwigpp+EvtGen Wt inclusive (top)
+410148, Powheg+Herwigpp+EvtGen Wt inclusive (anti-top)
+410149, Powheg+Herwigpp+EvtGen nonallhad ttbar with mom. reshuffling
+410150, Powheg+Herwigpp+EvtGen dilepton ttbar with mom. reshuffling
+410151, Madgraph+Pythia+EvtGen noallhad tZ t-channel mu2 radLo
+410152, Madgraph+Pythia+EvtGen noallhad tZ t-channel mu0p5 radHi
+410153, Madgraph+Pythia+EvtGen trilep tZ t-channel mu2 radLo
+410154, Madgraph+Pythia+EvtGen trilep tZ t-channel mu0p5 radHi
+410155, Reserved for phase 2 tt+V
+410156,	Reserved for phase 2 tt+V
+410157,	Reserved for phase 2 tt+V
+410158, ATLMCPROD-8705 by Baptiste Ravina, 06/08/2020
+410159, Reserved for aMC@NLO+Pythia 8
+410160, Reserved for aMC@NLO+Pythia 8
+410161, Reserved for allhad Powheg+Pythia 6 radHi
+410162, Reserved for allhad Powheg+Pythia 6 radLo
+410163, Reserved for allhad Powheg+Herwig++
+410164, Reserved for aMC@NLO Wt 2l
+410165, Reserved for aMC@NLO Wt noallhad
+410166, MG5 ttbar np0 nonallhad, inclusive (in MET)
+410167, MG5 ttbar np1 nonallhad, inclusive (in MET)
+410168, MG5 ttbar np2 nonallhad, inclusive (in MET)
+410169, MG5 Wt np0, inclusive (in MET)
+410170, MG5 Wt np1, inclusive (in MET)
+410171, MG5 Wt np2, inclusive (in MET)
+410172, MG5 WWbb np0, inclusive (in MET)
+410173, MG5 WWbb np1, inclusive (in MET)
+410174, MG5 WWbb np2, inclusive (in MET)
+410175, MG5 ttbar np0 nonallhad, inclusive (MET > 200 GeV filter)
+410176, MG5 ttbar np1 nonallhad, inclusive (MET > 200 GeV filter)
+410177, MG5 ttbar np2 nonallhad, inclusive (MET > 200 GeV filter)
+410178, MG5 Wt np0, inclusive (MET > 200 GeV filter)
+410179, MG5 Wt np1, inclusive (MET > 200 GeV filter)
+410180, MG5 Wt np2, inclusive (MET > 200 GeV filter)
+410181, MG5 WWbb np0, inclusive (MET > 200 GeV filter)
+410182, MG5 WWbb np1, inclusive (MET > 200 GeV filter)
+410183, MG5 WWbb np2, inclusive (MET > 200 GeV filter)
+410184, Sherpa ttbb SMCatNLO_dimuons_NPon_MPIUP
+410185, Sherpa ttbb SMCatNLO_dimuons_NPon_MPIDOWN
+410186, Sherpa ttbar AllHadronic NNPDF30NNLO MEPS NLO
+410187, Sherpa ttbar Single P NNPDF30NNLO MEPS NLO
+410188, Sherpa ttbar Single M NNPDF30NNLO MEPS NLO
+410189, Sherpa ttbar Dilepton NNPDF30NNLO MEPS NLO
+410190, Madgraph Pythia8 EvtGen ttW Np0 scaleUp
+410191, Madgraph Pythia8 EvtGen ttW Np0 scaleDown
+410192, Madgraph Pythia8 EvtGen ttW Np1 scaleUp
+410193, Madgraph Pythia8 EvtGen ttW Np1 scaleDown
+410194, Madgraph Pythia8 EvtGen ttW Np2 scaleUp
+410195, Madgraph Pythia8 EvtGen ttW Np2 scaleDown
+410196, Madgraph Pythia8 EvtGen ttZnnqq Np0 scaleUp
+410197, Madgraph Pythia8 EvtGen ttZnnqq Np0 scaleDown
+410198, Madgraph Pythia8 EvtGen ttZnnqq Np1 scaleUp
+410199, Madgraph Pythia8 EvtGen ttZnnqq Np1 scaleDown
+410200, Madgraph Pythia8 EvtGen ttZnnqq Np2 scaleUp
+410201, Madgraph Pythia8 EvtGen ttZnnqq Np2 scaleDown
+410202, Madgraph Pythia8 EvtGen ttee Np0 scaleUp
+410203, Madgraph Pythia8 EvtGen ttee Np0 scaleDown
+410204, Madgraph Pythia8 EvtGen ttee Np1 scaleUp
+410205, Madgraph Pythia8 EvtGen ttee Np1 scaleDown
+410206, Madgraph Pythia8 EvtGen ttmumu Np0 scaleUp
+410207, Madgraph Pythia8 EvtGen ttmumu Np0 scaleDown
+410208, Madgraph Pythia8 EvtGen ttmumu Np1 scaleUp
+410209, Madgraph Pythia8 EvtGen ttmumu Np1 scaleDown
+410210, Madgraph Pythia8 EvtGen tttautau Np0 scaleUp
+410211, Madgraph Pythia8 EvtGen tttautau Np0 scaleDown
+410212, Madgraph Pythia8 EvtGen tttautau Np1 scaleUp
+410213, Madgraph Pythia8 EvtGen tttautau Np1 scaleDown
+410214, aMC@NLO Pythia8 EvtGen tWZ DS
+410215, aMC@NLO Pythia8 EvtGen tWZ DR
+410216, aMC@NLO Herwig++ EvtGen tWZ DS
+410217, aMC@NLO Herwig++ EvtGen tWZ DR
+410218, tt+V Phase 2
+410219, tt+V Phase 2
+410220, tt+V Phase 2
+410221, LFV ttbar, t->llb t->lvb DF
+410222, LFV ttbar, t->llb t->qqb DF
+410223, LFV ttbar, t->llb t->lvb SF
+410224, LFV ttbar, t->llb t->qqb SF
+410225, aMcAtNlo+Pythia 8 - OTF - Updated scale - non-allhad
+410226, aMcAtNlo+Pythia 8 - OTF - Updated scale - dileptonic
+410227, aMcAtNlo+Pythia 8 - OTF - Updated scale - all-hadronic
+410228, Powheg+Herwig 7 tchannel top
+410229, Powheg+Herwig 7 tchannel antitop
+410230, aMcAtNlo+Herwig 7 tchannel top
+410231, aMcAtNlo+Herwig 7 tchannel antitop
+410232, Powheg+Herwig 7 ttbar nonallhad
+410233, aMcAtNlo+Herwig 7 ttbar nonallhad
+410234, PowhegPythia8 allhad boosted born suppression
+410235, PowhegPythia8 allhad boosted born suppression var3c up
+410236, PowhegPythia8 allhad boosted born suppression var3c down
+410237, Powheg+Herwig 7 Wt top
+410238, Powheg+Herwig 7 Wt antitop
+410239, aMC@NLO+Herwig 7 Wt top/antitop
+410240, Powheg+Pythia 6 t-chan top mt = 170 GeV
+410241, Powheg+Pythia 6 t-chan antitop mt = 170 GeV
+410242, Powheg+Pythia 6 t-chan top mt = 175 GeV
+410243, Powheg+Pythia 6 t-chan antitop mt = 175 GeV
+410244, MG5_aMC@NLO+Pythia8 ttbar+bb
+410245, MG5_aMC@NLO+Herwig++ ttbar+bb
+410246, Sherpa (LO) tt+bb for upgrade studies
+410247, ttZ(Z to bb) for upgrade studies
+410248, Colour flipped non-all-had ttbar Powheg Pythia 6
+410249, Sherpa 2.2.1 tt all-had
+410250, Sherpa 2.2.1 tt single lepton p
+410251, Sherpa 2.2.1 tt single lepton m
+410252, Sherpa 2.2.1 tt dilepton
+410253, all-had t-channel
+410254, all-had t-channel
+410255, ttbar 0,1,2 FxFx inclusive   muQ=70
+410256, ttbar 0,1,2 FxFx inclusive   muQ=30
+410257, ttbar 0,1,2 FxFx nonallhad   muQ=70
+410258, ttbar 0,1,2 FxFx dilepton    muQ=70
+410259, ttbar 0,1,2 FxFx allhadronic muQ=70
+410260,	ttbar 0,1,2 FxFx nonallhad   muQ=30
+410261,	ttbar 0,1,2 FxFx dilepton    muQ=30
+410262,	ttbar 0,1,2 FxFx allhadronic muQ=30
+410263,	ttbar FxFx filtered (anticipate a few)
+410264, ttbar FxFx filtered (anticipate	a few)
+410265, ttbar+bb aMcAtNlo+Pythia8 OTF  nonallhad
+410266, ttbar+bb aMcAtNlo+Pythia8 OTF  dilepton
+410267, ttbar+bb aMcAtNlo+Pythia8 OTF  allhadronic
+410268, ttbar+bb aMcAtNlo+Herwig++ OTF nonallhad
+410269, ttbar+bb aMcAtNlo+Herwig++ OTF dilepton
+410270, ttbar+bb aMcAtNlo+Herwig++ OTF allhadornic
+410271, ttbar+bb Sherpa+OpenLoops leptonP
+410272, ttbar+bb Sherpa+OpenLoops leptonM
+410273, ttbar+bb Sherpa+OpenLoops dilepton
+410274, MC15.410274.aMcAtNloPythia8EvtGen_MEN30NLO_A14N23LO_ttbar_nonallhad_bfil.py
+410275, MC15.410275.aMcAtNloPythia8EvtGen_MEN30NLO_A14N23LO_ttbar_dil_bfil.py
+410276, aMC@NLO+Pythia8 tt+V, ttee
+410277, aMC@NLO+Pythia8 tt+V, ttmumu
+410278, aMC@NLO+Pythia8 tt+V, tttautau
+410280, Sherpa 2.2.1 tt all-had (b-filter)
+410281, Sherpa 2.2.1 tt single lepton p (b-filter)
+410282, Sherpa 2.2.1 tt single lepton m (b-filter)
+410283, Sherpa 2.2.1 tt dilepton (bfilter)
+410284, Reserved for Powheg + Pythia8 boosted
+410285, Reserved for Powheg + Pythia8 boosted
+410286, Reserved for Powheg + Pythia8 boosted
+410287, Reserved for Powheg + Pythia8 boosted
+410288, Reserved for Powheg + Pythia8 boosted
+410289, Reserved for Powheg + Pythia8 boosted
+410290, Reserved for ttbar l+l- EFT samples ee
+410291, Reserved for ttbar l+l- EFT samples ee
+410292, Reserved for ttbar l+l- EFT samples ee
+410293, Reserved for ttbar l+l- EFT samples ee
+410294, Reserved for ttbar l+l- EFT samples ee
+410295, Reserved for ttbar l+l- EFT samples ee
+410296, Reserved for ttbar l+l- EFT samples ee
+410297, Reserved for ttbar l+l- EFT samples ee
+410298, Reserved for ttbar l+l- EFT samples ee
+410299, Reserved for ttbar l+l- EFT samples ee
+410300, Reserved for ttbar l+l- EFT samples ee
+410301, Reserved for ttbar l+l- EFT samples mumu
+410302, Reserved for ttbar l+l- EFT samples mumu
+410303, Reserved for ttbar l+l- EFT samples mumu
+410304, Reserved for ttbar l+l- EFT samples mumu
+410305, Reserved for ttbar l+l- EFT samples mumu
+410306, Reserved for ttbar l+l- EFT samples mumu
+410307, Reserved for ttbar l+l- EFT samples mumu
+410308, Reserved for ttbar l+l- EFT samples mumu
+410309, Reserved for ttbar l+l- EFT samples mumu
+410310, Reserved for ttbar l+l- EFT samples mumu
+410311, Reserved for ttbar l+l- EFT samples mumu
+410312, Reserved for ttbar l+l- EFT samples tautau
+410313, Reserved for ttbar l+l- EFT samples tautau
+410314, Reserved for ttbar l+l- EFT samples tautau
+410315, Reserved for ttbar l+l- EFT samples tautau
+410316, Reserved for ttbar l+l- EFT samples tautau
+410317, Reserved for ttbar l+l- EFT samples tautau
+410318, Reserved for ttbar l+l- EFT samples tautau
+410319, Reserved for ttbar l+l- EFT samples tautau
+410320, Reserved for ttbar l+l- EFT samples tautau
+410321, Reserved for ttbar l+l- EFT samples tautau
+410322, Reserved for ttbar l+l- EFT samples tautau
+410323, Sherpa 2.2 + OL tt+bb (lep plus)
+410324, Sherpa 2.2 + OL tt+bb (lep minus)
+410325, Sherpa 2.2 + OL tt+bb (dilepton)
+410326, Sherpa 2.2 + OL tt+bb (lep plus) update b-fragmentation
+410327,	Sherpa 2.2 + OL tt+bb (lep minus) update b-fragmentation
+410328,	Sherpa 2.2 + OL tt+bb (dilepton) update	b-fragmentation
+410329, Sherpa 2.2 + OL tt+bb (lplus) CSSKIN
+410330, Sherpa 2.2 + OL tt+bb (lminus) CSSKIN
+410331, Sherpa 2.2 + OL tt+bb (dilepton) CSSKIN
+410332, Sherpa 2.2 + OL tt+bb (lplus) glosoft
+410333, Sherpa 2.2 + OL tt+bb (lminus) glosoft
+410334, Sherpa 2.2 + OL tt+bb (dilepton) glosoft
+410335, Sherpa 2.2 + OL tt+bb (lplus) QCMMPS
+410336, Sherpa 2.2 + OL tt+bb (lminus) QCMMPS
+410337, Sherpa 2.2 + OL tt+bb (dilepton) QCMMPS
+410338, Sherpa 2.2 + OL tt+bb (lplus) MPIup
+410339, Sherpa 2.2 + OL tt+bb (lminus) MPIup
+410340, Sherpa 2.2 + OL tt+bb (dilepton) MPIup
+410340, Sherpa 2.2 Top Systematic samples CKKW up allhad
+410341, Sherpa 2.2 Top Systematic samples CKKW down allhad
+410342, Sherpa 2.2 Top Systematic samples CKKW up dilep
+410343, Sherpa 2.2 Top Systematic samples CKKW down dilep
+410344, Sherpa 2.2 Top Systematic samples CKKW up lplus
+410345, Sherpa 2.2 Top Systematic samples CKKW down lplus
+410346, Sherpa 2.2 Top Systematic samples CKKW up lminus
+410347, Sherpa 2.2 Top Systematic samples CKKW down lminus
+410348, Sherpa 2.2 Top Systematic samples QSF scale up allhad
+410349, Sherpa 2.2 Top Systematic samples QSF scale down allhad
+410350, Sherpa 2.2 Top Systematic samples QSF scale up dilep
+410351, Sherpa 2.2 Top Systematic samples QSF scale down dilep
+410352, Sherpa 2.2 Top Systematic samples QSF scale up lplus
+410353, Sherpa 2.2 Top Systematic samples QSF scale down lplus
+410354, Sherpa 2.2 Top Systematic samples QSF scale up lminus
+410355, Sherpa 2.2 Top Systematic samples QSF scale down lminus
+410356, Sherpa 2.2 Top Systematic samples recoil alternative allhad
+410357, Sherpa 2.2 Top Systematic samples recoil alternative dilep
+410358, Sherpa 2.2 Top Systematic samples recoil alternative lplus
+410359, Sherpa 2.2 Top Systematic samples recoil alternative lminus
+410360, Sherpa 2.2 Top Systematic samples HF allhad
+410361, Sherpa 2.2 Top Systematic samples HF dilep
+410362, Sherpa 2.2 Top Systematic samples HF lplus
+410363, Sherpa 2.2 Top Systematic samples HF lminus
+410364, Sherpa 2.2 Top Systematic samples IS alpha_s allhad
+410365, Sherpa 2.2 Top Systematic samples IS alpha_s dilep
+410366, Sherpa 2.2 Top Systematic samples IS alpha_s lplus
+410367, Sherpa 2.2 Top Systematic samples IS alpha_s lminus
+410368, aMC@NLO+Pythia8 tt all hadronic pT 300
+410369, ATLMCPROD-8151 by Serena Palazzo     05/12/2019
+410370, aMC@NLO+Pythia8 Var3Up ttee
+410371, aMC@NLO+Pythia8 Var3Do ttee
+410372, aMC@NLO+Pythia8 Var3Up ttmumu
+410373, aMC@NLO+Pythia8 Var3Do ttmumu
+410374, aMC@NLO+Pythia8 Var3Up tttautau
+410375, aMC@NLO+Pythia8 Var3Do tttautau
+410376, aMC@NLO+Pythia8 Var3Up ttW
+410377, aMC@NLO+Pythia8 Var3Do ttW
+410378, aMC@NLO+Pythia8 Var3Up ttZnunu
+410379, aMC@NLO+Pythia8 Var3Do ttZnunu
+410380, aMC@NLO+Pythia8 Var3Up ttZqq
+410381, aMC@NLO+Pythia8 Var3Do ttZqq
+410382, aMC@NLO+Pythia8 EFT1 tt+gamma
+410383,	aMC@NLO+Pythia8	EFT2 tt+gamma
+410384,	aMC@NLO+Pythia8	EFT3 tt+gamma
+410385,	aMC@NLO+Pythia8	EFT4 tt+gamma
+410386,	aMC@NLO+Pythia8	EFT5 tt+gamma
+410387,	aMC@NLO+Pythia8	EFT6 tt+gamma
+410388,	aMC@NLO+Pythia8	EFT7 tt+gamma
+410389, MG5_aMC@NLO+Pythia8 tt+gamma LO NNPDF set
+410390, Powheg + Pythia8 colour flow tune up
+410391, Powheg + Pythia8 colour flow tune down
+410392, Powheg + Pythia8 decay to s quark
+410393, Powheg + Pythia8 decay to sbar quark
+410394, MG5_aMC@NLO+Pythia8 tt+gamma LO NNPDF set allhad
+410395, MG5_aMC@NLO+Herwig7 tt+gamma LO NNPDF set
+410397, aMC@NLO+Pythia8 tt+V, ttee (gamma* from top decay daughters)
+410398, aMC@NLO+Pythia8 tt+V, ttmumu (gamma* from top decay daughters)
+410399, aMC@NLO+Pythia8 tt+V, tttautau (gamma* from top decay daughters)
+410400, aMC@NLO+Herwig7 Wt inclusive (DR2)
+410401, aMC@NLO+Herwig7 Wt dilepton (DR2)
+410402, aMC@NLO+Pythia8 Wt inclusive (DR2)
+410403, aMC@NLO+Pythia8 Wt dilepton (DR2)
+410404, aMC@NLO+Pythia8 ttgamma Var1 UP
+410405, aMC@NLO+Pythia8 ttgamma Var1 Down
+410406, aMC@NLO+Pythia8 ttgamma Var3 Up
+410407, aMC@NLO+Pythia8 ttgamma Var3 Down
+410408, tWZ DR2
+410409, tWZ DR2
+410412, Deadcone Off sample (ATLMCPROD-5599, 13/02/18)
+410413, Deadcone On sample (ATLMCPROD-5599, 13/02/18)
+410414, tWZ 14 TeV (ATLMCPROD-5653, 06/06/18)
+410420, Sherpa 2.2 + OL tt+bb (lplus) MPIdown
+410421, Sherpa 2.2 + OL tt+bb (lminus) MPIdown
+410422, Sherpa 2.2 + OL tt+bb (dilepton) MPIdown
+410423, Sherpa 2.2 + OL tt+bb syst
+410424, Sherpa 2.2.4 Dilepton
+410425, Sherpa 2.2.4 Single Lepton P
+410426, Sherpa 2.2.4 Single Lepton M
+410427, Sherpa 2.2.4 All hadronic
+410428, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410429, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410430, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410431, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410432, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410433, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410434, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410435, Reserved for HT sliced MC16 (ATLMCPROD-4974 16/01/18)
+410436, Reserved for tZq trilepton (ATLMCPROD-5326 08/02/18)
+410437, Reserved for tZq trilepton (ATLMCPROD-5326 30/04/18)
+410438, Reserved for tZq trilepton (ATLMCPROD-5326 30/04/18)
+410440, aMcAtNlo+Pythia 8 - OTF - Updated scale shower scale - inclusive
+410441, aMcAtNlo+Pythia 8 - OTF - Updated scale shower scale - non-allhad
+410442, aMcAtNlo+Pythia 8 - OTF - Updated scale shower scale - dileptonic
+410443, aMcAtNlo+Pythia 8 - OTF - Updated scale shower scale - all-hadronic
+410444, PW+PY8 HT > 1.5 TeV slice (ATLMCPROD-4974 26/03/18)
+410445, PW+PY8 (hdamp=3 mt) HT > 1.5 TeV slice (ATLMCPROD-4974 26/03/18)
+410446, PW+H7 HT > 1.5 TeV slice (ATLMCPROD-4974 26/03/18)
+410444, MG+PY8 HT > 1.5 TeV slice (ATLMCPROD-4974 26/03/18)
+410448, aMC@NLO+Py8 (FxFx) v2.5.3
+410449, aMC@NLO+Py8 (FxFx) v2.5.3
+410450, Large scale PWG+Py8 nominal production using settings corresponding to 410501
+410451, Large scale PWG+Py8 nominal production using settings corresponding with hdamp=3xmtop
+410452, aMC@NLO+Py8 (FxFx)
+410453, aMC@NLO+Py8 (FxFx)
+410454, aMC@NLO+Py8 (FxFx)
+410455, aMC@NLO+Py8 (FxFx)
+410456, aMC@NLO+Py8 (FxFx)
+410457, aMC@NLO+Py8 (FxFx)
+410458, aMC@NLO+Py8 (FxFx)
+410459, aMC@NLO+Py8 (FxFx)
+410460, aMC@NLO+Py8 (FxFx)
+410461, aMC@NLO+Py8 (FxFx)
+410462, aMC@NLO+Py8 (FxFx)
+410463, aMC@NLO+Py8 (FxFx)
+410464, aMC@NLO+Py8 ttbar (ATLMCPROD-5092, 8/05)
+410465, aMC@NLO+Py8 ttbar (ATLMCPROD-5092, 8/05)
+410466, aMC@NLO+Py8 ttbar (ATLMCPROD-5092, 8/05)
+410467, PWG+Py8 non-allhad-AK10J160, Fullsim  (ATLMCPROD-6381, 10/12)
+410468, PWG+HW7 non-allhad-AK10J160, Fullsim  (ATLMCPROD-6381, 10/12)
+410469, aMCAtNLO+Py8 non-allhad-AK10J160, Fullsim  (ATLMCPROD-6381, 10/12)
+410470, PWG+Py8 hdamp=1.5mtop, nonallhad
+410471, PWG+Py8	hdamp=1.5mtop, allhad
+410472, PWG+Py8	hdamp=1.5mtop, dilep
+410473, PWG+Py8 hdamp=1.5mtop, b-fil, nonallhad
+410474, PWG+Py8	hdamp=1.5mtop, b-fil, allhad
+410475, PWG+Py8	hdamp=1.5mtop, b-fil, dilep
+410476, PWG+Py8	hdamp=1.5mtop, boosted, allhad
+410477, PWG+Py8	hdamp=1.5mtop, boosted/b-fil, non-allhad
+410478, PWG+Py8	hdamp=1.5mtop, boosted/c-fil, non-allhad
+410479, PWG+Py8	hdamp=1.5mtop, c-fil, dilep
+410480, PWG+Py8 hdamp=3.0mtop, nonallhad
+410481, PWG+Py8	hdamp=3.0mtop, allhad
+410482, PWG+Py8	hdamp=3.0mtop, dilep
+410483, PWG+Py8 hdamp=3.0mtop, b-fil, nonallhad
+410484, PWG+Py8	hdamp=3.0mtop, b-fil, allhad
+410485, PWG+Py8	hdamp=3.0mtop, b-fil, dilep
+410486, PWG+Py8	hdamp=3.0mtop, boosted, allhad
+410487, PWG+Py8	hdamp=3.0mtop, boosted/b-fil, non-allhad
+410488, PWG+Py8	hdamp=3.0mtop, boosted/c-fil, non-allhad
+410489, PWG+Py8	hdamp=3.0mtop, c-fil, dilep
+410490, Powheg+Pythia 8 INCLUSIVE - NO FILTERS
+410493, Powheg+Pythia 8 nom mass variation mt 170
+410494, Powheg+Pythia 8 nom mass variation mt 175
+410495, Powheg+Pythia 8 nom mass variation
+410496, Powheg+Pythia 8 nom mass variation
+410497, Powheg+Pythia 8 nom mass variation
+410498, Powheg+Pythia 8 nom mass variation
+410499, Powheg+Pythia 8 nom mass variation
+410500, Powheg+Pythia 8 nom
+410501, Powheg+Pythia 8	new nom
+410502, Powheg+Pythia 8	variation
+410503, Powheg+Pythia 8	variation
+410504, Powheg+Pythia 8	variation
+410505, Powheg+Pythia 8	variation
+410506, Powheg+Pythia 8	variation
+410507, Powheg+Pythia 8 nonallhad boosted b-filter
+410508, Powheg+Pythia 8 nonallhad boosted c-filter
+410509, Powheg+Pythia 8 allhad b-filter
+410510, Powheg+Pythia 8 dilepton c-filter
+410511, Powheg+Pythia 8	systematic nonallhad
+410512, Powheg+Pythia 8	systematic nonallhad
+410513, Powheg+Pythia 8	systematic allhad
+410514, Powheg+Pythia 8	systematic allhad
+410515, Powheg+Pythia 8	systematic dilepton
+410516, Powheg+Pythia 8	systematic dilepton
+410517, Powheg+Pythia 8	systematic nonallhad bfilter
+410518, Powheg+Pythia 8	systematic nonallhad bfilter
+410519, Powheg+Pythia 8	systematic dilepton bfilter
+410520, Powheg+Pythia 8	systematic dilepton bfilter
+410521, Powheg+Pythia 8	systematic allhad boosted
+410522, Powheg+Pythia 8	systematic allhad boosted
+410523, Powheg+Pythia8 systematic nonallhad_bfil_boosted
+410524, Powheg+Pythia8 systematic nonallhad_bfil_boosted
+410525, Powheg+Herwig 7 nom nonallhad
+410526, Powheg+Herwig 7 nom allhad
+410527, Powheg+Herwig 7 nom dilep
+410528, Powheg+Herwig 7 nom non allhad b-filter
+410529, Powheg+Herwig 7 nom dil b-filter
+410530, 410530.PowhegHerwig7EvtGen_H7UE_tt_hdamp258p75_allhad_boosted
+410531, PowhegPythia8EvtGen_A14_ttbar_hdamp258p75_allhad
+410532, PowhegPythia8EvtGen_A14_ttbar_hdamp258p75_allhad_boosted
+410533, PowhegPythia8EvtGen_A14_ttbar_hdamp258p75_allhad_bfil
+410534, PowhegPythia8EvtGen_A14v3cUp_tt_h517p5_had_boosted
+410535, PowhegPythia8EvtGen_A14v3cDo_tt_h258p75_had_boosted
+410536, PowhegHerwig7EvtGen_H7UE_tt_hdamp258p75_allhad
+410537, PowhegHerwig7EvtGen_H7UE_tt_hdamp258p75_allhad_boosted
+410538, PowhegHerwig7 allhad b-filtered
+410539, PowhegPythia8EvtGen_A14v3cUp_tt_h517p5_tt allhad_bfil
+410540, PowhegPythia8EvtGen_A14v3cDo_tt_h258p75_tt allhad_bfil
+410542, Powheg+Pythia 8 no spin dilepton
+410543, Powheg+Herwig 7 no spin dilepton
+410544, Powheg+Pythia 8 (3-lepton filter)
+410545, Powheg+Herwig7 Photon bug-fix
+410546, Powheg+Herwig7 Photon bug-fix
+410547, Powheg+Herwig7 Photon bug-fix
+410548, ATLMCPROD-5801 by Serena Palazzo 06/12/2019
+410549, ATLMCPROD-5801 by Serena Palazzo 06/12/2019
+410550, SM tZq MadGraph + Pythia8 (trilepton)
+410551, SM tZq MadGraph + Pythia8 (trilepton) radLo
+410552, SM tZq MadGraph + Pythia8 (trilepton) radHi
+410553, ATLMCPROD-8837 by Baptiste Ravina 23/10/2020
+410554, ATLMCPROD-8837 by Baptiste Ravina 23/10/2020
+410555, PWG+HW7 fix fix
+410556, PWG+HW7 fix fix
+410560, SM tZq MadGraph + Pythia8 (noHad)
+410561, SM tZq MadGraph + Pythia8 (noHad) radLo
+410562, SM tZq MadGraph + Pythia8 (noHad) radHi
+410563, PW+H7 ttbar, tau pol fix, single-lep, ATLMCPROD-5622, 7/02
+410564, PW+H7 ttbar, tau pol fix, dil, ATLMCPROD-5622, 7/02
+410565, PW+H7 ttbar, tau pol fix, all-had, ATLMCPROD-5622, 7/02
+410568, Powheg+Pythia8 systematic nonallhad_cfil_boosted
+410569, Powheg+Pythia8 systematic nonallhad_cfil_boosted
+410570, Powheg+Pythia 8 t-chan lept (top)
+410571, Powheg+Pythia 8 t-chan lept (atop)
+410572, Powheg+Pythia 8 DR Wt-chan inclusive (top)
+410573, Powheg+Pythia 8 DR Wt-chan inclusive (atop)
+410574, Powheg+Pythia 8 DR Wt-chan dilepton (top)
+410575, Powheg+Pythia 8 DR Wt-chan dilepton (atop)
+410576, Powheg+Pythia 8 s-chan lept (top)
+410577, Powheg+Pythia 8 s-chan lept (atop)
+410578, Powheg+Herwig 7 t-chan lept (top)
+410579, Powheg+Herwig 7 t-chan lept (atop)
+410580, Powheg+Herwig 7 DR Wt-chan inclusive (top)
+410581, Powheg+Herwig 7 DR Wt-chan inclusive (atop)
+410582, Powheg+Herwig 7 DR Wt-chan dilepton (top)
+410583, Powheg+Herwig 7 DR Wt-chan dilepton (atop)
+410584, Powheg+Herwig 7 s-chan lept (top)
+410585, Powheg+Herwig 7 s-chan lept (atop)
+410586, aMcAtNlo+Pythia 8 t-chan lept
+410587, aMcAtNlo+Pythia 8 DR Wt-chan inclusive
+410588, aMcAtNlo+Pythia 8 DR Wt-chan dilepton
+410589, aMcAtNlo+Herwig 7 s-chan lept
+410590, aMcAtNlo+Pythia 8 DR2 Wt-chan inclusive
+410591, aMcAtNlo+Pythia 8 DR2 Wt-chan dilepton
+410592, PowhegPythia8EvtGen_A14var3cUp_singletop_tchan_lept_top
+410593, PowhegPythia8EvtGen_A14var3cDo_singletop_tchan_lept_top
+410594, PowhegPythia8EvtGen_A14var3cUp_singletop_tchan_lept_antitop
+410595, PowhegPythia8EvtGen_A14var3cDo_singletop_tchan_lept_antitop
+410596, PowhegPythia8EvtGen_A14var3cUp_Wt_inclusive_top
+410597, PowhegPythia8EvtGen_A14var3cDo_Wt_inclusive_top
+410598, PowhegPythia8EvtGen_A14var3cUp_Wt_inclusive_antitop
+410599, PowhegPythia8EvtGen_A14var3cDo_Wt_inclusive_antitop
+410600, PowhegPythia8EvtGen_A14var3cUp_Wt_dilepton_top
+410601, PowhegPythia8EvtGen_A14var3cDo_Wt_dilepton_top
+410602, PowhegPythia8EvtGen_A14var3cUp_Wt_dilepton_antitop
+410603, PowhegPythia8EvtGen_A14var3cDo_Wt_dilepton_antitop
+410604, PowhegPythia8EvtGen_A14var3cUp_singletop_schan_lept_top
+410605, PowhegPythia8EvtGen_A14var3cDo_singletop_schan_lept_top
+410606, PowhegPythia8EvtGen_A14var3cUp_singletop_schan_lept_antitop
+410607, PowhegPythia8EvtGen_A14var3cDo_singletop_schan_lept_antitop
+410608, PowhegPythia8EvtGen_A14_WtDS_inclusive_top
+410609, PowhegPythia8EvtGen_A14_WtDS_inclusive_antitop
+410610, PowhegPythia8EvtGen_A14_WtDS_dilepton_top
+410611, PowhegPythia8EvtGen_A14_WtDS_dilepton_antitop
+410612, Powheg+Pythia8 t-chan lept mt 170 top
+410613, Powheg+Pythia8 t-chan lept mt 170 antitop
+410614, Powheg+Pythia8 t-chan lept mt 175 top
+410615, Powheg+Pythia8 t-chan lept mt 175 antitop
+410616, Powheg+Pythia8 t-chan top had
+410617, Powheg+Pythia8 t-chan antitop had
+410618,	Powheg+Herwig7 t-chan top had
+410619,	Powheg+Herwig7 t-chan antitop had
+410620, Powheg+Pythia8 Wt incl top mtop 170
+410621, Powheg+Pythia8 Wt incl atop mtop 170
+410622, Powheg+Pythia8 Wt dil top mtop 170
+410623, Powheg+Pythia8 Wt dil atop mtop	170
+410624, Powheg+Pythia8 Wt incl top mtop	175
+410625, Powheg+Pythia8 Wt incl atop mtop 175
+410626, Powheg+Pythia8 Wt dil top mtop 175
+410627, Powheg+Pythia8 Wt dil atop mtop 175
+410628, Powheg+Pythia8 All hadronic mttbar slice 1.3 - 1.5 TeV
+410629, Powheg+Pythia8 All hadronic mttbar slice 1.5 - 1.7 TeV
+410630, Powheg+Pythia8 All hadronic mttbar slice 1.7 - 2.0 TeV
+410631, Powheg+Pythia8 All hadronic mttbar slice 2.0 - 14.0 TeV
+410633, PW+PY8 no-all hadronic mttbar slice 1.1 - 1.3 TeV 22/01/18 ATLMCPROD-5286
+410634, PW+PY8 no-all hadronic mttbar slice 1.3 - 1.5 TeV 22/01/18 ATLMCPROD-5286
+410635, PW+PY8 no-all hadronic mttbar slice 1.5 - 1.7 TeV 22/01/18 ATLMCPROD-5286
+410636, PW+PY8 no-all hadronic mttbar slice 1.7 - 2.0 TeV 22/01/18 ATLMCPROD-5286
+410637, PW+PY8 no-all hadronic mttbar slice 2.0 - 14.0 TeV 22/01/18 ATLMCPROD-5286
+410640, FCNC single top quark ug->t
+410641, FCNC single top quark cg->t
+410642, PW+PY8 t-chan, single top, (ATLMCPROD-5089), 1/02
+410643,	PW+PY8 t-chan, single anti-top, (ATLMCPROD-5089), 1/02
+410644,	PW+PY8 s-chan, single top, (ATLMCPROD-5090), 7/02
+410645,	PW+PY8 s-chan, single anti-top, (ATLMCPROD-5090), 7/02
+410646,	PW+PY8 Wt-chan DR, single top, (ATLMCPROD-5091), 16/02
+410647,	PW+PY8 Wt-chan DR, single anti-top, (ATLMCPROD-5091), 16/02
+410648,	PW+PY8 Wt-chan DR, single top, (ATLMCPROD-5091), 16/02, dilepton
+410649,	PW+PY8 Wt-chan DR, single anti-top, (ATLMCPROD-5091), 16/02, dilepton
+410650, aMcAtNloPythia8EvtGen_NNPDF30ME_A14_ug2gamt2gambWlnLH
+410651, aMcAtNloPythia8EvtGen_NNPDF30ME_A14_ug2gamt2gambWlnRH
+410652, aMcAtNloPythia8EvtGen_NNPDF30ME_A14_cg2gamt2gambWlnLH
+410653, aMcAtNloPythia8EvtGen_NNPDF30ME_A14_cg2gamt2gambWlnRH
+410654,	PW+PY8 Wt-chan DS, single top, (ATLMCPROD-5091), 16/02
+410655,	PW+PY8 Wt-chan DS, single anti-top, (ATLMCPROD-5091), 16/02
+410656,	PW+PY8 Wt-chan DS, single top, (ATLMCPROD-5091), 16/02, dilepton
+410657,	PW+PY8 Wt-chan DS, single anti-top, (ATLMCPROD-5091), 16/02, dilepton
+410658,	PW+PY8 t-chan, single top, (ATLMCPROD-5089 20/04), new width
+410659,	PW+PY8 t-chan, single anti-top, (ATLMCPROD-5089 20/04), new width
+410661, Sherpa 2.2.4 ttbar
+410662, Sherpa 2.2.4 ttbar
+410663, Sherpa 2.2.4 ttbar
+410664, Sherpa 2.2.4 ttbar
+410665, Sherpa 2.2.4 ttbar
+410666, Sherpa 2.2.4 ttbar
+410667, Sherpa 2.2.4 ttbar
+410668, Sherpa 2.2.4 ttbar
+410669, Sherpa 2.2.4 ttbar
+410670, Sherpa 2.2.4 ttbar
+410671, Sherpa 2.2.4 ttbar
+410672, Sherpa 2.2.4 ttbar
+410673, Sherpa 2.2.4 ttbar
+410674, Sherpa 2.2.4 ttbar
+410675, Sherpa 2.2.4 ttbar
+410676, Sherpa 2.2.4 ttbar
+410677, Sherpa 2.2.4 ttbar
+410678, Sherpa 2.2.4 ttbar
+410679, Sherpa 2.2.4 ttbar
+410680, Sherpa 2.2.4 ttbar
+410681, Sherpa 2.2.4 ttbar
+410682, Sherpa 2.2.4 ttbar
+410683, Sherpa 2.2.4 ttbar
+410684, Sherpa 2.2.4 ttbar
+410685, Sherpa 2.2.4 ttbar
+410686, Sherpa 2.2.4 ttbar
+410687, Sherpa 2.2.4 ttbar
+410688, Sherpa 2.2.4 ttbar
+410689, Sherpa 2.2.4 ttbar
+410690, Top Width (ATLMCPROD-5526 22/01/18)
+410691, Top Width (ATLMCPROD-5526 22/01/18)
+410692, FCNC tqH (H->VV) 2 lepton filter
+410693,	FCNC tqH (H->VV) 2 lepton filter
+410694,	FCNC tqH (H->VV) 2 lepton filter
+410695,	FCNC tqH (H->VV) 2 lepton filter
+410696, FCNC tqH inclusive uH
+410697, FCNC tqH inclusive ubarH
+410698, FCNC tqH inclusive cH
+410699, FCNC tqH inclusive cbarH
+410700 , FCNC tHq block
+410701 , FCNC tHq block
+410702 , FCNC tHq block
+410703 , FCNC tHq block
+410704 , FCNC tHq block
+410705 , FCNC tHq block
+410706 , FCNC tHq block
+410707 , FCNC tHq block
+410708 , FCNC tHq block
+410709 , FCNC tHq block
+410710 , FCNC tHq block
+410711 , FCNC tHq block
+410712 , FCNC tHq block
+410713 , FCNC tHq block
+410714 , FCNC tHq block
+410715 , FCNC tHq block
+410716 , FCNC tHq block
+410717 , FCNC tHq block
+410718 , FCNC tHq block
+410719 , FCNC tHq block
+410720 , FCNC tHq block
+410721 , FCNC tHq block
+410722 , FCNC tHq block
+410723 , FCNC tHq block
+410724 , FCNC tHq block
+410725 , FCNC tHq block
+410726 , FCNC tHq block
+410727 , FCNC tHq block
+410728 , FCNC tHq block
+410729 , FCNC tHq block
+410730 , FCNC tHq block
+410731 , FCNC tHq block
+410732 , FCNC tHq block
+410733 , FCNC tHq block
+410734 , FCNC tHq block
+410735 , FCNC tHq block
+410736 , FCNC tHq block
+410737 , FCNC tHq block
+410738 , FCNC tHq block
+410739 , FCNC tHq block
+410740 , FCNC tZ production
+410741 , FCNC tZ production
+410742 , FCNC tZ production
+410743 , FCNC tZ production
+410744 , FCNC tZ production
+410745 , FCNC tZ production
+410746 , FCNC tZ production
+410747 , FCNC tZ production
+410748 , FCNC tZ production
+410749 , FCNC tZ production
+410750 , FCNC tZ production
+410751 , FCNC tZ production
+410752 , FCNC ttbar (13/12/17) Hyy
+410753 , FCNC ttbar (13/12/17) Hyy
+410754 , FCNC ttbar (13/12/17) Hyy
+410755 , FCNC ttbar (13/12/17) Hyy
+410756 , FCNC ttbar (13/12/17) Hyy
+410757 , FCNC ttbar (13/12/17) Hyy
+410758 , FCNC ttbar (13/12/17) Hyy
+410759 , FCNC ttbar (13/12/17) Hyy
+410760 , FCNC ttbar (20/12/17) Hbb
+410761 , FCNC ttbar (20/12/17) Hbb
+410762 , FCNC ttbar (20/12/17) Hbb
+410763 , FCNC ttbar (20/12/17) Hbb
+410764 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410765 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410766 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410767 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410768 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410769 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410770 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410771 , HT filtered all hadronic samples (28/02/17 ATLMCPROD-4974)
+410772 , ATLMCPROD-7949 by Serena Palazzo     11/10/2019
+410773 , ATLMCPROD-7949 by Serena Palazzo     11/10/2019
+410774 , ATLMCPROD-7949 by Serena Palazzo     11/10/2019
+410775 , MadGraph + Pythia8 ttbarLFV lept DF
+410780 , FCNC tZq block
+410781 , FCNC tZq block
+410782 , FCNC tZq block
+410783 , FCNC tZq block
+410784 , FCNC tZq block
+410785 , FCNC tZq block
+410786 , FCNC tZq block
+410787 , FCNC tZq block
+410788 , FCNC tZq block
+410789 , FCNC tZq block
+410790 , FCNC tZq block
+410791 , FCNC tZq block
+410792 , FCNC tZq block
+410793 , FCNC tZq block
+410794 , FCNC tZq block
+410795 , FCNC tZq block
+410796 , FCNC tZq block
+410797 , FCNC tZq block
+410798 , FCNC tZq block
+410799 , FCNC tZq block
+410800 , FCNC tZq block
+410801 , FCNC tZq block
+410802 , FCNC tZq block
+410803 , FCNC tZq block
+410804 , FCNC NLO tHq block
+410805 , FCNC NLO tHq block
+410806 , FCNC NLO tHq block
+410807 , FCNC NLO tHq block
+410808 , FCNC NLO tHq block
+410809 , FCNC NLO tHq block
+410810 , FCNC NLO tHq block
+410811 , FCNC NLO tHq block
+410812 , FCNC NLO tHq block
+410813 , FCNC NLO tHq block
+410814 , FCNC NLO tHq block
+410815 , FCNC NLO tHq block
+410816 , FCNC NLO tHq block
+410817 , FCNC NLO tHq block
+410818 , FCNC NLO tHq block
+410819 , FCNC NLO tHq block
+410820 , FCNC NLO tHq block
+410821 , FCNC NLO tHq block
+410822 , FCNC NLO tHq block
+410823 , FCNC NLO tHq block
+410824 , FCNC NLO tHq block
+410825 , FCNC NLO tHq block
+410826 , FCNC NLO tHq block
+410827 , FCNC NLO tHq block
+410828 , FCNC NLO tHq block
+410829 , FCNC NLO tHq block
+410830 , FCNC NLO tHq block
+410831 , FCNC NLO tHq block
+410832 , FCNC NLO tHq block
+410833 , FCNC NLO tHq block
+410834 , FCNC NLO tHq block
+410835 , FCNC NLO tHq block
+410836 , FCNC NLO tHq block
+410837 , FCNC NLO tHq block
+410838 , FCNC NLO tHq block
+410839 , FCNC NLO tHq block
+410840 , FCNC NLO tHq block
+410841 , FCNC NLO tHq block
+410842 , FCNC NLO tHq block
+410843 , FCNC NLO tHq block
+410844 , FCNC NLO tHq block
+410845 , FCNC NLO tHq block
+410846 , FCNC NLO tHq block
+410847 , FCNC NLO tHq block
+410848 , FCNC NLO tHq block
+410849 , FCNC NLO tHq block
+410850 , FCNC NLO tHq block
+410851 , FCNC NLO tHq block
+410852 , FCNC NLO tHq block
+410853 , FCNC NLO tHq block
+410854 , FCNC NLO tHq block
+410855 , FCNC NLO tHq block
+410856 , FCNC NLO tHq block
+410857 , FCNC NLO tHq block
+410858 , FCNC NLO tHq block
+410859 , FCNC NLO tHq block
+410860 , FCNC NLO tHq block
+410861 , FCNC NLO tHq block
+410862 , FCNC NLO tHq block
+410863 , FCNC NLO tHq block
+410864 , FCNC NLO tHq block
+410865 , FCNC NLO tHq block
+410866 , FCNC NLO tHq block
+410867 , FCNC NLO tHq block
+410868 , FCNC NLO tHq block
+410869 , FCNC NLO tHq block
+410870 , FCNC NLO tHq block
+410871 , FCNC NLO tHq block
+410872 , FCNC NLO tHq block
+410873 , FCNC NLO tHq block
+410874 , FCNC NLO tHq block
+410875 , FCNC NLO tHq block
+410876 , FCNC NLO tHq block
+410877 , FCNC NLO tHq block
+410878 , FCNC NLO tHq block
+410879 , FCNC NLO tHq block
+410880 , FCNC NLO tHq block
+410881 , FCNC NLO tHq block
+410882 , FCNC NLO tHq block
+410883 , FCNC NLO tHq block
+410884 , FCNC NLO tZq block
+410885 , FCNC NLO tZq block
+410886 , FCNC NLO tZq block
+410887 , FCNC NLO tZq block
+410888 , FCNC NLO tZq block
+410889 , FCNC NLO tZq block
+410890 , FCNC NLO tZq block
+410891 , FCNC NLO tZq block
+410892 , FCNC NLO tZq block
+410893 , FCNC NLO tZq block
+410894 , FCNC NLO tZq block
+410895 , FCNC NLO tZq block
+410896 , FCNC NLO tZq block
+410897 , FCNC NLO tZq block
+410898 , FCNC NLO tZq block
+410899 , FCNC NLO tZq block
+410900 , FCNC NLO tZq block
+410901 , FCNC NLO tZq block
+410902 , FCNC NLO tZq block
+410903 , FCNC NLO tZq block
+410904 , FCNC NLO tZq block
+410905 , FCNC NLO tZq block
+410906 , FCNC NLO tZq block
+410907 , FCNC NLO tZq block
+410908 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410909 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410910 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410911 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410912 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410913 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410914 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410915 , t-channel Protos+Pythia8 SM sample (ATLMCPROD-5634, 29/03/18 JWH)
+410916 , t-channel Protos+Pythia8 non-SM sample (ATLMCPROD-6301, 20/08/18 NAA)
+410917 , t-channel Protos+Pythia8 non-SM sample (ATLMCPROD-6301, 20/08/18 NAA)
+410918 , t-channel Protos+Pythia8 non-SM sample (ATLMCPROD-6301, 20/08/18 NAA)
+410919 , t-channel Protos+Pythia8 non-SM sample (ATLMCPROD-6301, 20/08/18 NAA)
+410920 , t-channel Protos+Pythia8 non-SM sample (ATLMCPROD-6301, 20/08/18 NAA)
+410921 , FCNC NLO tZq block
+410922 , FCNC NLO tZq block
+410923 , FCNC NLO tZq block
+410924 , FCNC NLO tZq block
+410925 , FCNC NLO tZq block
+410926 , FCNC NLO tZq block
+410927 , FCNC NLO tZq block
+410928 , FCNC NLO tZq block
+410929 , FCNC NLO tZq block
+410930 , FCNC NLO tZq block
+410931 , FCNC NLO tZq block
+410932 , FCNC NLO tZq block
+410933 , FCNC NLO tZq block
+410934 , FCNC NLO tZq block
+410935 , FCNC NLO tZq block
+410936 , FCNC NLO tZq block
+410937 , FCNC NLO tZq block
+410938 , FCNC NLO tZq block
+410939 , FCNC NLO tZq block
+410940 , FCNC NLO tZq block
+410941 , FCNC NLO tZq block
+410942 , FCNC NLO tZq block
+410943 , FCNC NLO tZq block
+410944 , FCNC NLO tZq block
+410945 , FCNC NLO tZq block
+410946 , FCNC NLO tZq block
+410947 , FCNC NLO tZq block
+410948 , FCNC NLO tZq block
+410949 , FCNC NLO tZq block
+410950 , FCNC NLO tZq block
+410951 , FCNC NLO tZq block
+410952 , FCNC NLO tZq block
+410953 , FCNC NLO tZq block
+410954 , FCNC NLO tZq block
+410955 , FCNC NLO tZq block
+410956 , FCNC NLO tZq block
+410957 , FCNC NLO tZq block
+410958 , FCNC NLO tZq block
+410959 , FCNC NLO tZq block
+410960 , FCNC NLO tZq block
+410961 , FCNC NLO tZq block
+410962 , FCNC NLO tZq block
+410963 , FCNC NLO tZq block
+410964 , FCNC NLO tZq block
+410965 , FCNC NLO tZq block
+410966 , FCNC NLO tZq block
+410967 , FCNC NLO tZq block
+410968 , FCNC NLO tZq block
+410969 , FCNC NLO tZq block
+410970 , FCNC NLO tZq block
+410971 , FCNC NLO tZq block
+410972 , FCNC NLO tZq block
+410973 , FCNC NLO tZq block
+410974 , FCNC NLO tZq block
+410975 , FCNC NLO tZq block
+410976 , FCNC NLO tZq block
+410977 , FCNC NLO tZq block
+410978 , FCNC NLO tZq block
+410979 , FCNC NLO tZq block
+410980 , FCNC NLO tGammaq block
+410981 , FCNC NLO tGammaq block
+410982 , FCNC NLO tGammaq block
+410983 , FCNC NLO tGammaq block
+410984 , FCNC NLO tGammaq block
+410985 , FCNC NLO tGammaq block
+410986 , FCNC NLO tGammaq block
+410987 , FCNC NLO tGammaq block
+410988 , FCNC NLO tGammaq block
+410989 , FCNC NLO tGammaq block
+410990 , FCNC NLO tGammaq block
+410991 , FCNC NLO tGammaq block
+410992 , FCNC NLO tGammaq block
+410993 , FCNC NLO tGammaq block
+410994 , FCNC NLO tGammaq block
+410995 , FCNC NLO tGammaq block
+410996 , t-channel Protos+Pythia8 non-SM sample (ATLMCPROD-6301, 20/08/18 NAA)
+410557 , PWG+HW7 photon fix (single lepton)
+410558 , PWG+HW7 photon fix (dilepton)
+410559 , PWG+HW7 photon fix (all-hadronic)
+410396 , tt+gamma MG+Herwig7 (all-hadronic)
+410410 , tt+gamma MG+Py8 varUp (all-hadronic)
+410411 , tt+gamma MG+Py8 varDown (all-hadronic)
+
+# =================================================================
+# DSIDs 411xxx
+# ================================================================
+411000 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411001 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411002 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411003 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411004 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411005 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411006 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411007 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411008 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411009 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411010 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411011 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411012 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411013 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411014 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411015 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411016 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411017 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411018 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411019 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411020 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411021 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411022 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411023 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411024 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411025 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411026 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411027 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411028 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411029 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411030 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411031 , ttbar CR PW+PY8 (9/3/2017 ATLMCPROD-5734)
+411032 , t-chan PW+H7 (14/3/2017 FF, keep order)
+411033 , t-chan PW+H7 (14/3/2017 FF, keep order)
+411034 , s-chan PW+H7 (14/3/2017 ATLMCPROD-5735)
+411035 , s-chan PW+H7 (14/3/2017 ATLMCPROD-5735)
+411036 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411037 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411038 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411039 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411040 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411041 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411042 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411043 , Wt-chan PW+H7 (14/3/2017 FF keep order)
+411044 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411045 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411046 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411047 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411048 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411049 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411050 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411051 , ttbar  varied top mass  single lepton (ATLMCPROD-5582 09/04/18)
+411052 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411053 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411054 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411055 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411056 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411057 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411058 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411059 , ttbar  varied top mass dilepton (ATLMCPROD-5582 09/04/18)
+411060 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411061 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411062 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411063 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411064 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411065 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411066 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411067 , ttbar  varied top mass all-had (ATLMCPROD-5582 09/04/18)
+411068 , ttbb with OpenLoops 4FS (ATLMCPROD-5843 09/04/18)
+411069 , ttbb with OpenLoops 4FS (ATLMCPROD-5843 09/04/18)
+411070 , ttbb with OpenLoops 4FS (ATLMCPROD-5843 09/04/18)
+411072 , ttbar 5 TeV cross-section measurement  (ATLMCPROD-5801 29/04/18)
+411073 , PW+PY8 HF filter single-lep (ATLMCPROD-5665 24/05/2018)
+411074 , PW+PY8 HF filter single-lep (ATLMCPROD-5665 24/05/2018)
+411075 , PW+PY8 HF filter single-lep (ATLMCPROD-5665 24/05/2018)
+411076 , PW+PY8 HF filter dilep (ATLMCPROD-5665 24/05/2018)
+411077 , PW+PY8 HF filter dilep (ATLMCPROD-5665 24/05/2018)
+411078 , PW+PY8 HF filter dilep (ATLMCPROD-5665 24/05/2018)
+411079 , PW+PY8 HF filter all-had (ATLMCPROD-5665 24/05/2018)
+411080 , PW+PY8 HF filter all-had (ATLMCPROD-5665 24/05/2018)
+411081 , PW+PY8 HF filter all-had (ATLMCPROD-5665 24/05/2018)
+411082 , PW+H7 HF filter single-lep (ATLMCPROD-5665 24/05/2018)
+411083 , PW+H7 HF filter single-lep (ATLMCPROD-5665 24/05/2018)
+411084 , PW+H7 HF filter single-lep (ATLMCPROD-5665 24/05/2018)
+411085 , PW+H7 HF filter dilep (ATLMCPROD-5665 24/05/2018)
+411086 , PW+H7 HF filter dilep (ATLMCPROD-5665 24/05/2018)
+411087 , PW+H7 HF filter dilep (ATLMCPROD-5665 24/05/2018)
+411088 , PW+H7 HF filter all-had (ATLMCPROD-5665 24/05/2018)
+411089 , PW+H7 HF filter all-had (ATLMCPROD-5665 24/05/2018)
+411090 , PW+H7 HF filter all-had (ATLMCPROD-5665 24/05/2018)
+411091 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411092 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411093 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411094 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411095 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411096 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411097 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411098 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411099 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411100 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411101 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411102 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411103 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411104 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411105 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411106 , PW+PY8  single top t-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411107 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411108 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411109 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411110 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411111 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411112 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411113 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411114 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411115 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411116 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411117 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411118 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411119 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411120 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411121 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411122 , PW+PY8  single top tW-chan varied top mass (ATLMCPROD-5582 30/05/2018)
+411123 , FCNC single top quark ug->t (ATLMCPROD-6057)
+411124 , FCNC single top quark cg->t (ATLMCPROD-6057)
+411125 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411126 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411127 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411128 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411129 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411130 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411131 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411132 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411133 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411134 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411135 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411136 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411137 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411138 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411139 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411140 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411141 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411142 , Ttbar var top mass, PW+H7 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411143 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411144 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411145 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411146 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411147 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411148 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411149 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411150 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411151 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411152 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411153 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411154 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411155 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411156 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411157 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411158 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411160 , Ttbar var top mass, PW+PY8 J/psi filter, nonall had, (ATLMCPROD-6119 25/07)
+411161 , ttbar FSR variation samples with Powheg+Pythia8, (ATLMCPROD-6177 08/08)
+411162 , ttbar FSR variation samples with Powheg+Pythia8, (ATLMCPROD-6177 08/08)
+411163 , ttbar FSR variation samples with Powheg+Pythia8, (ATLMCPROD-6177 08/08)
+411164 , ttbar FSR variation samples with Powheg+Pythia8, (ATLMCPROD-6177 08/08)
+411165 , ttbar FSR variation samples with Powheg+Pythia8, (ATLMCPROD-6177 08/08)
+411166 , ttbar FSR variation samples with Powheg+Pythia8, (ATLMCPROD-6177 08/08)
+411167 , assigned for Powheg+Herwig7.1.3 (angular ordered shower) sample, (ATLMCPROD-6239 09/08)
+411168 , assigned for Powheg+Herwig7.1.3 (angular ordered shower) sample, (ATLMCPROD-6239 09/08)
+411169 , assigned for Pythia8 ttbar nonallhad sample with refitted b-fragmentation, (ATLMCPROD-6428 02/10)
+411170 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411171 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411172 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411173 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411174 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411175 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411176 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411177 , ttbar FCNC, bWqH(tautau), (ATLMCPROD-6235 14/08/2018)
+411178 , ttbb 4FS PW+PY8, (ATLMCPROD-7240 29/03/13)
+411179 , ttbb 4FS PW+PY8, (ATLMCPROD-7240 29/03/13)
+411180 , ttbb 4FS PW+PY8, (ATLMCPROD-7240 29/03/13)
+411181 , PW+PY8 (DR) HT filter top	(ATLMCPROD-5692 02/10/2018)
+411182 , PW+PY8 (DR) HT filter top	(ATLMCPROD-5692 02/10/2018)
+411183 , PW+PY8 (DR) HT filter top	(ATLMCPROD-5692 02/10/2018)
+411184 , PW+PY8 (DR) HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411185 , PW+PY8 (DR) HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411186 , PW+PY8 (DR) HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411187 , PW+PY8 (DR) MET filter top	(ATLMCPROD-5692 02/10/2018)
+411188 , PW+PY8 (DR) MET filter top	(ATLMCPROD-5692 02/10/2018)
+411189 , PW+PY8 (DR) MET filter top	(ATLMCPROD-5692 02/10/2018)
+411190 , PW+PY8 (DR) MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411191 , PW+PY8 (DR) MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411192 , PW+PY8 (DR) MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411193 , PW+PY8 (DS) HT filter top	(ATLMCPROD-5692 02/10/2018)
+411194 , PW+PY8 (DS) HT filter top	(ATLMCPROD-5692 02/10/2018)
+411195 , PW+PY8 (DS) HT filter top	(ATLMCPROD-5692 02/10/2018)
+411196 , PW+PY8 (DS) HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411197 , PW+PY8 (DS) HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411198 , PW+PY8 (DS) HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411199 , PW+PY8 (DS) MET filter top	(ATLMCPROD-5692 02/10/2018)
+411200 , PW+PY8 (DS) MET filter top	(ATLMCPROD-5692 02/10/2018)
+411201 , PW+PY8 (DS) MET filter top	(ATLMCPROD-5692 02/10/2018)
+411202 , PW+PY8 (DS) MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411203 , PW+PY8 (DS) MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411204 , PW+PY8 (DS) MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411205 , PW+PH7 HT filter top	(ATLMCPROD-5692 02/10/2018)
+411206 , PW+PH7 HT filter top	(ATLMCPROD-5692 02/10/2018)
+411207 , PW+PH7 HT filter top	(ATLMCPROD-5692 02/10/2018)
+411208 , PW+PH7 HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411209 , PW+PH7 HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411210 , PW+PH7 HT filter antitop	(ATLMCPROD-5692 02/10/2018)
+411211 , PW+PH7 MET filter top	(ATLMCPROD-5692 02/10/2018)
+411212 , PW+PH7 MET filter top	(ATLMCPROD-5692 02/10/2018)
+411213 , PW+PH7 MET filter top	(ATLMCPROD-5692 02/10/2018)
+411214 , PW+PH7 MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411215 , PW+PH7 MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411216 , PW+PH7 MET filter antitop	(ATLMCPROD-5692 02/10/2018)
+411217 , PW LHE files tW top DR	(ATLMCPROD-5692 12/10/2018)
+411218 , PW LHE files tW antitop DR	(ATLMCPROD-5692 12/10/2018)
+411219 , PW LHE files tW top DS	(ATLMCPROD-5692 12/10/2018)
+411220 , PW LHE files tW antitop DS	(ATLMCPROD-5692 12/10/2018)
+411221 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411222 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411223 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411224 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411225 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411226 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411227 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411228 , ATLMCPROD-7104 by F. La Ruffa 19/02/2019
+411229 , ATLMCPROD-7119 by F. La Ruffa 25/02/2019
+411230 , ATLMCPROD-7119 by F. La Ruffa 25/02/2019
+411231 , ATLMCPROD-7119 by F. La Ruffa 25/02/2019
+411232 , ATLMCPROD-7119 by F. La Ruffa 25/02/2019
+411233 , ATLMCPROD-7198 by NA Asbah 18/03/2019
+411234 , ATLMCPROD-7198 by NA Asbah 18/03/2019
+411235 , Reserved by NA Asbah 18/03/2019
+411236 , Reserved by NA Asbah 18/03/2019
+411237 , Reserved by NA Asbah 18/03/2019
+411238 , Reserved by NA Asbah 18/03/2019
+411239 , Reserved by NA Asbah 18/03/2019
+411240 , Reserved by NA Asbah 18/03/2019
+411241 , Reserved by NA Asbah 18/03/2019
+411242 , Reserved by NA Asbah 18/03/2019
+411243 , Reserved by NA Asbah 18/03/2019
+411244 , Reserved by NA Asbah 18/03/2019
+411245 , Reserved by NA Asbah 18/03/2019
+411246 , Reserved by NA Asbah 18/03/2019
+411247 , Reserved by NA Asbah 18/03/2019
+411248 , Reserved by NA Asbah 18/03/2019
+411249 , Reserved by NA Asbah 18/03/2019
+411250 , Reserved by NA Asbah 18/03/2019
+411251 , Reserved by NA Asbah 18/03/2019
+411252 , Reserved by NA Asbah 18/03/2019
+411253 , Reserved by NA Asbah 18/03/2019
+411254 , Reserved by NA Asbah 18/03/2019
+411255 , Reserved by NA Asbah 18/03/2019
+411256 , Reserved by NA Asbah 18/03/2019
+411257 , Reserved by NA Asbah 18/03/2019
+411258 , Reserved by NA Asbah 18/03/2019
+411259 , Reserved by NA Asbah 18/03/2019
+411260 , Reserved by NA Asbah 18/03/2019
+411261 , Reserved by NA Asbah 18/03/2019
+411262 , Reserved by NA Asbah 18/03/2019
+411263 , Reserved by NA Asbah 18/03/2019
+411264 , Reserved by NA Asbah 18/03/2019
+411265 , Reserved by NA Asbah 18/03/2019
+411266 , Reserved by NA Asbah 18/03/2019
+411267 , Reserved by NA Asbah 18/03/2019
+411268 , Reserved by NA Asbah 18/03/2019
+411269 , Reserved by NA Asbah 18/03/2019
+411270 , Reserved by NA Asbah 18/03/2019
+411271 , Reserved by NA Asbah 18/03/2019
+411272 , Reserved by NA Asbah 18/03/2019
+411273 , Reserved by NA Asbah 18/03/2019
+411274 , Reserved by NA Asbah 18/03/2019
+411275 , ATLMCPROD-7240 by Francesco La Ruffa 03/05/2019
+411276 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411277 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411278 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411279 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411280 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411281 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411282 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411283 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411284 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411285 , ATLMCPROD-7200 by Francesco La Ruffa 09/05/2019
+411286 , ATLMCPROD-7430 by Serena Palazzo     17/05/2019
+411287 , ATLMCPROD-7623 by Serena Palazzo     02/07/2019
+411288 , ATLMCPROD-7678 by Olga Bessidskaia Bylund 18/07/2019
+411289 , ATLMCPROD-7678 by Olga Bessidskaia Bylund 18/07/2019
+411290 , ATLMCPROD-7678 by Olga Bessidskaia Bylund 18/07/2019
+411291 , ATLMCPROD-7678 by Olga Bessidskaia Bylund 18/07/2019
+411292 , ATLMCPROD-7679 by Serena Palazzo     17/07/2019
+411293 , ATLMCPROD-7679 by Serena Palazzo     17/07/2019
+411294 , ATLMCPROD-7679 by Serena Palazzo     17/07/2019
+411295 , ATLMCPROD-7679 by Serena Palazzo     17/07/2019
+411296 , ATLMCPROD-7704 by Serena Palazzo     29/07/2019
+411297 , ATLMCPROD-7704 by Serena Palazzo     29/07/2019
+411298 , ATLMCPROD-7704 by Serena Palazzo     29/07/2019
+411299 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411300 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411301 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411302 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411303 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411304 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411305 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411306 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411307 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411308 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411309 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411310 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411311 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411312 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411313 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411314 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411315 , ATLMCPROD-7725 by Serena Palazzo     31/07/2019
+411316 , ATLMCPROD-7855 by Serena Palazzo     13/09/2019
+411317 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411318 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411319 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411320 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411321 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411322 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411323 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411324 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411325 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411326 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411327 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411328 , ATLMCPROD-7883 by Serena Palazzo     23/09/2019
+411329 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411330 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411331 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411332 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411333 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411334 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411335 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411336 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411337 , ATLMCPROD-7884 by Serena Palazzo     23/09/2019
+411338 , ATLMCPROD-7914 by Serena Palazzo     01/10/2019
+411339 , ATLMCPROD-7914 by Serena Palazzo     01/10/2019
+411340 , ATLMCPROD-7949 by Serena Palazzo     11/10/2019
+411341 , ATLMCPROD-7949 by Serena Palazzo     11/10/2019
+411342 , ATLMCPROD-7949 by Serena Palazzo     11/10/2019
+411343 , ATLMCPROD-7964 by Olga Bessidskaia Bylund 15/10/2019
+411344 , ATLMCPROD-7964 by Olga Bessidskaia Bylund 15/10/2019
+411345 , ATLMCPROD-7964 by Olga Bessidskaia Bylund 15/10/2019
+411346 , ATLMCPROD-8039 by Serena Palazzo 04/11/2019
+411347 , ATLMCPROD-7964 by Serena Palazzo 08/11/2019
+411348 , ATLMCPROD-7964 by Serena Palazzo 08/11/2019
+411349 , ATLMCPROD-7964 by Serena Palazzo 08/11/2019
+411350 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411351 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411352 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411353 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411354 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411355 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411356 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411357 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411358 , ATLMCPROD-7949 by Serena Palazzo 08/11/2019
+411359 , ATLMCPROD-7678 by Serena Palazzo 02/12/2019
+411360 , ATLMCPROD-7678 by Serena Palazzo 02/12/2019
+411361 , ATLMCPROD-6391 by Serena Palazzo 10/12/2019
+411362 , ATLMCPROD-6391 by Serena Palazzo 10/12/2019
+411363 , ATLMCPROD-8265 by Serena Palazzo 13/02/2020
+411364 , ATLMCPROD-8265 by Serena Palazzo 13/02/2020
+411365 , ATLMCPROD-8265 by Serena Palazzo 13/02/2020
+411366 , ATLMCPROD-8265 by Serena Palazzo 13/02/2020
+411367 , ATLMCPROD-8438 by Serena Palazzo 17/04/2020
+411368 , ATLMCPROD-8438 by Serena Palazzo 17/04/2020
+411369 , ATLMCPROD-8483 by Baptiste Ravina 05/05/2020
+411370 , ATLMCPROD-8483 by Baptiste Ravina 05/05/2020
+411371 , ATLMCPROD-8483 by Baptiste Ravina 05/05/2020
+411372 , ATLMCPROD-8483 by Baptiste Ravina 05/05/2020
+411373 , ATLMCPROD-8483 by Baptiste Ravina 06/05/2020
+411374 , ATLMCPROD-8483 by Baptiste Ravina 06/05/2020
+411375 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411376 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411377 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411378 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411379 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411380 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411381 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411382 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411383 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411384 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411385 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411386 , ATLMCPROD-8522 by Baptiste Ravina 29/05/2020
+411387 , ATLMCPROD-8549 by Baptiste Ravina 01/06/2020
+411388 , ATLMCPROD-8549 by Baptiste Ravina 01/06/2020
+411389 , ATLMCPROD-8549 by Baptiste Ravina 01/06/2020
+411390 , ATLMCPROD-8549 by Baptiste Ravina 01/06/2020
+411391 , ATLMCPROD-8573 by Olga Bessidskaia Bylund 05/06/2020
+411392 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411393 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411394 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411395 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411396 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411397 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411398 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411399 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411400 , ATLMCPROD-8522 by Baptiste Ravina 22/06/2020
+411401 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411402 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411403 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411404 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411405 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411406 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411407 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411408 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411409 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411410 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411411 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411412 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411413 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411414 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411415 , Reserved for ATLMCPROD-8833 by Baptiste Ravina 26/10/2020
+411416 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411417 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411418 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411419 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411420 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411421 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411422 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411423 , ATLMCPROD-8920 by Baptiste Ravina 25/11/2020
+411424 , ATLMCPROD-8920 by Baptiste Ravina 03/12/2020
+411425 , ATLMCPROD-8920 by Baptiste Ravina 03/12/2020
+411426 , ATLMCPROD-8920 by Baptiste Ravina 03/12/2020
+411427 , ATLMCPROD-8920 by Baptiste Ravina 03/12/2020
+
+
+# =================================================================
+# DSIDs 412xxx
+# ================================================================
+412000 , Wt-chan (Incl) MG+PY8 (19/3/2017 ATLMCPROD-5625)
+412001 , Wt-chan (dil)  MG+PY8 (19/3/2017 ATLMCPROD-5625)
+412002 , Wt-chan (Incl) new HT scales MG+PY8 (9/5/2018 ATLMCPROD-5582)
+412003 , Wt-chan (dil)  new HT scales MG+PY8 (9/5/2018 ATLMCPROD-5582)
+412004 , t-chan , (21/06/2018 ATLMCPROD-6018)
+412005 , s-chan , (26/06/2018 ATLMCPROD-6019)
+412006 , ATLMCPROD-7714 by Olga Bessidskaia Bylund 30/07/2019
+412007 , ATLMCPROD-7714 by Olga Bessidskaia Bylund 30/07/2019
+412008 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412009 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412010 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412011 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412012 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412013 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412014 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412015 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412016 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412017 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412018 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412019 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412020 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412021 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412022 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412023 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412024 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412025 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412026 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412027 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412028 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412029 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412030 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412031 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412032 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412033 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412034 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412035 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412036 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412037 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412038 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412039 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412040 , tt+ll EFT (OTF) (ATLMCPROD-6048 06/06/2018)
+412041 , ttbar + photon (ATLMCPROD-6092 24/06/2018)
+412042 , ttbar + photon	(ATLMCPROD-6092	24/06/2018)
+412043 , MadGraph5+Pythia8 4tops (ATLMCPROD-6093)
+412044 , MadGraph5+Herwig7 4tops (ATLMCPROD-6093)
+412045 , aMC@NLO+Pythia8 4tops (ATLMCPROD-6093)
+412046 , aMC@NLO+Herwig7 4tops (ATLMCPROD-6093)
+412047 , aMC@NLO+Herwig7 tW-chan (ATLMCPROD-6079 26/07/2018)
+412048 , aMC@NLO+Herwig7 t-chan (ATLMCPROD-6079 04/07/2018)
+412049 , aMC@NLO+Herwig7 s-chan (ATLMCPROD-6078 04/07/2018)
+412050 , aMC@NLO+Herwig7 tW-chan, dilep, (ATLMCPROD-6079 26/07/2018)
+412063 , aMC@NLO+Pythia, tZq, (ATLMCPROD-5326 31/10/2018)
+412064 , aMC@NLO+Pythia, tZq, (ATLMCPROD-5326 31/10/2018)
+412065 , aMC@NLO+Pythia, tZq, (ATLMCPROD-5326 31/10/2018)
+412066 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412067 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412068 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412069 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412070 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412071 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412072 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412073 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412074 , aMC@NLO+Pythia, ttbar+HF filtered samples, (ATLMCPROD-6625 07/11/2018)
+412075 , aMC@NLO+Pythia, t-channel aMC@NLO+Pythia8 EFT, (ATLMCPROD-6792 07/12/2018)
+412076 , aMC@NLO+Pythia, t-channel aMC@NLO+Pythia8 EFT, (ATLMCPROD-6792 07/12/2018)
+412077 , aMC@NLO+Pythia, t-channel aMC@NLO+Pythia8 EFT, (ATLMCPROD-6792 07/12/2018)
+412078 , aMC@NLO+Pythia, t-channel aMC@NLO+Pythia8 EFT, (ATLMCPROD-6792 07/12/2018)
+412079 , aMC@NLO+Pythia, t-channel aMC@NLO+Pythia8 EFT, (ATLMCPROD-6792 07/12/2018)
+412080 , aMC@NLO+Pythia, t-channel aMC@NLO+Pythia8 EFT, (ATLMCPROD-6792 07/12/2018)
+412081 , reserved for (ATLMCPROD-6630 13/12/2018)
+412082 , reserved for (ATLMCPROD-6630 13/12/2018)
+412083 , reserved for (ATLMCPROD-6630 13/12/2018)
+412084 , reserved for (ATLMCPROD-6630 13/12/2018)
+412085 , reserved for (ATLMCPROD-6630 13/12/2018)
+412086 , reserved for (ATLMCPROD-6630 13/12/2018)
+412087 , reserved for (ATLMCPROD-6630 13/12/2018)
+412088 , reserved for (ATLMCPROD-6630 13/12/2018)
+412089 , reserved for (ATLMCPROD-6841 21/12/2018)
+412090 , reserved by F. La Ruffa on 19/02/2019
+412091 , reserved by F. La Ruffa on 19/02/2019
+412092 , reserved by F. La Ruffa on 19/02/2019
+412093 , reserved by F. La Ruffa on 19/02/2019
+412094 , reserved by F. La Ruffa on 19/02/2019
+412095 , reserved by F. La Ruffa on 19/02/2019
+412096 , reserved by F. La Ruffa on 19/02/2019
+412097 , reserved by F. La Ruffa on 19/02/2019
+412098 , reserved by NA. on 09/03/2019
+412099 , reserved by NA. on 09/03/2019
+412100 , reserved by NA. on 09/03/2019
+412101 , reserved by NA. on 09/03/2019
+412102 , reserved by NA. on 09/03/2019
+412103 , reserved by NA. on 09/03/2019
+412104 , reserved by NA. on 09/03/2019
+412105 , reserved by NA. on 09/03/2019
+412106 , reserved by NA. on 12/03/2019
+412107 , reserved by NA. on 12/03/2019
+412108 , reserved by NA. on 12/03/2019
+412109 , reserved by NA. on 12/03/2019
+412110 , reserved by NA. on 12/03/2019
+412111 , reserved by NA. on 12/03/2019
+412112 , reserved by NA. on 13/03/2019
+412113 , reserved by NA. on 13/03/2019
+412114 , reserved by NA. on 13/03/2019
+412115 , reserved by NA. on 26/03/2019
+412116 , by F. La Ruffa (ATLMCPROD-7244 01/04/2019)
+412117 , by F. La Ruffa (ATLMCPROD-7244 01/04/2019)
+412118 , by NA (ATLMCPROD-7290 10/04/2019)
+412119 , by NA (ATLMCPROD-7290 10/04/2019)
+412120 , by NA (ATLMCPROD-7377 29/04/2019)
+412121 , ATLMCPROD-7244 by F. La Ruffa 04/05/2019
+412122 , ATLMCPROD-7481 by Serena Palazzo 27/05/2019
+412123 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412124 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412125 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412126 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412127 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412128 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412129 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412130 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412131 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412132 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412133 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412134 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412135 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412136 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412137 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412138 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412139 , ATLMCPROD-7659 by Serena Palazzo 12/07/2019
+412140 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412141 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412142 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412143 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412144 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412145 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412146 , ATLMCPROD-7672 by Olga Bessidskaia Bylund 16/07/2019
+412147 , ATLMCPROD-7781 by Serena Palazzo 16/08/2019
+412148 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412149 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412150 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412151 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412152 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412153 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412154 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412155 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412156 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412157 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412158 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412159 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412160 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412161 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412162 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412163 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412164 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412165 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412166 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412167 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412168 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412169 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412170 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412171 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412172 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412173 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412174 , ATLMCPROD-7828 by Serena Palazzo 05/09/2019
+412175 , ATLMCPROD-7855 by Serena Palazzo 13/09/2019
+412176 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412177 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412178 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412179 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412180 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412181 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412182 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412183 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412184 , ATLMCPROD-7884 by Serena Palazzo 23/09/2019
+412185 , ATLMCPROD-7914 by Serena Palazzo 01/10/2019
+412186 , ATLMCPROD-7914 by Serena Palazzo 01/10/2019
+412187 , ATLMCPROD-7939 by Serena Palazzo 14/10/2019
+412188 , ATLMCPROD-7939 by Serena Palazzo 14/10/2019
+412189 , ATLMCPROD-7939 by Serena Palazzo 14/10/2019
+412190 , ATLMCPROD-7939 by Serena Palazzo 14/10/2019
+412191 , ATLMCPROD-8140 by Serena Palazzo 04/12/2019
+412192 , ATLMCPROD-8140 by Serena Palazzo 04/12/2019
+412193 , ATLMCPROD-8140 by Serena Palazzo 04/12/2019
+412194 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412195 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412196 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412197 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412198 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412199 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412200 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412201 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412202 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412203 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412204 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412205 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412206 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412207 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412208 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412209 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412210 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412211 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412212 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412213 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412214 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412215 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412216 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412217 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412218 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412219 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412220 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412221 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412222 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412223 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412224 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412225 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412226 , ATLMCPROD-8271 by Olga Bessidskaia Bylund 06/02/2020
+412227 , Reserved for ATLMCPROD-8564 by Baptiste Ravina 01/06/2020
+412228 , Reserved for ATLMCPROD-8564 by Baptiste Ravina 01/06/2020
+# =================================================================
+# DSIDs 413xxx
+# ================================================================
+413000 , ttV (ttW NLO inclusive) Sherpa 2.2.5 (13/11/2018 ATLMCPROD-6611)
+413001 , ttV (ttW 0,1jNLO) Sherpa 2.2.5 (13/11/2018 ATLMCPROD-6611)
+413002 , ttZ (ttll-NLO) Sherpa 2.2.5 (03/12/2018 ATLMCPROD-6768)
+413003 , ttZ (ttll-NLO) Sherpa 2.2.5 (03/12/2018 ATLMCPROD-6768)
+413004 , ttZ(nn,qq)-NLO Sherpa 2.2.5 (02/01/2019 ATLMCPROD-7006)
+413005 , ATLMCPROD-7074 reserved by NA 02/12/2019
+413006 , ATLMCPROD-7074 reserved by NA 02/12/2019
+413007 , ATLMCPROD-7074 reserved by NA 02/15/2019
+413008 , ATLMCPROD-7074 reserved by NA 02/15/2019
+413010 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413011 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413012 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413013 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413014 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413015 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413016 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413017 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413018 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413019 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413020 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413021 , ATLMCPROD-7265 reserved by NA 04/05/2019
+413022 , by F. La Ruffa, ttZ (ttll-NLO) Sherpa 2.2.1 (12/04/2019 ATLMCPROD-6768)
+413023 , by F. La Ruffa, ttZ (ttll-NLO) Sherpa 2.2.1 (12/04/2019 ATLMCPROD-6768)
+413024 , by F. La Ruffa, ttZ(nn,nq)-NLO Sherpa 2.2.1 (12/04/2019 ATLMCPROD-7006)
+413025 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413026 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523) 
+413027 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413028 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413029 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413030 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413031 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413032 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413033 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413034 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413035 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413036 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413037 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413038 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413039 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413040 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413041 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413042 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413043 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413044 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413045 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413046 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413047 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413048 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413049 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413050 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413051 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413052 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413053 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413054 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413055 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413056 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413057 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413058 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413059 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413060 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413061 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413062 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413063 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413064 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413065 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413066 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413067 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413068 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413069 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413070 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413071 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413072 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413073 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413074 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413075 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413076 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413077 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413078 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413079 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413080 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413081 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413082 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413083 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413084 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413085 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413086 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413087 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413088 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413089 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413090 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413091 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413092 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413093 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413094 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413095 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+413096 , by F. La Ruffa, single top Sherpa 2.2.7 (05/06/2019 ATLMCPROD-7523)
+
+# =================================================================
+# DSIDs 414xxx
+# ================================================================
+
+414000, PowHel+Pythia8, ttbb all-had (ATLMCPROD-6282 14/08/2018)
+414001, ATLMCPROD-7906 by Serena Palazzo, 27/09/2019
+414002, ATLMCPROD-7906 by Serena Palazzo, 27/09/2019
+414003, ATLMCPROD-7906 by Serena Palazzo, 27/09/2019
+414004, ATLMCPROD-7906 by Serena Palazzo, 27/09/2019
+414005, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414006, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414007, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414008, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414009, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414010, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414011, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414012, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414013, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414014, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414015, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414016, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414017, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019
+414018, ATLMCPROD-7906 by Olga Bessidskaia Bylund, 04/10/2019

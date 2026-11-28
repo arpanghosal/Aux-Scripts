@@ -1,0 +1,78 @@
+@author: J. Donini, R. Schwienhorst, L. Mijovic
+
+last update DD.MM.YY 03.02.12
+-------------------------------------------------------------------------------------------------
+
+t-channel: N. Kidonakis, Phys. Rev. D 83, 091503(R) (2011) [arXiv:1103.2792 [hep-ph]] 
+s-channel: N. Kidonakis, Phys. Rev. D 81, 054028 (2010) [arXiv:1001.5034 [hep-ph]] 
+tW channel: N. Kidonakis, Phys. Rev. D 82, 054018 (2010) [arXiv:1005.4451 [hep-ph]] 
+
+Settings: m_top=172.5 GeV at 7 TeV LHC energy, MSTW 2008 NNLO pdf, as in the papers.
+For the ATLAS references the m_t=172.5 GeV, MSTW 2008 NNLO error set PDF and scale (independent mu_F and mu_R variation by 1/2 and 2) are added linearly. 
+
+Numbers decomposed in prod. channels and individual unc. sources:
+
+1) t-channel
+a) top: 41.92  [+- 0.38]  +- 0.83 (+1.59 -0.21) pb      
+b) antitop 22.65  [+- 0.23]   +- 0.50 (+0.68 -0.91)  pb 
+
+2) s-channel
+a) top: 3.19  [+- 0.07[   +- 0.06 (+0.13 -0.10) pb         
+b) antitop: 1.44  [+- 0.03[   +-0.01 (+0.06 -0.07) pb     
+ 
+3) tW production                                      
+a) top: 7.87 [+- 0.14] +- 0.20 (+0.55 -0.57) pb 
+b) same for antitop
+ 
+The first uncertainty is for the mass variation by +- 1 GeV.
+
+The second uncertainty is for the scale dependence, varying the scale between
+m/2 and 2m. The separate variation does not increase the uncertainty.
+The simultaneous variation, holding muF=muR, gives the full uncertainty range.
+
+The last uncertainty is due to pdf errors with 90% CL errors provided by MSTW 2008 NNLO pdf. 
+
+
+-------------------------------------------------------------------------------------------------
+
+MC10:
+Reference values: add scale and 68% PDF unc. linearly, do not include mass uncertainty
+
+1) t-channel: 64.57 + 2.71 - 2.01 pb
+2) s-channel:  4.63 + 0.19 - 0.17 pb
+3) Wt-chann.: 15.74 + 1.06 - 1.08 pb
+
+1) t-channel
+a) top: 41.92  [+- 0.38]  +- 0.83 (+0.97 -0.13) pb
+b) antitop 22.65  [+- 0.23]   +- 0.50  (+0.41 -0.55) pb
+
+2) s-channel
+a) top: 3.19  [+- 0.07]   +- 0.06  (+0.08 -0.06)  pb
+b) antitop: 1.44  [+- 0.03]   +-0.01  (+0.04 -0.04) pb
+ 
+3) tW production
+a) top: 7.87 [+- 0.14] +- 0.20 (+0.33 -0.34) pb
+b) antitop: same as for top
+
+-------------------------------------------------------------------------------------------------
+
+MC11:
+Reference values: add scale and 90% PDF unc. in quadrature, do not include mass uncertainty
+
+1) t-channel: 64.57 +2.63 -1.74 pb
+2) s-channel: 4.63 +0.20 -0.18 pb
+3) Wt-chann.: 15.74 +1.17 -1.21 pb
+
+1) t-channel
+a) top: 41.92  [+- 0.38]  +- 0.83 (+1.59 -0.21) pb      
+b) antitop 22.65  [+- 0.23]   +- 0.50 (+0.68 -0.91)  pb 
+
+2) s-channel
+a) top: 3.19  [+- 0.07]   +- 0.06 (+0.13 -0.10) pb         
+b) antitop: 1.44  [+- 0.03]   +-0.01 (+0.06 -0.07) pb     
+
+3) tW production                                      
+a) top: 7.87 [+- 0.14]  +- 0.20 (+0.55 -0.57) pb         
+b) same for antitop
+
+-------------------------------------------------------------------------------------------------

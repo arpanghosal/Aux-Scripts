@@ -1,0 +1,128 @@
++---------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                          | [DID TYPE]        |
+|---------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201_tid30655243_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724_tid30655718_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364_tid30654143_00  | DIDType.DATASET   |
++---------------------------------------------------------------------------------------------------------------------+-------------------+
++-----------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                            | [DID TYPE]        |
+|-----------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201_tid30655284_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724_tid30655763_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364_tid30654201_00  | DIDType.DATASET   |
++-----------------------------------------------------------------------------------------------------------------------+-------------------+
++----------------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                                 | [DID TYPE]        |
+|----------------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10201_tid30655318_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10724_tid30655796_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r9364_tid30654250_00  | DIDType.DATASET   |
++----------------------------------------------------------------------------------------------------------------------------+-------------------+
++----------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                           | [DID TYPE]        |
+|----------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201_tid30655351_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724_tid30655835_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364_tid30654303_00  | DIDType.DATASET   |
++----------------------------------------------------------------------------------------------------------------------+-------------------+
++---------------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                                | [DID TYPE]        |
+|---------------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10201_tid30655384_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r10724_tid30655876_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_e7400_a875_r9364_tid30654358_00  | DIDType.DATASET   |
++---------------------------------------------------------------------------------------------------------------------------+-------------------+
++-----------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                            | [DID TYPE]        |
+|-----------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201_tid30655420_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724_tid30655911_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364_tid30654409_00  | DIDType.DATASET   |
++-----------------------------------------------------------------------------------------------------------------------+-------------------+
++--------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                   | [DID TYPE]        |
+|--------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201_tid30655454_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724_tid30655954_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364_tid30654467_00  | DIDType.DATASET   |
++--------------------------------------------------------------------------------------------------------------+-------------------+
++------------------------------------------------------------------------------------------------------------------+-------------------+
+| SCOPE:NAME                                                                                                       | [DID TYPE]        |
+|------------------------------------------------------------------------------------------------------------------+-------------------|
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                      | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                       | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724                | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364                 | DIDType.CONTAINER |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10201_tid30655486_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r10724_tid30655992_00 | DIDType.DATASET   |
+| mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_e7400_a875_r9364_tid30654516_00  | DIDType.DATASET   |
++------------------------------------------------------------------------------------------------------------------+-------------------+
+ mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201             
+ mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724             
+ mc16_13TeV:mc16_13TeV.516243.MGPy8_tHq_leptons_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364              
+ mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201           
+ mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724           
+ mc16_13TeV:mc16_13TeV.516244.MGPy8_ttgamma_decay_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364            
+ mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10201     
+ mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10724     
+ mc16_13TeV:mc16_13TeV.516245.MGPy8_ttgamma_decay_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r9364      
+ mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201           
+ mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724           
+ mc16_13TeV:mc16_13TeV.516246.MGPy8_ttgamma_prod_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364            
+ mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10201      
+ mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r10724      
+ mc16_13TeV:mc16_13TeV.516247.MGPy8_ttgamma_prod_SMEFTsim_reweighted_prop.recon.AOD.e8470_a875_r9364       
+ mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201           
+ mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724           
+ mc16_13TeV:mc16_13TeV.516248.MGPy8_ttH_inclusive_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364            
+ mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                    
+ mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                    
+ mc16_13TeV:mc16_13TeV.516249.MGPy8_ttlv_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                     
+ mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10201                
+ mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_a875_r10724                
+ mc16_13TeV:mc16_13TeV.516250.MGPy8_ttwj_ewk_SMEFTsim_reweighted.recon.AOD.e8470_a875_r9364                 

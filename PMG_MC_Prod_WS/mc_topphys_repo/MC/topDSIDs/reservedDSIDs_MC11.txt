@@ -1,0 +1,126 @@
+# =================================================================
+# DSIDs 110xxx
+# =================================================================
+110287, t-channel Protos+Pythia anom. couplings (1.1:0:0:0)
+110288, t-channel Protos+Pythia anom. couplings (0.9:0:0:0)
+110289, t-channel Protos+Pythia anom. couplings (1:-0.8:0:0)
+110290, t-channel Protos+Pythia anom. couplings (1:-0.6:0:0)
+110291, t-channel Protos+Pythia anom. couplings (1:-0.4:0:0)
+110292, t-channel Protos+Pythia anom. couplings (1:-0.2:0:0)
+110293, t-channel Protos+Pythia anom. couplings (1:0:0:-0.4)
+110294, t-channel Protos+Pythia anom. couplings (1:0:0:-0.2)
+110295, t-channel Protos+Pythia anom. couplings (1:0:0:-1.0)
+110296, t-channel Protos+Pythia anom. couplings (1:0:0:-0.8)
+110297, t-channel Protos+Pythia anom. couplings (1:0:0:-0.6)
+110298, t-channel Protos+Pythia anom. couplings (1:0:0:-0.4)
+110299, t-channel Protos+Pythia anom. couplings (1:0:0:-0.2)
+110300, t-channel Protos+Pythia anom. couplings (1:-1.0:0:0)
+110242, t-channel (top) Powheg+Pythia scale variation samples
+110243, t-channel (top) Powheg+Pythia scale variation samples
+110244, t-channel (top) Powheg+Pythia scale variation samples
+110245, t-channel (top) Powheg+Pythia scale variation samples
+110246, t-channel (top) Powheg+Pythia scale variation samples
+110247, t-channel (top) Powheg+Pythia scale variation samples
+110248, t-channel (top) Powheg+Pythia scale variation samples
+110249, t-channel (top) Powheg+Pythia scale variation samples
+110250, t-channel (top) Powheg+Pythia scale variation samples
+110251, t-channel (top) Powheg+Pythia scale variation samples
+110252, t-channel (antitop) Powheg+Pythia scale variation samples
+110253, t-channel (antitop) Powheg+Pythia scale variation samples
+110254, t-channel (antitop) Powheg+Pythia scale variation samples
+110255, t-channel (antitop) Powheg+Pythia scale variation samples
+110256, t-channel (antitop) Powheg+Pythia scale variation samples
+110257, t-channel (antitop) Powheg+Pythia scale variation samples
+110258, t-channel (antitop) Powheg+Pythia scale variation samples
+110259, t-channel (antitop) Powheg+Pythia scale variation samples
+110260, t-channel (antitop) Powheg+Pythia scale variation samples
+110261, t-channel (antitop) Powheg+Pythia scale variation samples
+110020, !AlpgenHerwigpp
+110021, !AlpgenHerwigpp
+110022, !AlpgenHerwigpp
+110023, !AlpgenHerwigpp
+110024, !AlpgenHerwigpp
+110025, !AlpgenHerwigpp
+110026, !AlpgenHerwigpp
+110027, !AlpgenHerwigpp
+110028, !AlpgenHerwigpp
+110029, !AlpgenHerwigpp
+110030, !AlpgenHerwigpp
+110031, !AlpgenHerwigpp
+110032, !AlpgenHerwigpp
+110076, !aMC@NLO + fHerwig ttbar inclusive
+110077, !aMC@NLO + fHerwig ttbar allhad
+110078, !aMC@NLO + fHerwig ttbar noallhad
+110079, !aMC@NLO + fHerwig ttbar single lepton
+110080, !aMC@NLO + fHerwig ttbar dilepton
+110081, !aMC@NLO + Herwig++ ttbar inclusive
+110082, !aMC@NLO + Herwig++ ttbar allhad
+110083, !aMC@NLO + Herwig++ ttbar noallhad
+110084, !aMC@NLO + Herwig++ ttbar single lepton
+110085, !aMC@NLO + Herwig++ ttbar dilepton
+110086, !Powheg+Herwig t-channel single top (2->3) (top)
+110087, !Powheg+Herwig t-channel single top (2->3) (antitop)
+110088, !Powheg+Herwig++ t-channel single top (2->3) (top)
+110089, !Powheg+Herwig++ t-channel single top (2->3) (antitop)
+110092, !Powheg+Pythia8 t-channel single top (2->3) (top)
+110093, !Powheg+Pythia8 t-channel single top (2->3) (antitop)
+110094, !aMC@NLO + Pythia6 t-channel single top (2->3)
+110096, !aMC@NLO + Pythia8 t-channel single top (2->3)
+110898, new Z' sample
+110899, new Z' sample
+110203, dilepton 7TeV Powheg+Pythia, no photos, no tauola
+110214,	tchan_lept_tbj_c_06_0_0_0_bothVtx_MRSTMCal
+110215, tchan_lept_tbj_c_07_0_0_0_bothVtx_MRSTMCal
+110216, tchan_lept_tbj_c_08_0_0_0_bothVtx_MRSTMCal
+110217, tchan_lept_tbj_c_09_0_0_0_bothVtx_MRSTMCal
+110218, tchan_lept_tbj_c_0_0_04_0_bothVtx_MRSTMCal
+110219, tchan_lept_tbj_c_0_0_04_04_bothVtx_MRSTMCal
+110220, tchan_lept_tbj_c_0_0_0_04_bothVtx_MRSTMCal
+110221, tchan_lept_tbj_c_0_1_04_0_bothVtx_MRSTMCal
+110222, tchan_lept_tbj_c_0_1_04_04_bothVtx_MRSTMCal
+110223, tchan_lept_tbj_c_0_1_0_0_bothVtx_MRSTMCal
+110224, tchan_lept_tbj_c_0_1_0_04_bothVtx_MRSTMCal
+110225, tchan_lept_tbj_c_1_02_0_0_bothVtx_MRSTMCal
+110226, tchan_lept_tbj_c_1_04_0_0_bothVtx_MRSTMCal
+110227, tchan_lept_tbj_c_1_06_0_0_bothVtx_MRSTMCal
+110228, tchan_lept_tbj_c_1_0_02_0_bothVtx_MRSTMCal
+110229, tchan_lept_tbj_c_1_0_04_0_bothVtx_MRSTMCal
+110230, tchan_lept_tbj_c_1_0_04_04_bothVtx_MRSTMCal
+110231, tchan_lept_tbj_c_1_0_06_0_bothVtx_MRSTMCal
+110232, tchan_lept_tbj_c_1_0_0_0_bothVtx_MRSTMCal
+110233, tchan_lept_tbj_c_1_0_0_02_bothVtx_MRSTMCal
+110234, tchan_lept_tbj_c_1_0_0_04_bothVtx_MRSTMCal
+110235, tchan_lept_tbj_c_1_0_0_06_bothVtx_MRSTMCal
+110236, tchan_lept_tbj_c_1_0_0_1_bothVtx_MRSTMCal
+110237, tchan_lept_tbj_c_1_0_1_0_bothVtx_MRSTMCal
+110238, tchan_lept_tbj_c_1_1_04_0_bothVtx_MRSTMCal
+110239, tchan_lept_tbj_c_1_1_04_04_bothVtx_MRSTMCal
+110240, tchan_lept_tbj_c_1_1_0_0_bothVtx_MRSTMCal
+110241, tchan_lept_tbj_c_1_1_0_04_bothVtx_MRSTMCal
+110703, FCNC ugt, MEtopPythia+Pythia, P2011C tune
+110704, FCNC cgt, MEtopPythia+Pythia, P2011C tune
+110705, FCNC ugt, morePS, MEtopPythia+Pythia, P2011C tune
+110706, FCNC ugt, lessPS, MEtopPythia+Pythia, P2011C tune
+110707, FCNC cgt, morePS, MEtopPythia+Pythia, P2011C tune
+110708, FCNC cgt, lessPS, MEtopPythia+Pythia, P2011C tune
+
+# =================================================================
+# DSIDs 117xxx
+# =================================================================
+
+117000, ttbar non-allhad, !PowhegPythiaP2011C, !HERAPDF15NNLO (60600)
+117001, ttbar no-allhad, !PowhegPythiaP2011C, !HERAPDF15NLO (60700)
+117071, reserved for ttbar Powheg OTF r2330 Pythia non-allhad spin corr
+117072, reserved for ttbar Powheg OTF r2330 Pythia non-allhad no spin corr 
+117480, ttbar+gamma MadGraph + Pythia (dR>0.2 between photon,jets/leptons)
+117481, ttbar+gamma MadGraph + Herwig (dR>0.2 between photon,jets/leptons)
+117482, ttbar+gamma MadGraph + Pythia (dR>0.1 between photon,jets/leptons)
+117483, ttbar+gamma MadGraph + Pythia, ISR/FSR up   (dR>0.2 between photon,jets/leptons)
+117484, ttbar+gamma MadGraph + Pythia, ISR/FSR down (dR>0.2 between photon,jets/leptons)
+117487, ttbar+gamma spare
+117488, ttbar+gamma spare
+117489, ttbar+gamma spare
+117490, ttbar+gamma spare
+117491, ttbar+gamma spare
+117492, ttbar+gamma spare
+117493, ttbar+gamma spare

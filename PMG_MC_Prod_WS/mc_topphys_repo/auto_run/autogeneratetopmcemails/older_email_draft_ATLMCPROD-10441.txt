@@ -1,0 +1,221 @@
+********************mc20a********************
+We would like to request a few missing samples in R22. This is an mc20a request, for which we are requesting priority 2. mc20d and mc20e will be requested soon.
+
+Details:
+
+412147,  1.19M, FullSim + MC20/Rel22 digireco
+412147,  1.20M, AF3 + MC20/Rel22 digireco
+366140,  998k, FullSim + MC20/Rel22 digireco
+366141,  4.00M, FullSim + MC20/Rel22 digireco
+366142,  498k, FullSim + MC20/Rel22 digireco
+366143,  249k, FullSim + MC20/Rel22 digireco
+366144,  249k, FullSim + MC20/Rel22 digireco
+366145,  249k, FullSim + MC20/Rel22 digireco
+366146,  999k, FullSim + MC20/Rel22 digireco
+366147,  4.00M, FullSim + MC20/Rel22 digireco
+366148,  250k, FullSim + MC20/Rel22 digireco
+366149,  250k, FullSim + MC20/Rel22 digireco
+366150,  997k, FullSim + MC20/Rel22 digireco
+366151,  400k, FullSim + MC20/Rel22 digireco
+366152,  500k, FullSim + MC20/Rel22 digireco
+366153,  250k, FullSim + MC20/Rel22 digireco
+366154,  249k, FullSim + MC20/Rel22 digireco
+364522,  13.00M, FullSim + MC20/Rel22 digireco
+364523,  1.98M, FullSim + MC20/Rel22 digireco
+364524,  250k, FullSim + MC20/Rel22 digireco
+364525,  298k, FullSim + MC20/Rel22 digireco
+364527,  13.00M, FullSim + MC20/Rel22 digireco
+364528,  2.00M, FullSim + MC20/Rel22 digireco
+364529,  250k, FullSim + MC20/Rel22 digireco
+364530,  294k, FullSim + MC20/Rel22 digireco
+364532,  13.00M, FullSim + MC20/Rel22 digireco
+364533,  1.97M, FullSim + MC20/Rel22 digireco
+364534,  248k, FullSim + MC20/Rel22 digireco
+364535,  295k, FullSim + MC20/Rel22 digireco
+500800,  8.06M, FullSim + MC20/Rel22 digireco
+504554,  5.28M, FullSim + MC20/Rel22 digireco
+502957,  5.22M, FullSim + MC20/Rel22 digireco
+502958,  5.21M, FullSim + MC20/Rel22 digireco
+504553,  5.33M, FullSim + MC20/Rel22 digireco
+504689,  8.20M, FullSim + MC20/Rel22 digireco
+500537,  1.18M, AF3 + MC20/Rel22 digireco
+510573,  1.19M, FullSim + MC20/Rel22 digireco
+510574,  1.19M, FullSim + MC20/Rel22 digireco
+411032,  6.00M, FullSim + MC20/Rel22 digireco
+411033,  6.00M, FullSim + MC20/Rel22 digireco
+411034,  2.35M, FullSim + MC20/Rel22 digireco
+411035,  2.35M, FullSim + MC20/Rel22 digireco
+411036,  5.87M, FullSim + MC20/Rel22 digireco
+411037,  5.87M, FullSim + MC20/Rel22 digireco
+411032,  5.00M, AF3 + MC20/Rel22 digireco
+411033,  5.00M, AF3 + MC20/Rel22 digireco
+411034,  2.00M, AF3 + MC20/Rel22 digireco
+411035,  2.00M, AF3 + MC20/Rel22 digireco
+411036,  5.00M, AF3 + MC20/Rel22 digireco
+411037,  5.00M, AF3 + MC20/Rel22 digireco
+412089,  1.20M, AF3 + MC20/Rel22 digireco
+412120,  6.36M, AF3 + MC20/Rel22 digireco
+412006,  315k, FullSim + MC20/Rel22 digireco
+600870,  5.88M, FullSim + MC20/Rel22 digireco
+600871,  5.88M, FullSim + MC20/Rel22 digireco
+600870,  4.53M, AF3 + MC20/Rel22 digireco
+600871,  5.00M, AF3 + MC20/Rel22 digireco
+
+Handshake: The top conveners signed-off on this request
+
+DSID(s): 412147,412147,366140,366141,366142,366143,366144,366145,366146,366147,366148,366149,366150,366151,366152,366153,366154,364522,364523,364524,364525,364527,364528,364529,364530,364532,364533,364534,364535,500800,504554,502957,502958,504553,504689,500537,510573,510574,411032,411033,411034,411035,411036,411037,411032,411033,411034,411035,411036,411037,412089,412120,412006,600870,600871,600870,600871
+Events: 185.58M events
+Priority: 2
+Details: mc20a, FullSim + MC20/Rel22 digireco/AF3 + MC20/Rel22 digireco
+JIRA: https://its.cern.ch/jira/browse/ATLMCPROD-10441
+Spreadsheet: https://docs.google.com/spreadsheets/d/144nr4Uw66Vd7fGLo8AjxOJvvibQQ_TC9P-5xNDTo9t8
+
+********************mc20d********************
+We would like to request a few missing samples in R22. This is an mc20d request, for which we are requesting priority 2. mc20e will be requested soon.
+
+mc20a was requested here: 
+
+Details:
+
+412147,  1.50M, FullSim + MC20/Rel22 digireco
+412147,  1.50M, AF3 + MC20/Rel22 digireco
+366140,  1.25M, FullSim + MC20/Rel22 digireco
+366141,  4.96M, FullSim + MC20/Rel22 digireco
+366142,  622k, FullSim + MC20/Rel22 digireco
+366143,  319k, FullSim + MC20/Rel22 digireco
+366144,  318k, FullSim + MC20/Rel22 digireco
+366145,  1.25M, FullSim + MC20/Rel22 digireco
+366146,  4.99M, FullSim + MC20/Rel22 digireco
+366147,  624k, FullSim + MC20/Rel22 digireco
+366148,  319k, FullSim + MC20/Rel22 digireco
+366149,  320k, FullSim + MC20/Rel22 digireco
+366150,  1.25M, FullSim + MC20/Rel22 digireco
+366151,  499k, FullSim + MC20/Rel22 digireco
+366152,  630k, FullSim + MC20/Rel22 digireco
+366153,  319k, FullSim + MC20/Rel22 digireco
+366154,  320k, FullSim + MC20/Rel22 digireco
+364522,  16.20M, FullSim + MC20/Rel22 digireco
+364523,  2.50M, FullSim + MC20/Rel22 digireco
+364524,  312k, FullSim + MC20/Rel22 digireco
+364525,  370k, FullSim + MC20/Rel22 digireco
+364527,  16.20M, FullSim + MC20/Rel22 digireco
+364528,  2.50M, FullSim + MC20/Rel22 digireco
+364529,  313k, FullSim + MC20/Rel22 digireco
+364530,  366k, FullSim + MC20/Rel22 digireco
+364532,  16.20M, FullSim + MC20/Rel22 digireco
+364533,  2.50M, FullSim + MC20/Rel22 digireco
+364534,  310k, FullSim + MC20/Rel22 digireco
+364535,  372k, FullSim + MC20/Rel22 digireco
+500800,  9.88M, FullSim + MC20/Rel22 digireco
+504554,  6.51M, FullSim + MC20/Rel22 digireco
+502957,  6.31M, FullSim + MC20/Rel22 digireco
+502958,  6.37M, FullSim + MC20/Rel22 digireco
+504553,  6.41M, FullSim + MC20/Rel22 digireco
+504689,  9.99M, FullSim + MC20/Rel22 digireco
+500537,  1.50M, AF3 + MC20/Rel22 digireco
+510573,  1.50M, FullSim + MC20/Rel22 digireco
+510574,  1.50M, FullSim + MC20/Rel22 digireco
+411032,  6.00M, FullSim + MC20/Rel22 digireco
+411033,  6.00M, FullSim + MC20/Rel22 digireco
+411034,  2.35M, FullSim + MC20/Rel22 digireco
+411035,  2.35M, FullSim + MC20/Rel22 digireco
+411036,  5.87M, FullSim + MC20/Rel22 digireco
+411037,  5.87M, FullSim + MC20/Rel22 digireco
+411032,  6.23M, AF3 + MC20/Rel22 digireco
+411033,  6.22M, AF3 + MC20/Rel22 digireco
+411034,  2.50M, AF3 + MC20/Rel22 digireco
+411035,  2.50M, AF3 + MC20/Rel22 digireco
+411036,  6.25M, AF3 + MC20/Rel22 digireco
+411037,  6.25M, AF3 + MC20/Rel22 digireco
+412089,  1.50M, AF3 + MC20/Rel22 digireco
+412120,  6.36M, AF3 + MC20/Rel22 digireco
+412006,  385k, FullSim + MC20/Rel22 digireco
+600870,  5.88M, FullSim + MC20/Rel22 digireco
+600871,  5.88M, FullSim + MC20/Rel22 digireco
+600870,  6.30M, AF3 + MC20/Rel22 digireco
+600871,  6.30M, AF3 + MC20/Rel22 digireco
+
+Handshake: The top conveners signed-off on this request
+
+DSID(s): 412147,412147,366140,366141,366142,366143,366144,366145,366146,366147,366148,366149,366150,366151,366152,366153,366154,364522,364523,364524,364525,364527,364528,364529,364530,364532,364533,364534,364535,500800,504554,502957,502958,504553,504689,500537,510573,510574,411032,411033,411034,411035,411036,411037,411032,411033,411034,411035,411036,411037,412089,412120,412006,600870,600871,600870,600871
+Events: 220.10M events
+Priority: 2
+Details: mc20d, FullSim + MC20/Rel22 digireco/AF3 + MC20/Rel22 digireco
+JIRA: https://its.cern.ch/jira/browse/ATLMCPROD-10441
+Spreadsheet: https://docs.google.com/spreadsheets/d/1zQmWYp4HtJqV-VmxALHSqsmOD4b6ZU0JI2p38OaiNvk
+
+********************mc20e********************
+We would like to request a few missing samples in R22. This is an mc20e request, for which we are requesting priority 2. 
+
+mc20a was requested here: 
+mc20d was requested here: 
+
+Details:
+
+412147,  2.00M, FullSim + MC20/Rel22 digireco
+412147,  2.00M, AF3 + MC20/Rel22 digireco
+366140,  1.65M, FullSim + MC20/Rel22 digireco
+366141,  366k, FullSim + MC20/Rel22 digireco
+366142,  835k, FullSim + MC20/Rel22 digireco
+366143,  420k, FullSim + MC20/Rel22 digireco
+366144,  419k, FullSim + MC20/Rel22 digireco
+366145,  1.67M, FullSim + MC20/Rel22 digireco
+366146,  6.46M, FullSim + MC20/Rel22 digireco
+366147,  834k, FullSim + MC20/Rel22 digireco
+366148,  418k, FullSim + MC20/Rel22 digireco
+366149,  250k, FullSim + MC20/Rel22 digireco
+366150,  1.67M, FullSim + MC20/Rel22 digireco
+366151,  6.67M, FullSim + MC20/Rel22 digireco
+366152,  835k, FullSim + MC20/Rel22 digireco
+366153,  418k, FullSim + MC20/Rel22 digireco
+366154,  420k, FullSim + MC20/Rel22 digireco
+364522,  21.70M, FullSim + MC20/Rel22 digireco
+364523,  3.34M, FullSim + MC20/Rel22 digireco
+364524,  420k, FullSim + MC20/Rel22 digireco
+364525,  506k, FullSim + MC20/Rel22 digireco
+364527,  21.70M, FullSim + MC20/Rel22 digireco
+364528,  3.34M, FullSim + MC20/Rel22 digireco
+364529,  420k, FullSim + MC20/Rel22 digireco
+364530,  492k, FullSim + MC20/Rel22 digireco
+364532,  21.70M, FullSim + MC20/Rel22 digireco
+364533,  3.34M, FullSim + MC20/Rel22 digireco
+364534,  418k, FullSim + MC20/Rel22 digireco
+364535,  504k, FullSim + MC20/Rel22 digireco
+500800,  13.00M, FullSim + MC20/Rel22 digireco
+504554,  8.58M, FullSim + MC20/Rel22 digireco
+502957,  8.44M, FullSim + MC20/Rel22 digireco
+502958,  8.37M, FullSim + MC20/Rel22 digireco
+504553,  8.54M, FullSim + MC20/Rel22 digireco
+504689,  13.20M, FullSim + MC20/Rel22 digireco
+500537,  2.00M, AF3 + MC20/Rel22 digireco
+510573,  2.00M, FullSim + MC20/Rel22 digireco
+510574,  2.00M, FullSim + MC20/Rel22 digireco
+411032,  8.00M, FullSim + MC20/Rel22 digireco
+411033,  8.00M, FullSim + MC20/Rel22 digireco
+411034,  3.13M, FullSim + MC20/Rel22 digireco
+411035,  3.13M, FullSim + MC20/Rel22 digireco
+411036,  7.82M, FullSim + MC20/Rel22 digireco
+411037,  7.82M, FullSim + MC20/Rel22 digireco
+411032,  8.08M, AF3 + MC20/Rel22 digireco
+411033,  8.30M, AF3 + MC20/Rel22 digireco
+411034,  3.32M, AF3 + MC20/Rel22 digireco
+411035,  3.32M, AF3 + MC20/Rel22 digireco
+411036,  8.28M, AF3 + MC20/Rel22 digireco
+411037,  8.30M, AF3 + MC20/Rel22 digireco
+412089,  2.00M, AF3 + MC20/Rel22 digireco
+412120,  8.48M, AF3 + MC20/Rel22 digireco
+412006,  509k, FullSim + MC20/Rel22 digireco
+600870,  7.84M, FullSim + MC20/Rel22 digireco
+600871,  7.84M, FullSim + MC20/Rel22 digireco
+600870,  8.30M, AF3 + MC20/Rel22 digireco
+600871,  8.30M, AF3 + MC20/Rel22 digireco
+
+Handshake: The top conveners signed-off on this request
+
+DSID(s): 412147,412147,366140,366141,366142,366143,366144,366145,366146,366147,366148,366149,366150,366151,366152,366153,366154,364522,364523,364524,364525,364527,364528,364529,364530,364532,364533,364534,364535,500800,504554,502957,502958,504553,504689,500537,510573,510574,411032,411033,411034,411035,411036,411037,411032,411033,411034,411035,411036,411037,412089,412120,412006,600870,600871,600870,600871
+Events: 292.11M events
+Priority: 2
+Details: mc20e, FullSim + MC20/Rel22 digireco/AF3 + MC20/Rel22 digireco
+JIRA: https://its.cern.ch/jira/browse/ATLMCPROD-10441
+Spreadsheet: https://docs.google.com/spreadsheets/d/1cDWeW5BhceVV6kuna5jG2W5sRnIN77P6jB5l_yDOKtg
+
