@@ -1,7 +1,7 @@
 import os
 
-input_file_path = "weight_sum_averages.txt"  # Replace with the actual input file path
-output_file_path = "sums_average.txt"  # Replace with the desired output file path
+input_file_path = "weight_sum_averages.txt"  
+output_file_path = "sums_average.txt"  
 
 try:
     with open(input_file_path, 'r') as input_file, open(output_file_path, 'w') as output_file:

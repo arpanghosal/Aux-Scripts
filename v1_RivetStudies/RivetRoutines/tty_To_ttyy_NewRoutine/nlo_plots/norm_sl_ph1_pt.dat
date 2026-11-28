@@ -1,0 +1,2849 @@
+# BEGIN PLOT
+Legend=1
+LogY=1
+DrawOnly=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF20_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF10_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF05_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF20_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90930_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90929_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90928_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90927_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90926_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90925_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90924_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90923_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90922_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90921_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90920_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90919_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90918_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90917_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90916_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90915_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90914_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90913_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90912_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90911_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90910_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90909_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90908_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90907_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90906_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90905_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90904_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90903_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90902_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90901_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90900_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260100_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260099_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260098_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260097_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260096_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260095_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260094_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260093_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260092_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260091_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260090_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260089_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260088_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260087_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260086_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260085_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260084_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260083_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260082_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260081_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260080_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260079_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260078_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260077_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260076_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260075_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260074_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260073_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260072_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260071_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260070_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260069_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260068_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260067_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260066_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260065_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260064_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260063_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260062_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260061_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260060_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260059_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260058_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260057_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260056_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260055_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260054_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260053_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260052_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260051_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260050_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260049_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260048_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260047_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260046_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260045_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260044_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260043_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260042_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260041_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260040_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260039_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260038_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260037_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260036_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260035_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260034_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260033_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260032_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260031_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260030_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260029_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260028_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260027_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260026_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260025_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260024_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260023_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260022_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260021_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260020_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260019_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260018_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260017_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260016_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260015_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260014_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260013_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260012_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260011_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260010_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260009_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260008_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260007_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260006_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260005_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260004_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260003_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260002_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260001_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF05_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF20_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF10_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF05_PDF260000_] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[AUX_bare_not_for_analyses] //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt
+LegendOnly=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt
+RatioPlot=1
+RatioPlotReference=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt
+RatioPlotYLabel=Ratio
+# END PLOT
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF20_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF20_PDF260000_]
+ScaledBy=4.27370853641939347e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.035170e-02	4.457371e-04	4.457371e-04
+4.000000e+01	6.000000e+01	1.028468e-02	2.564666e-04	2.564666e-04
+6.000000e+01	7.500000e+01	4.554482e-03	1.987018e-04	1.987018e-04
+7.500000e+01	9.500000e+01	2.246000e-03	1.262975e-04	1.262975e-04
+9.500000e+01	1.150000e+02	1.502720e-03	9.437637e-05	9.437637e-05
+1.150000e+02	1.350000e+02	8.968720e-04	7.393656e-05	7.393656e-05
+1.350000e+02	1.600000e+02	4.449796e-04	4.903747e-05	4.903747e-05
+1.600000e+02	2.000000e+02	2.144015e-04	2.624327e-05	2.624327e-05
+2.000000e+02	2.600000e+02	6.959510e-05	1.322001e-05	1.322001e-05
+2.600000e+02	5.000000e+02	9.029450e-06	2.838889e-06	2.838889e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF10_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF10_PDF260000_]
+ScaledBy=4.12333879360459506e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026398e-02	4.506762e-04	4.506762e-04
+4.000000e+01	6.000000e+01	1.034053e-02	2.606152e-04	2.606152e-04
+6.000000e+01	7.500000e+01	4.543478e-03	2.021219e-04	2.021219e-04
+7.500000e+01	9.500000e+01	2.237501e-03	1.294814e-04	1.294814e-04
+9.500000e+01	1.150000e+02	1.514494e-03	9.720680e-05	9.720680e-05
+1.150000e+02	1.350000e+02	9.183480e-04	7.551422e-05	7.551422e-05
+1.350000e+02	1.600000e+02	4.510120e-04	5.095841e-05	5.095841e-05
+1.600000e+02	2.000000e+02	2.173354e-04	2.736969e-05	2.736969e-05
+2.000000e+02	2.600000e+02	7.017560e-05	1.379642e-05	1.379642e-05
+2.600000e+02	5.000000e+02	9.047538e-06	3.010178e-06	3.010178e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF05_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR20_MUF05_PDF260000_]
+ScaledBy=3.95902103962935455e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.017050e-02	4.618602e-04	4.618602e-04
+4.000000e+01	6.000000e+01	1.040128e-02	2.697914e-04	2.697914e-04
+6.000000e+01	7.500000e+01	4.533075e-03	2.081640e-04	2.081640e-04
+7.500000e+01	9.500000e+01	2.229985e-03	1.355991e-04	1.355991e-04
+9.500000e+01	1.150000e+02	1.525108e-03	1.013592e-04	1.013592e-04
+1.150000e+02	1.350000e+02	9.395035e-04	8.271626e-05	8.271626e-05
+1.350000e+02	1.600000e+02	4.573704e-04	5.372563e-05	5.372563e-05
+1.600000e+02	2.000000e+02	2.206457e-04	2.893263e-05	2.893263e-05
+2.000000e+02	2.600000e+02	7.081952e-05	1.461088e-05	1.461088e-05
+2.600000e+02	5.000000e+02	9.029158e-06	3.232198e-06	3.232198e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF20_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF20_PDF260000_]
+ScaledBy=3.84628754328651722e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.030553e-02	4.721102e-04	4.721102e-04
+4.000000e+01	6.000000e+01	1.030923e-02	2.748498e-04	2.748498e-04
+6.000000e+01	7.500000e+01	4.565825e-03	2.134277e-04	2.134277e-04
+7.500000e+01	9.500000e+01	2.239482e-03	1.363273e-04	1.363273e-04
+9.500000e+01	1.150000e+02	1.535137e-03	1.011941e-04	1.011941e-04
+1.150000e+02	1.350000e+02	8.971730e-04	8.251223e-05	8.251223e-05
+1.350000e+02	1.600000e+02	4.461896e-04	5.286051e-05	5.286051e-05
+1.600000e+02	2.000000e+02	2.122991e-04	2.755967e-05	2.755967e-05
+2.000000e+02	2.600000e+02	6.919115e-05	1.420390e-05	1.420390e-05
+2.600000e+02	5.000000e+02	8.263637e-06	3.037553e-06	3.037553e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90930_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90930_]
+ScaledBy=3.79314867225808089e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024363e-02	4.776938e-04	4.776938e-04
+4.000000e+01	6.000000e+01	1.036740e-02	2.787263e-04	2.787263e-04
+6.000000e+01	7.500000e+01	4.543823e-03	2.173503e-04	2.173503e-04
+7.500000e+01	9.500000e+01	2.219584e-03	1.393232e-04	1.393232e-04
+9.500000e+01	1.150000e+02	1.544434e-03	1.040252e-04	1.040252e-04
+1.150000e+02	1.350000e+02	9.149405e-04	8.002704e-05	8.002704e-05
+1.350000e+02	1.600000e+02	4.551760e-04	5.529244e-05	5.529244e-05
+1.600000e+02	2.000000e+02	2.148713e-04	2.871804e-05	2.871804e-05
+2.000000e+02	2.600000e+02	6.854113e-05	1.477523e-05	1.477523e-05
+2.600000e+02	5.000000e+02	8.150287e-06	3.205526e-06	3.205526e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90929_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90929_]
+ScaledBy=3.79062974885470460e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024079e-02	4.777019e-04	4.777019e-04
+4.000000e+01	6.000000e+01	1.036891e-02	2.787534e-04	2.787534e-04
+6.000000e+01	7.500000e+01	4.543858e-03	2.173923e-04	2.173923e-04
+7.500000e+01	9.500000e+01	2.219948e-03	1.393957e-04	1.393957e-04
+9.500000e+01	1.150000e+02	1.543867e-03	1.040400e-04	1.040400e-04
+1.150000e+02	1.350000e+02	9.155940e-04	8.005080e-05	8.005080e-05
+1.350000e+02	1.600000e+02	4.551708e-04	5.527383e-05	5.527383e-05
+1.600000e+02	2.000000e+02	2.153226e-04	2.875595e-05	2.875595e-05
+2.000000e+02	2.600000e+02	6.854675e-05	1.477675e-05	1.477675e-05
+2.600000e+02	5.000000e+02	8.145721e-06	3.205674e-06	3.205674e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90928_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90928_]
+ScaledBy=3.76643097844432803e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025007e-02	4.779626e-04	4.779626e-04
+4.000000e+01	6.000000e+01	1.036799e-02	2.788134e-04	2.788134e-04
+6.000000e+01	7.500000e+01	4.541665e-03	2.173457e-04	2.173457e-04
+7.500000e+01	9.500000e+01	2.218942e-03	1.393704e-04	1.393704e-04
+9.500000e+01	1.150000e+02	1.543731e-03	1.040256e-04	1.040256e-04
+1.150000e+02	1.350000e+02	9.147500e-04	8.000895e-05	8.000895e-05
+1.350000e+02	1.600000e+02	4.542192e-04	5.519687e-05	5.519687e-05
+1.600000e+02	2.000000e+02	2.141989e-04	2.868085e-05	2.868085e-05
+2.000000e+02	2.600000e+02	6.836962e-05	1.474352e-05	1.474352e-05
+2.600000e+02	5.000000e+02	8.082412e-06	3.192096e-06	3.192096e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90927_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90927_]
+ScaledBy=3.80389266278923811e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024771e-02	4.779229e-04	4.779229e-04
+4.000000e+01	6.000000e+01	1.036599e-02	2.788249e-04	2.788249e-04
+6.000000e+01	7.500000e+01	4.542211e-03	2.173545e-04	2.173545e-04
+7.500000e+01	9.500000e+01	2.220251e-03	1.394200e-04	1.394200e-04
+9.500000e+01	1.150000e+02	1.543721e-03	1.040778e-04	1.040778e-04
+1.150000e+02	1.350000e+02	9.149375e-04	8.002515e-05	8.002515e-05
+1.350000e+02	1.600000e+02	4.546716e-04	5.527441e-05	5.527441e-05
+1.600000e+02	2.000000e+02	2.146292e-04	2.874079e-05	2.874079e-05
+2.000000e+02	2.600000e+02	6.854240e-05	1.476484e-05	1.476484e-05
+2.600000e+02	5.000000e+02	8.125629e-06	3.203999e-06	3.203999e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90926_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90926_]
+ScaledBy=3.78629728915178812e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024290e-02	4.778086e-04	4.778086e-04
+4.000000e+01	6.000000e+01	1.036881e-02	2.788009e-04	2.788009e-04
+6.000000e+01	7.500000e+01	4.543391e-03	2.174032e-04	2.174032e-04
+7.500000e+01	9.500000e+01	2.219662e-03	1.394159e-04	1.394159e-04
+9.500000e+01	1.150000e+02	1.543859e-03	1.040589e-04	1.040589e-04
+1.150000e+02	1.350000e+02	9.154160e-04	8.004391e-05	8.004391e-05
+1.350000e+02	1.600000e+02	4.548772e-04	5.525027e-05	5.525027e-05
+1.600000e+02	2.000000e+02	2.150915e-04	2.875229e-05	2.875229e-05
+2.000000e+02	2.600000e+02	6.849235e-05	1.476979e-05	1.476979e-05
+2.600000e+02	5.000000e+02	8.129479e-06	3.204343e-06	3.204343e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90925_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90925_]
+ScaledBy=3.79408029010561794e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024322e-02	4.776528e-04	4.776528e-04
+4.000000e+01	6.000000e+01	1.036817e-02	2.786978e-04	2.786978e-04
+6.000000e+01	7.500000e+01	4.543119e-03	2.173219e-04	2.173219e-04
+7.500000e+01	9.500000e+01	2.219487e-03	1.393326e-04	1.393326e-04
+9.500000e+01	1.150000e+02	1.544066e-03	1.039947e-04	1.039947e-04
+1.150000e+02	1.350000e+02	9.153100e-04	8.002611e-05	8.002611e-05
+1.350000e+02	1.600000e+02	4.549676e-04	5.528122e-05	5.528122e-05
+1.600000e+02	2.000000e+02	2.152002e-04	2.874105e-05	2.874105e-05
+2.000000e+02	2.600000e+02	6.853022e-05	1.477269e-05	1.477269e-05
+2.600000e+02	5.000000e+02	8.142275e-06	3.205522e-06	3.205522e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90924_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90924_]
+ScaledBy=3.79536019874134869e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024791e-02	4.778226e-04	4.778226e-04
+4.000000e+01	6.000000e+01	1.037191e-02	2.787633e-04	2.787633e-04
+6.000000e+01	7.500000e+01	4.542587e-03	2.174468e-04	2.174468e-04
+7.500000e+01	9.500000e+01	2.216287e-03	1.393717e-04	1.393717e-04
+9.500000e+01	1.150000e+02	1.543164e-03	1.040280e-04	1.040280e-04
+1.150000e+02	1.350000e+02	9.128310e-04	8.000906e-05	8.000906e-05
+1.350000e+02	1.600000e+02	4.551136e-04	5.527958e-05	5.527958e-05
+1.600000e+02	2.000000e+02	2.153893e-04	2.875816e-05	2.875816e-05
+2.000000e+02	2.600000e+02	6.796198e-05	1.475752e-05	1.475752e-05
+2.600000e+02	5.000000e+02	8.116533e-06	3.200982e-06	3.200982e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90923_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90923_]
+ScaledBy=3.78933556266921072e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024230e-02	4.777293e-04	4.777293e-04
+4.000000e+01	6.000000e+01	1.036873e-02	2.787441e-04	2.787441e-04
+6.000000e+01	7.500000e+01	4.543947e-03	2.173816e-04	2.173816e-04
+7.500000e+01	9.500000e+01	2.219652e-03	1.393740e-04	1.393740e-04
+9.500000e+01	1.150000e+02	1.543499e-03	1.040350e-04	1.040350e-04
+1.150000e+02	1.350000e+02	9.153965e-04	8.004024e-05	8.004024e-05
+1.350000e+02	1.600000e+02	4.551832e-04	5.528133e-05	5.528133e-05
+1.600000e+02	2.000000e+02	2.150753e-04	2.873959e-05	2.873959e-05
+2.000000e+02	2.600000e+02	6.855162e-05	1.477659e-05	1.477659e-05
+2.600000e+02	5.000000e+02	8.140087e-06	3.204955e-06	3.204955e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90922_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90922_]
+ScaledBy=3.77460631061125353e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022447e-02	4.780800e-04	4.780800e-04
+4.000000e+01	6.000000e+01	1.036633e-02	2.791968e-04	2.791968e-04
+6.000000e+01	7.500000e+01	4.550576e-03	2.180641e-04	2.180641e-04
+7.500000e+01	9.500000e+01	2.221721e-03	1.399782e-04	1.399782e-04
+9.500000e+01	1.150000e+02	1.546997e-03	1.045731e-04	1.045731e-04
+1.150000e+02	1.350000e+02	9.181465e-04	8.043866e-05	8.043866e-05
+1.350000e+02	1.600000e+02	4.565672e-04	5.563037e-05	5.563037e-05
+1.600000e+02	2.000000e+02	2.163493e-04	2.906351e-05	2.906351e-05
+2.000000e+02	2.600000e+02	6.897910e-05	1.492694e-05	1.492694e-05
+2.600000e+02	5.000000e+02	8.255058e-06	3.269752e-06	3.269752e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90921_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90921_]
+ScaledBy=3.79828999785091631e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024270e-02	4.777225e-04	4.777225e-04
+4.000000e+01	6.000000e+01	1.036740e-02	2.787309e-04	2.787309e-04
+6.000000e+01	7.500000e+01	4.544089e-03	2.174145e-04	2.174145e-04
+7.500000e+01	9.500000e+01	2.220194e-03	1.394134e-04	1.394134e-04
+9.500000e+01	1.150000e+02	1.544152e-03	1.040559e-04	1.040559e-04
+1.150000e+02	1.350000e+02	9.149055e-04	8.000459e-05	8.000459e-05
+1.350000e+02	1.600000e+02	4.549864e-04	5.525284e-05	5.525284e-05
+1.600000e+02	2.000000e+02	2.154210e-04	2.874383e-05	2.874383e-05
+2.000000e+02	2.600000e+02	6.843700e-05	1.476215e-05	1.476215e-05
+2.600000e+02	5.000000e+02	8.140608e-06	3.201532e-06	3.201532e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90920_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90920_]
+ScaledBy=3.78128152169601673e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024276e-02	4.774780e-04	4.774780e-04
+4.000000e+01	6.000000e+01	1.036771e-02	2.785787e-04	2.785787e-04
+6.000000e+01	7.500000e+01	4.543133e-03	2.172195e-04	2.172195e-04
+7.500000e+01	9.500000e+01	2.219492e-03	1.392207e-04	1.392207e-04
+9.500000e+01	1.150000e+02	1.543191e-03	1.039054e-04	1.039054e-04
+1.150000e+02	1.350000e+02	9.161065e-04	8.000319e-05	8.000319e-05
+1.350000e+02	1.600000e+02	4.549384e-04	5.523632e-05	5.523632e-05
+1.600000e+02	2.000000e+02	2.154285e-04	2.871652e-05	2.871652e-05
+2.000000e+02	2.600000e+02	6.864605e-05	1.477068e-05	1.477068e-05
+2.600000e+02	5.000000e+02	8.160387e-06	3.204591e-06	3.204591e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90919_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90919_]
+ScaledBy=3.82186908906850678e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025611e-02	4.773415e-04	4.773415e-04
+4.000000e+01	6.000000e+01	1.036944e-02	2.783132e-04	2.783132e-04
+6.000000e+01	7.500000e+01	4.537863e-03	2.168164e-04	2.168164e-04
+7.500000e+01	9.500000e+01	2.218813e-03	1.388798e-04	1.388798e-04
+9.500000e+01	1.150000e+02	1.539363e-03	1.035804e-04	1.035804e-04
+1.150000e+02	1.350000e+02	9.133210e-04	7.969820e-05	7.969820e-05
+1.350000e+02	1.600000e+02	4.536804e-04	5.501601e-05	5.501601e-05
+1.600000e+02	2.000000e+02	2.153780e-04	2.859730e-05	2.859730e-05
+2.000000e+02	2.600000e+02	6.818262e-05	1.467834e-05	1.467834e-05
+2.600000e+02	5.000000e+02	8.096038e-06	3.182269e-06	3.182269e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90918_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90918_]
+ScaledBy=3.78787166940616673e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023800e-02	4.778145e-04	4.778145e-04
+4.000000e+01	6.000000e+01	1.036838e-02	2.788529e-04	2.788529e-04
+6.000000e+01	7.500000e+01	4.544729e-03	2.174852e-04	2.174852e-04
+7.500000e+01	9.500000e+01	2.221328e-03	1.395110e-04	1.395110e-04
+9.500000e+01	1.150000e+02	1.543738e-03	1.041570e-04	1.041570e-04
+1.150000e+02	1.350000e+02	9.157855e-04	8.008901e-05	8.008901e-05
+1.350000e+02	1.600000e+02	4.558340e-04	5.531973e-05	5.531973e-05
+1.600000e+02	2.000000e+02	2.153120e-04	2.881253e-05	2.881253e-05
+2.000000e+02	2.600000e+02	6.866833e-05	1.479915e-05	1.479915e-05
+2.600000e+02	5.000000e+02	8.151137e-06	3.219116e-06	3.219116e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90917_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90917_]
+ScaledBy=3.76946847306635366e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023627e-02	4.779760e-04	4.779760e-04
+4.000000e+01	6.000000e+01	1.036854e-02	2.789942e-04	2.789942e-04
+6.000000e+01	7.500000e+01	4.546231e-03	2.176629e-04	2.176629e-04
+7.500000e+01	9.500000e+01	2.220745e-03	1.396457e-04	1.396457e-04
+9.500000e+01	1.150000e+02	1.545605e-03	1.042680e-04	1.042680e-04
+1.150000e+02	1.350000e+02	9.161860e-04	8.019680e-05	8.019680e-05
+1.350000e+02	1.600000e+02	4.552208e-04	5.536179e-05	5.536179e-05
+1.600000e+02	2.000000e+02	2.150719e-04	2.882630e-05	2.882630e-05
+2.000000e+02	2.600000e+02	6.867173e-05	1.481553e-05	1.481553e-05
+2.600000e+02	5.000000e+02	8.148754e-06	3.217769e-06	3.217769e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90916_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90916_]
+ScaledBy=3.79918506545356364e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023980e-02	4.776657e-04	4.776657e-04
+4.000000e+01	6.000000e+01	1.037022e-02	2.787247e-04	2.787247e-04
+6.000000e+01	7.500000e+01	4.543623e-03	2.173753e-04	2.173753e-04
+7.500000e+01	9.500000e+01	2.217925e-03	1.393290e-04	1.393290e-04
+9.500000e+01	1.150000e+02	1.544903e-03	1.040052e-04	1.040052e-04
+1.150000e+02	1.350000e+02	9.145565e-04	8.001247e-05	8.001247e-05
+1.350000e+02	1.600000e+02	4.575112e-04	5.585485e-05	5.585485e-05
+1.600000e+02	2.000000e+02	2.151000e-04	2.872986e-05	2.872986e-05
+2.000000e+02	2.600000e+02	6.839505e-05	1.477125e-05	1.477125e-05
+2.600000e+02	5.000000e+02	8.134467e-06	3.201610e-06	3.201610e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90915_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90915_]
+ScaledBy=3.79432992755335350e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024608e-02	4.777387e-04	4.777387e-04
+4.000000e+01	6.000000e+01	1.036659e-02	2.787516e-04	2.787516e-04
+6.000000e+01	7.500000e+01	4.543288e-03	2.173367e-04	2.173367e-04
+7.500000e+01	9.500000e+01	2.218895e-03	1.393650e-04	1.393650e-04
+9.500000e+01	1.150000e+02	1.544183e-03	1.040894e-04	1.040894e-04
+1.150000e+02	1.350000e+02	9.152740e-04	8.002445e-05	8.002445e-05
+1.350000e+02	1.600000e+02	4.549108e-04	5.524993e-05	5.524993e-05
+1.600000e+02	2.000000e+02	2.147937e-04	2.873919e-05	2.873919e-05
+2.000000e+02	2.600000e+02	6.864177e-05	1.476343e-05	1.476343e-05
+2.600000e+02	5.000000e+02	8.112900e-06	3.203683e-06	3.203683e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90914_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90914_]
+ScaledBy=3.80223878878374350e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024049e-02	4.777737e-04	4.777737e-04
+4.000000e+01	6.000000e+01	1.036850e-02	2.788065e-04	2.788065e-04
+6.000000e+01	7.500000e+01	4.544616e-03	2.174565e-04	2.174565e-04
+7.500000e+01	9.500000e+01	2.219738e-03	1.394382e-04	1.394382e-04
+9.500000e+01	1.150000e+02	1.545009e-03	1.040964e-04	1.040964e-04
+1.150000e+02	1.350000e+02	9.149340e-04	8.007422e-05	8.007422e-05
+1.350000e+02	1.600000e+02	4.554476e-04	5.536696e-05	5.536696e-05
+1.600000e+02	2.000000e+02	2.151508e-04	2.876376e-05	2.876376e-05
+2.000000e+02	2.600000e+02	6.848173e-05	1.478272e-05	1.478272e-05
+2.600000e+02	5.000000e+02	8.150546e-06	3.207675e-06	3.207675e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90913_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90913_]
+ScaledBy=3.78892679920310536e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023982e-02	4.777588e-04	4.777588e-04
+4.000000e+01	6.000000e+01	1.036725e-02	2.788010e-04	2.788010e-04
+6.000000e+01	7.500000e+01	4.544351e-03	2.174434e-04	2.174434e-04
+7.500000e+01	9.500000e+01	2.220489e-03	1.394476e-04	1.394476e-04
+9.500000e+01	1.150000e+02	1.545198e-03	1.040822e-04	1.040822e-04
+1.150000e+02	1.350000e+02	9.159325e-04	8.008989e-05	8.008989e-05
+1.350000e+02	1.600000e+02	4.551084e-04	5.526928e-05	5.526928e-05
+1.600000e+02	2.000000e+02	2.152027e-04	2.876915e-05	2.876915e-05
+2.000000e+02	2.600000e+02	6.863880e-05	1.478974e-05	1.478974e-05
+2.600000e+02	5.000000e+02	8.152983e-06	3.210190e-06	3.210190e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90912_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90912_]
+ScaledBy=3.79373249006523423e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024369e-02	4.773852e-04	4.773852e-04
+4.000000e+01	6.000000e+01	1.037020e-02	2.785450e-04	2.785450e-04
+6.000000e+01	7.500000e+01	4.541631e-03	2.171030e-04	2.171030e-04
+7.500000e+01	9.500000e+01	2.219351e-03	1.391019e-04	1.391019e-04
+9.500000e+01	1.150000e+02	1.543409e-03	1.038764e-04	1.038764e-04
+1.150000e+02	1.350000e+02	9.146935e-04	7.990673e-05	7.990673e-05
+1.350000e+02	1.600000e+02	4.542776e-04	5.505211e-05	5.505211e-05
+1.600000e+02	2.000000e+02	2.156875e-04	2.869638e-05	2.869638e-05
+2.000000e+02	2.600000e+02	6.853528e-05	1.473697e-05	1.473697e-05
+2.600000e+02	5.000000e+02	8.134154e-06	3.194956e-06	3.194956e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90911_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90911_]
+ScaledBy=3.81714475983118860e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024439e-02	4.774471e-04	4.774471e-04
+4.000000e+01	6.000000e+01	1.036907e-02	2.785286e-04	2.785286e-04
+6.000000e+01	7.500000e+01	4.542575e-03	2.171361e-04	2.171361e-04
+7.500000e+01	9.500000e+01	2.219772e-03	1.391466e-04	1.391466e-04
+9.500000e+01	1.150000e+02	1.542732e-03	1.038269e-04	1.038269e-04
+1.150000e+02	1.350000e+02	9.149490e-04	7.991258e-05	7.991258e-05
+1.350000e+02	1.600000e+02	4.547832e-04	5.516267e-05	5.516267e-05
+1.600000e+02	2.000000e+02	2.153800e-04	2.866691e-05	2.866691e-05
+2.000000e+02	2.600000e+02	6.844897e-05	1.473446e-05	1.473446e-05
+2.600000e+02	5.000000e+02	8.131071e-06	3.191341e-06	3.191341e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90910_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90910_]
+ScaledBy=3.78629922810603571e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024459e-02	4.776406e-04	4.776406e-04
+4.000000e+01	6.000000e+01	1.036833e-02	2.786811e-04	2.786811e-04
+6.000000e+01	7.500000e+01	4.542782e-03	2.172779e-04	2.172779e-04
+7.500000e+01	9.500000e+01	2.219699e-03	1.392847e-04	1.392847e-04
+9.500000e+01	1.150000e+02	1.543907e-03	1.039170e-04	1.039170e-04
+1.150000e+02	1.350000e+02	9.152215e-04	7.999619e-05	7.999619e-05
+1.350000e+02	1.600000e+02	4.542180e-04	5.511853e-05	5.511853e-05
+1.600000e+02	2.000000e+02	2.151395e-04	2.870594e-05	2.870594e-05
+2.000000e+02	2.600000e+02	6.851157e-05	1.475734e-05	1.475734e-05
+2.600000e+02	5.000000e+02	8.131496e-06	3.197807e-06	3.197807e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90909_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90909_]
+ScaledBy=3.80803604106554755e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024803e-02	4.775998e-04	4.775998e-04
+4.000000e+01	6.000000e+01	1.036800e-02	2.785999e-04	2.785999e-04
+6.000000e+01	7.500000e+01	4.542042e-03	2.172057e-04	2.172057e-04
+7.500000e+01	9.500000e+01	2.218446e-03	1.391918e-04	1.391918e-04
+9.500000e+01	1.150000e+02	1.542807e-03	1.038746e-04	1.038746e-04
+1.150000e+02	1.350000e+02	9.143720e-04	7.992731e-05	7.992731e-05
+1.350000e+02	1.600000e+02	4.548680e-04	5.520935e-05	5.520935e-05
+1.600000e+02	2.000000e+02	2.152635e-04	2.869428e-05	2.869428e-05
+2.000000e+02	2.600000e+02	6.835667e-05	1.474360e-05	1.474360e-05
+2.600000e+02	5.000000e+02	8.136579e-06	3.196991e-06	3.196991e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90908_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90908_]
+ScaledBy=3.79430935340307378e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024906e-02	4.775807e-04	4.775807e-04
+4.000000e+01	6.000000e+01	1.036896e-02	2.785858e-04	2.785858e-04
+6.000000e+01	7.500000e+01	4.540079e-03	2.171120e-04	2.171120e-04
+7.500000e+01	9.500000e+01	2.219367e-03	1.391574e-04	1.391574e-04
+9.500000e+01	1.150000e+02	1.542286e-03	1.038297e-04	1.038297e-04
+1.150000e+02	1.350000e+02	9.146100e-04	7.990346e-05	7.990346e-05
+1.350000e+02	1.600000e+02	4.544180e-04	5.511062e-05	5.511062e-05
+1.600000e+02	2.000000e+02	2.149432e-04	2.864444e-05	2.864444e-05
+2.000000e+02	2.600000e+02	6.844760e-05	1.472862e-05	1.472862e-05
+2.600000e+02	5.000000e+02	8.116837e-06	3.184479e-06	3.184479e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90907_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90907_]
+ScaledBy=3.79358956762576626e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024441e-02	4.777262e-04	4.777262e-04
+4.000000e+01	6.000000e+01	1.036756e-02	2.787263e-04	2.787263e-04
+6.000000e+01	7.500000e+01	4.543535e-03	2.173677e-04	2.173677e-04
+7.500000e+01	9.500000e+01	2.220074e-03	1.393784e-04	1.393784e-04
+9.500000e+01	1.150000e+02	1.543546e-03	1.040463e-04	1.040463e-04
+1.150000e+02	1.350000e+02	9.147885e-04	7.999606e-05	7.999606e-05
+1.350000e+02	1.600000e+02	4.546864e-04	5.513522e-05	5.513522e-05
+1.600000e+02	2.000000e+02	2.152514e-04	2.874890e-05	2.874890e-05
+2.000000e+02	2.600000e+02	6.848473e-05	1.476758e-05	1.476758e-05
+2.600000e+02	5.000000e+02	8.137983e-06	3.206379e-06	3.206379e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90906_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90906_]
+ScaledBy=3.80656547304065399e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025246e-02	4.774448e-04	4.774448e-04
+4.000000e+01	6.000000e+01	1.037166e-02	2.784069e-04	2.784069e-04
+6.000000e+01	7.500000e+01	4.540077e-03	2.170189e-04	2.170189e-04
+7.500000e+01	9.500000e+01	2.216221e-03	1.389401e-04	1.389401e-04
+9.500000e+01	1.150000e+02	1.541882e-03	1.036435e-04	1.036435e-04
+1.150000e+02	1.350000e+02	9.129750e-04	7.982432e-05	7.982432e-05
+1.350000e+02	1.600000e+02	4.545076e-04	5.510033e-05	5.510033e-05
+1.600000e+02	2.000000e+02	2.153568e-04	2.859733e-05	2.859733e-05
+2.000000e+02	2.600000e+02	6.784350e-05	1.469414e-05	1.469414e-05
+2.600000e+02	5.000000e+02	8.114246e-06	3.173512e-06	3.173512e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90905_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90905_]
+ScaledBy=3.83100194520122860e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.028009e-02	4.776471e-04	4.776471e-04
+4.000000e+01	6.000000e+01	1.036640e-02	2.782441e-04	2.782441e-04
+6.000000e+01	7.500000e+01	4.533224e-03	2.165436e-04	2.165436e-04
+7.500000e+01	9.500000e+01	2.214266e-03	1.386056e-04	1.386056e-04
+9.500000e+01	1.150000e+02	1.537336e-03	1.033190e-04	1.033190e-04
+1.150000e+02	1.350000e+02	9.094210e-04	7.945028e-05	7.945028e-05
+1.350000e+02	1.600000e+02	4.517464e-04	5.475525e-05	5.475525e-05
+1.600000e+02	2.000000e+02	2.142881e-04	2.843474e-05	2.843474e-05
+2.000000e+02	2.600000e+02	6.767620e-05	1.458810e-05	1.458810e-05
+2.600000e+02	5.000000e+02	8.023371e-06	3.145808e-06	3.145808e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90904_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90904_]
+ScaledBy=3.81557238798288728e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025603e-02	4.773895e-04	4.773895e-04
+4.000000e+01	6.000000e+01	1.036887e-02	2.783534e-04	2.783534e-04
+6.000000e+01	7.500000e+01	4.539725e-03	2.169471e-04	2.169471e-04
+7.500000e+01	9.500000e+01	2.215269e-03	1.389145e-04	1.389145e-04
+9.500000e+01	1.150000e+02	1.542049e-03	1.036469e-04	1.036469e-04
+1.150000e+02	1.350000e+02	9.116665e-04	7.973342e-05	7.973342e-05
+1.350000e+02	1.600000e+02	4.557212e-04	5.546492e-05	5.546492e-05
+1.600000e+02	2.000000e+02	2.150415e-04	2.859972e-05	2.859972e-05
+2.000000e+02	2.600000e+02	6.799160e-05	1.470021e-05	1.470021e-05
+2.600000e+02	5.000000e+02	8.134092e-06	3.182558e-06	3.182558e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90903_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90903_]
+ScaledBy=3.79751677176470978e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024413e-02	4.777552e-04	4.777552e-04
+4.000000e+01	6.000000e+01	1.036959e-02	2.787367e-04	2.787367e-04
+6.000000e+01	7.500000e+01	4.543390e-03	2.173422e-04	2.173422e-04
+7.500000e+01	9.500000e+01	2.219339e-03	1.393294e-04	1.393294e-04
+9.500000e+01	1.150000e+02	1.542734e-03	1.039763e-04	1.039763e-04
+1.150000e+02	1.350000e+02	9.142705e-04	7.998140e-05	7.998140e-05
+1.350000e+02	1.600000e+02	4.553100e-04	5.517383e-05	5.517383e-05
+1.600000e+02	2.000000e+02	2.152406e-04	2.872305e-05	2.872305e-05
+2.000000e+02	2.600000e+02	6.836643e-05	1.475540e-05	1.475540e-05
+2.600000e+02	5.000000e+02	8.139988e-06	3.198548e-06	3.198548e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90902_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90902_]
+ScaledBy=3.84372467230931474e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024950e-02	4.778075e-04	4.778075e-04
+4.000000e+01	6.000000e+01	1.036886e-02	2.786833e-04	2.786833e-04
+6.000000e+01	7.500000e+01	4.539160e-03	2.173413e-04	2.173413e-04
+7.500000e+01	9.500000e+01	2.220846e-03	1.394087e-04	1.394087e-04
+9.500000e+01	1.150000e+02	1.542353e-03	1.038541e-04	1.038541e-04
+1.150000e+02	1.350000e+02	9.133465e-04	7.987470e-05	7.987470e-05
+1.350000e+02	1.600000e+02	4.548316e-04	5.526124e-05	5.526124e-05
+1.600000e+02	2.000000e+02	2.154709e-04	2.869918e-05	2.869918e-05
+2.000000e+02	2.600000e+02	6.800887e-05	1.470559e-05	1.470559e-05
+2.600000e+02	5.000000e+02	8.100650e-06	3.184994e-06	3.184994e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90901_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90901_]
+ScaledBy=3.77547710112745814e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023448e-02	4.775611e-04	4.775611e-04
+4.000000e+01	6.000000e+01	1.036870e-02	2.786926e-04	2.786926e-04
+6.000000e+01	7.500000e+01	4.544475e-03	2.174194e-04	2.174194e-04
+7.500000e+01	9.500000e+01	2.222670e-03	1.393361e-04	1.393361e-04
+9.500000e+01	1.150000e+02	1.543041e-03	1.039550e-04	1.039550e-04
+1.150000e+02	1.350000e+02	9.168285e-04	8.013379e-05	8.013379e-05
+1.350000e+02	1.600000e+02	4.549184e-04	5.514209e-05	5.514209e-05
+1.600000e+02	2.000000e+02	2.164494e-04	2.876519e-05	2.876519e-05
+2.000000e+02	2.600000e+02	6.842800e-05	1.478729e-05	1.478729e-05
+2.600000e+02	5.000000e+02	8.258683e-06	3.224632e-06	3.224632e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90900_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF90900_]
+ScaledBy=3.79225596108757803e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024232e-02	4.777060e-04	4.777060e-04
+4.000000e+01	6.000000e+01	1.036832e-02	2.787389e-04	2.787389e-04
+6.000000e+01	7.500000e+01	4.543754e-03	2.173744e-04	2.173744e-04
+7.500000e+01	9.500000e+01	2.219677e-03	1.393670e-04	1.393670e-04
+9.500000e+01	1.150000e+02	1.544020e-03	1.040283e-04	1.040283e-04
+1.150000e+02	1.350000e+02	9.152460e-04	8.003773e-05	8.003773e-05
+1.350000e+02	1.600000e+02	4.550904e-04	5.527023e-05	5.527023e-05
+1.600000e+02	2.000000e+02	2.152138e-04	2.874478e-05	2.874478e-05
+2.000000e+02	2.600000e+02	6.852070e-05	1.477468e-05	1.477468e-05
+2.600000e+02	5.000000e+02	8.145850e-06	3.205612e-06	3.205612e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260100_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260100_]
+ScaledBy=3.71346894620287402e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024476e-02	4.831417e-04	4.831417e-04
+4.000000e+01	6.000000e+01	1.035321e-02	2.837661e-04	2.837661e-04
+6.000000e+01	7.500000e+01	4.564093e-03	2.208002e-04	2.208002e-04
+7.500000e+01	9.500000e+01	2.219794e-03	1.425650e-04	1.425650e-04
+9.500000e+01	1.150000e+02	1.552811e-03	1.075339e-04	1.075339e-04
+1.150000e+02	1.350000e+02	9.047790e-04	8.194886e-05	8.194886e-05
+1.350000e+02	1.600000e+02	4.561748e-04	5.628354e-05	5.628354e-05
+1.600000e+02	2.000000e+02	2.148694e-04	2.998587e-05	2.998587e-05
+2.000000e+02	2.600000e+02	6.823555e-05	1.522870e-05	1.522870e-05
+2.600000e+02	5.000000e+02	8.075858e-06	3.435103e-06	3.435103e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260099_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260099_]
+ScaledBy=3.71094271192451896e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020559e-02	4.797415e-04	4.797415e-04
+4.000000e+01	6.000000e+01	1.036731e-02	2.828444e-04	2.828444e-04
+6.000000e+01	7.500000e+01	4.545925e-03	2.180584e-04	2.180584e-04
+7.500000e+01	9.500000e+01	2.233985e-03	1.404175e-04	1.404175e-04
+9.500000e+01	1.150000e+02	1.549631e-03	1.048086e-04	1.048086e-04
+1.150000e+02	1.350000e+02	9.390540e-04	8.280732e-05	8.280732e-05
+1.350000e+02	1.600000e+02	4.418996e-04	5.564065e-05	5.564065e-05
+1.600000e+02	2.000000e+02	2.146179e-04	2.906702e-05	2.906702e-05
+2.000000e+02	2.600000e+02	7.180868e-05	1.515594e-05	1.515594e-05
+2.600000e+02	5.000000e+02	8.162700e-06	3.292905e-06	3.292905e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260098_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260098_]
+ScaledBy=3.76172285998332013e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.030881e-02	4.771477e-04	4.771477e-04
+4.000000e+01	6.000000e+01	1.036875e-02	2.778492e-04	2.778492e-04
+6.000000e+01	7.500000e+01	4.522838e-03	2.152756e-04	2.152756e-04
+7.500000e+01	9.500000e+01	2.216249e-03	1.374907e-04	1.374907e-04
+9.500000e+01	1.150000e+02	1.533839e-03	1.023965e-04	1.023965e-04
+1.150000e+02	1.350000e+02	9.030455e-04	7.889930e-05	7.889930e-05
+1.350000e+02	1.600000e+02	4.440308e-04	5.361601e-05	5.361601e-05
+1.600000e+02	2.000000e+02	2.131328e-04	2.796442e-05	2.796442e-05
+2.000000e+02	2.600000e+02	6.707763e-05	1.429687e-05	1.429687e-05
+2.600000e+02	5.000000e+02	7.886654e-06	3.066699e-06	3.066699e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260097_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260097_]
+ScaledBy=3.70715903597558256e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024714e-02	4.789603e-04	4.789603e-04
+4.000000e+01	6.000000e+01	1.036374e-02	2.795914e-04	2.795914e-04
+6.000000e+01	7.500000e+01	4.541649e-03	2.176573e-04	2.176573e-04
+7.500000e+01	9.500000e+01	2.223335e-03	1.396451e-04	1.396451e-04
+9.500000e+01	1.150000e+02	1.540034e-03	1.043912e-04	1.043912e-04
+1.150000e+02	1.350000e+02	9.140275e-04	8.055943e-05	8.055943e-05
+1.350000e+02	1.600000e+02	4.558648e-04	5.533031e-05	5.533031e-05
+1.600000e+02	2.000000e+02	2.173348e-04	2.901490e-05	2.901490e-05
+2.000000e+02	2.600000e+02	6.751000e-05	1.478104e-05	1.478104e-05
+2.600000e+02	5.000000e+02	8.205008e-06	3.249426e-06	3.249426e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260096_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260096_]
+ScaledBy=3.72636112451779416e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025140e-02	4.783093e-04	4.783093e-04
+4.000000e+01	6.000000e+01	1.036534e-02	2.792590e-04	2.792590e-04
+6.000000e+01	7.500000e+01	4.545806e-03	2.175546e-04	2.175546e-04
+7.500000e+01	9.500000e+01	2.219274e-03	1.395039e-04	1.395039e-04
+9.500000e+01	1.150000e+02	1.540678e-03	1.043444e-04	1.043444e-04
+1.150000e+02	1.350000e+02	9.119340e-04	8.006714e-05	8.006714e-05
+1.350000e+02	1.600000e+02	4.547208e-04	5.516015e-05	5.516015e-05
+1.600000e+02	2.000000e+02	2.146414e-04	2.872486e-05	2.872486e-05
+2.000000e+02	2.600000e+02	6.897525e-05	1.479531e-05	1.479531e-05
+2.600000e+02	5.000000e+02	8.116629e-06	3.188898e-06	3.188898e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260095_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260095_]
+ScaledBy=3.69729528608173834e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.012224e-02	4.832760e-04	4.832760e-04
+4.000000e+01	6.000000e+01	1.036519e-02	2.836556e-04	2.836556e-04
+6.000000e+01	7.500000e+01	4.587890e-03	2.220690e-04	2.220690e-04
+7.500000e+01	9.500000e+01	2.247270e-03	1.441190e-04	1.441190e-04
+9.500000e+01	1.150000e+02	1.553334e-03	1.080801e-04	1.080801e-04
+1.150000e+02	1.350000e+02	9.332370e-04	8.311297e-05	8.311297e-05
+1.350000e+02	1.600000e+02	4.676204e-04	5.749482e-05	5.749482e-05
+1.600000e+02	2.000000e+02	2.172348e-04	3.053795e-05	3.053795e-05
+2.000000e+02	2.600000e+02	7.265032e-05	1.567022e-05	1.567022e-05
+2.600000e+02	5.000000e+02	8.405650e-06	3.529459e-06	3.529459e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260094_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260094_]
+ScaledBy=3.74587550008402635e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019103e-02	4.803533e-04	4.803533e-04
+4.000000e+01	6.000000e+01	1.039931e-02	2.813094e-04	2.813094e-04
+6.000000e+01	7.500000e+01	4.547751e-03	2.179188e-04	2.179188e-04
+7.500000e+01	9.500000e+01	2.226830e-03	1.399129e-04	1.399129e-04
+9.500000e+01	1.150000e+02	1.559794e-03	1.046517e-04	1.046517e-04
+1.150000e+02	1.350000e+02	9.251155e-04	8.083707e-05	8.083707e-05
+1.350000e+02	1.600000e+02	4.433860e-04	5.536030e-05	5.536030e-05
+1.600000e+02	2.000000e+02	2.120405e-04	2.863725e-05	2.863725e-05
+2.000000e+02	2.600000e+02	6.940225e-05	1.482292e-05	1.482292e-05
+2.600000e+02	5.000000e+02	8.382525e-06	3.158491e-06	3.158491e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260093_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260093_]
+ScaledBy=3.70326933443700925e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022106e-02	4.794299e-04	4.794299e-04
+4.000000e+01	6.000000e+01	1.035319e-02	2.803556e-04	2.803556e-04
+6.000000e+01	7.500000e+01	4.557841e-03	2.189435e-04	2.189435e-04
+7.500000e+01	9.500000e+01	2.226774e-03	1.408228e-04	1.408228e-04
+9.500000e+01	1.150000e+02	1.552917e-03	1.051940e-04	1.051940e-04
+1.150000e+02	1.350000e+02	9.201680e-04	8.103066e-05	8.103066e-05
+1.350000e+02	1.600000e+02	4.542964e-04	5.538550e-05	5.538550e-05
+1.600000e+02	2.000000e+02	2.150020e-04	2.918855e-05	2.918855e-05
+2.000000e+02	2.600000e+02	7.025858e-05	1.506563e-05	1.506563e-05
+2.600000e+02	5.000000e+02	8.238154e-06	3.282382e-06	3.282382e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260092_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260092_]
+ScaledBy=3.74527172934639675e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024864e-02	4.772126e-04	4.772126e-04
+4.000000e+01	6.000000e+01	1.038355e-02	2.786435e-04	2.786435e-04
+6.000000e+01	7.500000e+01	4.534663e-03	2.163905e-04	2.163905e-04
+7.500000e+01	9.500000e+01	2.214809e-03	1.383990e-04	1.383990e-04
+9.500000e+01	1.150000e+02	1.538427e-03	1.032550e-04	1.032550e-04
+1.150000e+02	1.350000e+02	9.188500e-04	8.001561e-05	8.001561e-05
+1.350000e+02	1.600000e+02	4.507156e-04	5.456161e-05	5.456161e-05
+1.600000e+02	2.000000e+02	2.143380e-04	2.833899e-05	2.833899e-05
+2.000000e+02	2.600000e+02	6.866390e-05	1.466454e-05	1.466454e-05
+2.600000e+02	5.000000e+02	8.055413e-06	3.135451e-06	3.135451e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260091_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260091_]
+ScaledBy=3.73350020306775559e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.021802e-02	4.783701e-04	4.783701e-04
+4.000000e+01	6.000000e+01	1.036698e-02	2.795438e-04	2.795438e-04
+6.000000e+01	7.500000e+01	4.548480e-03	2.178540e-04	2.178540e-04
+7.500000e+01	9.500000e+01	2.226092e-03	1.399234e-04	1.399234e-04
+9.500000e+01	1.150000e+02	1.548261e-03	1.044709e-04	1.044709e-04
+1.150000e+02	1.350000e+02	9.226270e-04	8.075053e-05	8.075053e-05
+1.350000e+02	1.600000e+02	4.540808e-04	5.540822e-05	5.540822e-05
+1.600000e+02	2.000000e+02	2.158398e-04	2.903484e-05	2.903484e-05
+2.000000e+02	2.600000e+02	6.991687e-05	1.493625e-05	1.493625e-05
+2.600000e+02	5.000000e+02	8.135250e-06	3.258841e-06	3.258841e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260090_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260090_]
+ScaledBy=3.72755899583948657e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022333e-02	4.781062e-04	4.781062e-04
+4.000000e+01	6.000000e+01	1.036774e-02	2.790387e-04	2.790387e-04
+6.000000e+01	7.500000e+01	4.553687e-03	2.177463e-04	2.177463e-04
+7.500000e+01	9.500000e+01	2.229753e-03	1.397680e-04	1.397680e-04
+9.500000e+01	1.150000e+02	1.542637e-03	1.042519e-04	1.042519e-04
+1.150000e+02	1.350000e+02	9.218465e-04	8.049082e-05	8.049082e-05
+1.350000e+02	1.600000e+02	4.445444e-04	5.503436e-05	5.503436e-05
+1.600000e+02	2.000000e+02	2.174115e-04	2.903259e-05	2.903259e-05
+2.000000e+02	2.600000e+02	6.968570e-05	1.494346e-05	1.494346e-05
+2.600000e+02	5.000000e+02	8.322533e-06	3.281558e-06	3.281558e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260089_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260089_]
+ScaledBy=3.73335219777800936e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023276e-02	4.802939e-04	4.802939e-04
+4.000000e+01	6.000000e+01	1.036991e-02	2.823798e-04	2.823798e-04
+6.000000e+01	7.500000e+01	4.549724e-03	2.182843e-04	2.182843e-04
+7.500000e+01	9.500000e+01	2.231385e-03	1.405724e-04	1.405724e-04
+9.500000e+01	1.150000e+02	1.541015e-03	1.047233e-04	1.047233e-04
+1.150000e+02	1.350000e+02	9.251205e-04	8.156686e-05	8.156686e-05
+1.350000e+02	1.600000e+02	4.382764e-04	5.501309e-05	5.501309e-05
+1.600000e+02	2.000000e+02	2.150322e-04	2.898889e-05	2.898889e-05
+2.000000e+02	2.600000e+02	7.072867e-05	1.501297e-05	1.501297e-05
+2.600000e+02	5.000000e+02	8.118475e-06	3.238340e-06	3.238340e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260088_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260088_]
+ScaledBy=3.70948196251057009e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023057e-02	4.794999e-04	4.794999e-04
+4.000000e+01	6.000000e+01	1.036410e-02	2.800042e-04	2.800042e-04
+6.000000e+01	7.500000e+01	4.554741e-03	2.185283e-04	2.185283e-04
+7.500000e+01	9.500000e+01	2.219495e-03	1.404045e-04	1.404045e-04
+9.500000e+01	1.150000e+02	1.550970e-03	1.051244e-04	1.051244e-04
+1.150000e+02	1.350000e+02	9.205100e-04	8.078245e-05	8.078245e-05
+1.350000e+02	1.600000e+02	4.532448e-04	5.561939e-05	5.561939e-05
+1.600000e+02	2.000000e+02	2.131117e-04	2.918711e-05	2.918711e-05
+2.000000e+02	2.600000e+02	6.966283e-05	1.498036e-05	1.498036e-05
+2.600000e+02	5.000000e+02	8.044183e-06	3.295012e-06	3.295012e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260087_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260087_]
+ScaledBy=3.70068717870592747e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022188e-02	4.798921e-04	4.798921e-04
+4.000000e+01	6.000000e+01	1.035485e-02	2.806949e-04	2.806949e-04
+6.000000e+01	7.500000e+01	4.560623e-03	2.187637e-04	2.187637e-04
+7.500000e+01	9.500000e+01	2.229002e-03	1.407853e-04	1.407853e-04
+9.500000e+01	1.150000e+02	1.536981e-03	1.054400e-04	1.054400e-04
+1.150000e+02	1.350000e+02	9.251545e-04	8.091533e-05	8.091533e-05
+1.350000e+02	1.600000e+02	4.605164e-04	5.648503e-05	5.648503e-05
+1.600000e+02	2.000000e+02	2.145304e-04	2.944530e-05	2.944530e-05
+2.000000e+02	2.600000e+02	7.041848e-05	1.505871e-05	1.505871e-05
+2.600000e+02	5.000000e+02	7.974608e-06	3.343529e-06	3.343529e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260086_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260086_]
+ScaledBy=3.74751102155390084e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.021743e-02	4.801971e-04	4.801971e-04
+4.000000e+01	6.000000e+01	1.035377e-02	2.804192e-04	2.804192e-04
+6.000000e+01	7.500000e+01	4.558581e-03	2.190760e-04	2.190760e-04
+7.500000e+01	9.500000e+01	2.228090e-03	1.410992e-04	1.410992e-04
+9.500000e+01	1.150000e+02	1.551783e-03	1.055138e-04	1.055138e-04
+1.150000e+02	1.350000e+02	9.243010e-04	8.113315e-05	8.113315e-05
+1.350000e+02	1.600000e+02	4.523932e-04	5.549396e-05	5.549396e-05
+1.600000e+02	2.000000e+02	2.146137e-04	2.941232e-05	2.941232e-05
+2.000000e+02	2.600000e+02	7.064187e-05	1.516446e-05	1.516446e-05
+2.600000e+02	5.000000e+02	8.253242e-06	3.354586e-06	3.354586e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260085_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260085_]
+ScaledBy=3.71945518659575316e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023221e-02	4.805274e-04	4.805274e-04
+4.000000e+01	6.000000e+01	1.036621e-02	2.809877e-04	2.809877e-04
+6.000000e+01	7.500000e+01	4.547267e-03	2.187300e-04	2.187300e-04
+7.500000e+01	9.500000e+01	2.225109e-03	1.411170e-04	1.411170e-04
+9.500000e+01	1.150000e+02	1.539984e-03	1.057413e-04	1.057413e-04
+1.150000e+02	1.350000e+02	9.210095e-04	8.125992e-05	8.125992e-05
+1.350000e+02	1.600000e+02	4.612348e-04	5.615598e-05	5.615598e-05
+1.600000e+02	2.000000e+02	2.133215e-04	2.932447e-05	2.932447e-05
+2.000000e+02	2.600000e+02	6.866408e-05	1.498163e-05	1.498163e-05
+2.600000e+02	5.000000e+02	7.986612e-06	3.303036e-06	3.303036e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260084_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260084_]
+ScaledBy=3.72072682524844569e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024157e-02	4.797602e-04	4.797602e-04
+4.000000e+01	6.000000e+01	1.034058e-02	2.850033e-04	2.850033e-04
+6.000000e+01	7.500000e+01	4.557818e-03	2.182692e-04	2.182692e-04
+7.500000e+01	9.500000e+01	2.224670e-03	1.398803e-04	1.398803e-04
+9.500000e+01	1.150000e+02	1.543434e-03	1.046652e-04	1.046652e-04
+1.150000e+02	1.350000e+02	9.124845e-04	8.072278e-05	8.072278e-05
+1.350000e+02	1.600000e+02	4.635328e-04	5.567474e-05	5.567474e-05
+1.600000e+02	2.000000e+02	2.157003e-04	2.886577e-05	2.886577e-05
+2.000000e+02	2.600000e+02	6.909393e-05	1.490795e-05	1.490795e-05
+2.600000e+02	5.000000e+02	8.400392e-06	3.233992e-06	3.233992e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260083_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260083_]
+ScaledBy=3.74324801559489020e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022513e-02	4.814861e-04	4.814861e-04
+4.000000e+01	6.000000e+01	1.038308e-02	2.851250e-04	2.851250e-04
+6.000000e+01	7.500000e+01	4.537522e-03	2.186533e-04	2.186533e-04
+7.500000e+01	9.500000e+01	2.220067e-03	1.407103e-04	1.407103e-04
+9.500000e+01	1.150000e+02	1.552208e-03	1.053153e-04	1.053153e-04
+1.150000e+02	1.350000e+02	9.266160e-04	8.178871e-05	8.178871e-05
+1.350000e+02	1.600000e+02	4.489496e-04	5.599996e-05	5.599996e-05
+1.600000e+02	2.000000e+02	2.119919e-04	2.895305e-05	2.895305e-05
+2.000000e+02	2.600000e+02	6.991065e-05	1.494278e-05	1.494278e-05
+2.600000e+02	5.000000e+02	7.904742e-06	3.220760e-06	3.220760e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260082_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260082_]
+ScaledBy=3.72880268652133178e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026190e-02	4.782907e-04	4.782907e-04
+4.000000e+01	6.000000e+01	1.035096e-02	2.803860e-04	2.803860e-04
+6.000000e+01	7.500000e+01	4.546157e-03	2.171896e-04	2.171896e-04
+7.500000e+01	9.500000e+01	2.212670e-03	1.390712e-04	1.390712e-04
+9.500000e+01	1.150000e+02	1.543268e-03	1.040209e-04	1.040209e-04
+1.150000e+02	1.350000e+02	9.112255e-04	8.007436e-05	8.007436e-05
+1.350000e+02	1.600000e+02	4.635076e-04	5.703533e-05	5.703533e-05
+1.600000e+02	2.000000e+02	2.143825e-04	2.871331e-05	2.871331e-05
+2.000000e+02	2.600000e+02	6.833500e-05	1.475000e-05	1.475000e-05
+2.600000e+02	5.000000e+02	8.100646e-06	3.196598e-06	3.196598e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260081_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260081_]
+ScaledBy=3.74365824201987243e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026256e-02	4.776424e-04	4.776424e-04
+4.000000e+01	6.000000e+01	1.038213e-02	2.788417e-04	2.788417e-04
+6.000000e+01	7.500000e+01	4.537975e-03	2.165285e-04	2.165285e-04
+7.500000e+01	9.500000e+01	2.214556e-03	1.385640e-04	1.385640e-04
+9.500000e+01	1.150000e+02	1.542628e-03	1.036134e-04	1.036134e-04
+1.150000e+02	1.350000e+02	9.127640e-04	7.971151e-05	7.971151e-05
+1.350000e+02	1.600000e+02	4.452500e-04	5.438887e-05	5.438887e-05
+1.600000e+02	2.000000e+02	2.131864e-04	2.830878e-05	2.830878e-05
+2.000000e+02	2.600000e+02	6.760898e-05	1.453103e-05	1.453103e-05
+2.600000e+02	5.000000e+02	8.010692e-06	3.111812e-06	3.111812e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260080_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260080_]
+ScaledBy=3.73590894485403054e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025257e-02	4.783652e-04	4.783652e-04
+4.000000e+01	6.000000e+01	1.036192e-02	2.795901e-04	2.795901e-04
+6.000000e+01	7.500000e+01	4.537313e-03	2.172281e-04	2.172281e-04
+7.500000e+01	9.500000e+01	2.220370e-03	1.393937e-04	1.393937e-04
+9.500000e+01	1.150000e+02	1.540495e-03	1.041504e-04	1.041504e-04
+1.150000e+02	1.350000e+02	9.153670e-04	8.018284e-05	8.018284e-05
+1.350000e+02	1.600000e+02	4.569032e-04	5.515685e-05	5.515685e-05
+1.600000e+02	2.000000e+02	2.151937e-04	2.871527e-05	2.871527e-05
+2.000000e+02	2.600000e+02	6.877255e-05	1.477310e-05	1.477310e-05
+2.600000e+02	5.000000e+02	8.204492e-06	3.205318e-06	3.205318e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260079_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260079_]
+ScaledBy=3.74265001536745962e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.018535e-02	4.779698e-04	4.779698e-04
+4.000000e+01	6.000000e+01	1.038437e-02	2.797373e-04	2.797373e-04
+6.000000e+01	7.500000e+01	4.552439e-03	2.178775e-04	2.178775e-04
+7.500000e+01	9.500000e+01	2.233432e-03	1.398879e-04	1.398879e-04
+9.500000e+01	1.150000e+02	1.549674e-03	1.044883e-04	1.044883e-04
+1.150000e+02	1.350000e+02	9.284625e-04	8.092841e-05	8.092841e-05
+1.350000e+02	1.600000e+02	4.512392e-04	5.501681e-05	5.501681e-05
+1.600000e+02	2.000000e+02	2.144214e-04	2.876426e-05	2.876426e-05
+2.000000e+02	2.600000e+02	7.060178e-05	1.496337e-05	1.496337e-05
+2.600000e+02	5.000000e+02	8.307487e-06	3.229009e-06	3.229009e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260078_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260078_]
+ScaledBy=3.72727724079971370e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023455e-02	4.793822e-04	4.793822e-04
+4.000000e+01	6.000000e+01	1.036722e-02	2.801687e-04	2.801687e-04
+6.000000e+01	7.500000e+01	4.557588e-03	2.184875e-04	2.184875e-04
+7.500000e+01	9.500000e+01	2.220897e-03	1.402647e-04	1.402647e-04
+9.500000e+01	1.150000e+02	1.545102e-03	1.050494e-04	1.050494e-04
+1.150000e+02	1.350000e+02	9.119835e-04	8.056459e-05	8.056459e-05
+1.350000e+02	1.600000e+02	4.521940e-04	5.501620e-05	5.501620e-05
+1.600000e+02	2.000000e+02	2.155985e-04	2.907400e-05	2.907400e-05
+2.000000e+02	2.600000e+02	6.905093e-05	1.491130e-05	1.491130e-05
+2.600000e+02	5.000000e+02	8.204904e-06	3.254432e-06	3.254432e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260077_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260077_]
+ScaledBy=3.78406838794724315e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023593e-02	4.772429e-04	4.772429e-04
+4.000000e+01	6.000000e+01	1.039705e-02	2.787411e-04	2.787411e-04
+6.000000e+01	7.500000e+01	4.536527e-03	2.166474e-04	2.166474e-04
+7.500000e+01	9.500000e+01	2.215213e-03	1.385478e-04	1.385478e-04
+9.500000e+01	1.150000e+02	1.539010e-03	1.034388e-04	1.034388e-04
+1.150000e+02	1.350000e+02	9.099660e-04	7.988769e-05	7.988769e-05
+1.350000e+02	1.600000e+02	4.548592e-04	5.525505e-05	5.525505e-05
+1.600000e+02	2.000000e+02	2.155853e-04	2.848079e-05	2.848079e-05
+2.000000e+02	2.600000e+02	6.755392e-05	1.465324e-05	1.465324e-05
+2.600000e+02	5.000000e+02	8.169092e-06	3.172142e-06	3.172142e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260076_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260076_]
+ScaledBy=3.80471418749981803e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020395e-02	4.785703e-04	4.785703e-04
+4.000000e+01	6.000000e+01	1.041208e-02	2.841998e-04	2.841998e-04
+6.000000e+01	7.500000e+01	4.537098e-03	2.161366e-04	2.161366e-04
+7.500000e+01	9.500000e+01	2.224239e-03	1.383570e-04	1.383570e-04
+9.500000e+01	1.150000e+02	1.543643e-03	1.030908e-04	1.030908e-04
+1.150000e+02	1.350000e+02	9.328000e-04	8.152630e-05	8.152630e-05
+1.350000e+02	1.600000e+02	4.403568e-04	5.479166e-05	5.479166e-05
+1.600000e+02	2.000000e+02	2.129818e-04	2.820262e-05	2.820262e-05
+2.000000e+02	2.600000e+02	6.942885e-05	1.470841e-05	1.470841e-05
+2.600000e+02	5.000000e+02	7.981062e-06	3.108880e-06	3.108880e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260075_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260075_]
+ScaledBy=3.74313179826234188e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022127e-02	4.800413e-04	4.800413e-04
+4.000000e+01	6.000000e+01	1.032204e-02	2.820342e-04	2.820342e-04
+6.000000e+01	7.500000e+01	4.559814e-03	2.181924e-04	2.181924e-04
+7.500000e+01	9.500000e+01	2.237264e-03	1.405166e-04	1.405166e-04
+9.500000e+01	1.150000e+02	1.551843e-03	1.046757e-04	1.046757e-04
+1.150000e+02	1.350000e+02	9.297540e-04	8.124880e-05	8.124880e-05
+1.350000e+02	1.600000e+02	4.653100e-04	5.626236e-05	5.626236e-05
+1.600000e+02	2.000000e+02	2.142120e-04	2.901943e-05	2.901943e-05
+2.000000e+02	2.600000e+02	6.982752e-05	1.490615e-05	1.490615e-05
+2.600000e+02	5.000000e+02	8.202000e-06	3.256923e-06	3.256923e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260074_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260074_]
+ScaledBy=3.68583618847614317e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024250e-02	4.784798e-04	4.784798e-04
+4.000000e+01	6.000000e+01	1.037090e-02	2.791349e-04	2.791349e-04
+6.000000e+01	7.500000e+01	4.545547e-03	2.177601e-04	2.177601e-04
+7.500000e+01	9.500000e+01	2.219681e-03	1.396272e-04	1.396272e-04
+9.500000e+01	1.150000e+02	1.545949e-03	1.042760e-04	1.042760e-04
+1.150000e+02	1.350000e+02	9.165620e-04	8.027760e-05	8.027760e-05
+1.350000e+02	1.600000e+02	4.465232e-04	5.489675e-05	5.489675e-05
+1.600000e+02	2.000000e+02	2.156435e-04	2.895931e-05	2.895931e-05
+2.000000e+02	2.600000e+02	6.975478e-05	1.490052e-05	1.490052e-05
+2.600000e+02	5.000000e+02	8.043996e-06	3.250688e-06	3.250688e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260073_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260073_]
+ScaledBy=3.70299683586869941e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.014582e-02	4.795356e-04	4.795356e-04
+4.000000e+01	6.000000e+01	1.036766e-02	2.814099e-04	2.814099e-04
+6.000000e+01	7.500000e+01	4.575951e-03	2.200977e-04	2.200977e-04
+7.500000e+01	9.500000e+01	2.236712e-03	1.417210e-04	1.417210e-04
+9.500000e+01	1.150000e+02	1.560414e-03	1.065244e-04	1.065244e-04
+1.150000e+02	1.350000e+02	9.213880e-04	8.204369e-05	8.204369e-05
+1.350000e+02	1.600000e+02	4.701148e-04	5.785426e-05	5.785426e-05
+1.600000e+02	2.000000e+02	2.194286e-04	2.994761e-05	2.994761e-05
+2.000000e+02	2.600000e+02	6.933925e-05	1.528388e-05	1.528388e-05
+2.600000e+02	5.000000e+02	8.460412e-06	3.427885e-06	3.427885e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260072_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260072_]
+ScaledBy=3.75415931827934425e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023461e-02	4.781374e-04	4.781374e-04
+4.000000e+01	6.000000e+01	1.038392e-02	2.793487e-04	2.793487e-04
+6.000000e+01	7.500000e+01	4.540615e-03	2.171569e-04	2.171569e-04
+7.500000e+01	9.500000e+01	2.219892e-03	1.392616e-04	1.392616e-04
+9.500000e+01	1.150000e+02	1.547017e-03	1.040804e-04	1.040804e-04
+1.150000e+02	1.350000e+02	9.183405e-04	8.023020e-05	8.023020e-05
+1.350000e+02	1.600000e+02	4.491672e-04	5.493896e-05	5.493896e-05
+1.600000e+02	2.000000e+02	2.130013e-04	2.855489e-05	2.855489e-05
+2.000000e+02	2.600000e+02	6.938885e-05	1.474072e-05	1.474072e-05
+2.600000e+02	5.000000e+02	7.927796e-06	3.160047e-06	3.160047e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260071_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260071_]
+ScaledBy=3.80411431092737016e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026378e-02	4.773796e-04	4.773796e-04
+4.000000e+01	6.000000e+01	1.039555e-02	2.790542e-04	2.790542e-04
+6.000000e+01	7.500000e+01	4.521099e-03	2.156330e-04	2.156330e-04
+7.500000e+01	9.500000e+01	2.215453e-03	1.378724e-04	1.378724e-04
+9.500000e+01	1.150000e+02	1.541433e-03	1.027914e-04	1.027914e-04
+1.150000e+02	1.350000e+02	9.084095e-04	7.920241e-05	7.920241e-05
+1.350000e+02	1.600000e+02	4.490372e-04	5.424007e-05	5.424007e-05
+1.600000e+02	2.000000e+02	2.130528e-04	2.808525e-05	2.808525e-05
+2.000000e+02	2.600000e+02	6.765902e-05	1.446379e-05	1.446379e-05
+2.600000e+02	5.000000e+02	7.848104e-06	3.097698e-06	3.097698e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260070_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260070_]
+ScaledBy=3.72116445660600334e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.014307e-02	4.793158e-04	4.793158e-04
+4.000000e+01	6.000000e+01	1.039787e-02	2.834982e-04	2.834982e-04
+6.000000e+01	7.500000e+01	4.565482e-03	2.191754e-04	2.191754e-04
+7.500000e+01	9.500000e+01	2.238318e-03	1.410725e-04	1.410725e-04
+9.500000e+01	1.150000e+02	1.551857e-03	1.055511e-04	1.055511e-04
+1.150000e+02	1.350000e+02	9.351290e-04	8.189093e-05	8.189093e-05
+1.350000e+02	1.600000e+02	4.424388e-04	5.664544e-05	5.664544e-05
+1.600000e+02	2.000000e+02	2.191405e-04	2.963755e-05	2.963755e-05
+2.000000e+02	2.600000e+02	7.154138e-05	1.538390e-05	1.538390e-05
+2.600000e+02	5.000000e+02	8.641300e-06	3.436700e-06	3.436700e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260069_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260069_]
+ScaledBy=3.67916759172453971e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.018278e-02	4.786530e-04	4.786530e-04
+4.000000e+01	6.000000e+01	1.037474e-02	2.811115e-04	2.811115e-04
+6.000000e+01	7.500000e+01	4.566845e-03	2.191944e-04	2.191944e-04
+7.500000e+01	9.500000e+01	2.226604e-03	1.408653e-04	1.408653e-04
+9.500000e+01	1.150000e+02	1.545875e-03	1.061398e-04	1.061398e-04
+1.150000e+02	1.350000e+02	9.186090e-04	8.175410e-05	8.175410e-05
+1.350000e+02	1.600000e+02	4.605784e-04	5.588902e-05	5.588902e-05
+1.600000e+02	2.000000e+02	2.202069e-04	2.968414e-05	2.968414e-05
+2.000000e+02	2.600000e+02	6.922522e-05	1.518179e-05	1.518179e-05
+2.600000e+02	5.000000e+02	8.537117e-06	3.395578e-06	3.395578e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260068_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260068_]
+ScaledBy=3.68876098043234004e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.017925e-02	4.779942e-04	4.779942e-04
+4.000000e+01	6.000000e+01	1.038494e-02	2.801176e-04	2.801176e-04
+6.000000e+01	7.500000e+01	4.559744e-03	2.183202e-04	2.183202e-04
+7.500000e+01	9.500000e+01	2.229978e-03	1.402393e-04	1.402393e-04
+9.500000e+01	1.150000e+02	1.555074e-03	1.050078e-04	1.050078e-04
+1.150000e+02	1.350000e+02	9.213545e-04	8.083052e-05	8.083052e-05
+1.350000e+02	1.600000e+02	4.505092e-04	5.521713e-05	5.521713e-05
+1.600000e+02	2.000000e+02	2.167450e-04	2.904354e-05	2.904354e-05
+2.000000e+02	2.600000e+02	7.035138e-05	1.503677e-05	1.503677e-05
+2.600000e+02	5.000000e+02	8.491958e-06	3.275643e-06	3.275643e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260067_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260067_]
+ScaledBy=3.63281589643420395e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.028179e-02	4.791528e-04	4.791528e-04
+4.000000e+01	6.000000e+01	1.038045e-02	2.807178e-04	2.807178e-04
+6.000000e+01	7.500000e+01	4.527711e-03	2.165654e-04	2.165654e-04
+7.500000e+01	9.500000e+01	2.209728e-03	1.385727e-04	1.385727e-04
+9.500000e+01	1.150000e+02	1.540928e-03	1.035118e-04	1.035118e-04
+1.150000e+02	1.350000e+02	9.160735e-04	7.994314e-05	7.994314e-05
+1.350000e+02	1.600000e+02	4.479568e-04	5.466769e-05	5.466769e-05
+1.600000e+02	2.000000e+02	2.104831e-04	2.815240e-05	2.815240e-05
+2.000000e+02	2.600000e+02	6.755317e-05	1.445141e-05	1.445141e-05
+2.600000e+02	5.000000e+02	7.639658e-06	3.064250e-06	3.064250e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260066_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260066_]
+ScaledBy=3.73839916830551264e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023241e-02	4.778342e-04	4.778342e-04
+4.000000e+01	6.000000e+01	1.037153e-02	2.792052e-04	2.792052e-04
+6.000000e+01	7.500000e+01	4.544153e-03	2.175382e-04	2.175382e-04
+7.500000e+01	9.500000e+01	2.225057e-03	1.395418e-04	1.395418e-04
+9.500000e+01	1.150000e+02	1.547080e-03	1.041042e-04	1.041042e-04
+1.150000e+02	1.350000e+02	9.173055e-04	8.029345e-05	8.029345e-05
+1.350000e+02	1.600000e+02	4.447356e-04	5.492677e-05	5.492677e-05
+1.600000e+02	2.000000e+02	2.161912e-04	2.869434e-05	2.869434e-05
+2.000000e+02	2.600000e+02	7.004607e-05	1.487317e-05	1.487317e-05
+2.600000e+02	5.000000e+02	8.338942e-06	3.207064e-06	3.207064e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260065_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260065_]
+ScaledBy=3.69057789531384781e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022997e-02	4.781861e-04	4.781861e-04
+4.000000e+01	6.000000e+01	1.037858e-02	2.794826e-04	2.794826e-04
+6.000000e+01	7.500000e+01	4.544660e-03	2.178096e-04	2.178096e-04
+7.500000e+01	9.500000e+01	2.223535e-03	1.398788e-04	1.398788e-04
+9.500000e+01	1.150000e+02	1.541230e-03	1.050977e-04	1.050977e-04
+1.150000e+02	1.350000e+02	9.156755e-04	8.037290e-05	8.037290e-05
+1.350000e+02	1.600000e+02	4.503984e-04	5.513711e-05	5.513711e-05
+1.600000e+02	2.000000e+02	2.180512e-04	2.925572e-05	2.925572e-05
+2.000000e+02	2.600000e+02	6.792858e-05	1.495397e-05	1.495397e-05
+2.600000e+02	5.000000e+02	8.302358e-06	3.320794e-06	3.320794e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260064_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260064_]
+ScaledBy=3.75861385534318089e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.015160e-02	4.823194e-04	4.823194e-04
+4.000000e+01	6.000000e+01	1.036962e-02	2.831152e-04	2.831152e-04
+6.000000e+01	7.500000e+01	4.569339e-03	2.219375e-04	2.219375e-04
+7.500000e+01	9.500000e+01	2.235011e-03	1.437163e-04	1.437163e-04
+9.500000e+01	1.150000e+02	1.564787e-03	1.074037e-04	1.074037e-04
+1.150000e+02	1.350000e+02	9.364980e-04	8.250111e-05	8.250111e-05
+1.350000e+02	1.600000e+02	4.573980e-04	5.695837e-05	5.695837e-05
+1.600000e+02	2.000000e+02	2.153601e-04	3.018773e-05	3.018773e-05
+2.000000e+02	2.600000e+02	7.136840e-05	1.539903e-05	1.539903e-05
+2.600000e+02	5.000000e+02	8.242408e-06	3.450292e-06	3.450292e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260063_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260063_]
+ScaledBy=3.74102021863113952e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023321e-02	4.790274e-04	4.790274e-04
+4.000000e+01	6.000000e+01	1.035022e-02	2.800651e-04	2.800651e-04
+6.000000e+01	7.500000e+01	4.549850e-03	2.179945e-04	2.179945e-04
+7.500000e+01	9.500000e+01	2.230224e-03	1.400380e-04	1.400380e-04
+9.500000e+01	1.150000e+02	1.543776e-03	1.045866e-04	1.045866e-04
+1.150000e+02	1.350000e+02	9.176720e-04	8.050992e-05	8.050992e-05
+1.350000e+02	1.600000e+02	4.477896e-04	5.494454e-05	5.494454e-05
+1.600000e+02	2.000000e+02	2.187659e-04	2.917075e-05	2.917075e-05
+2.000000e+02	2.600000e+02	7.108545e-05	1.513679e-05	1.513679e-05
+2.600000e+02	5.000000e+02	8.498800e-06	3.295122e-06	3.295122e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260062_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260062_]
+ScaledBy=3.76108871300976071e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023833e-02	4.793871e-04	4.793871e-04
+4.000000e+01	6.000000e+01	1.038354e-02	2.802869e-04	2.802869e-04
+6.000000e+01	7.500000e+01	4.530939e-03	2.168321e-04	2.168321e-04
+7.500000e+01	9.500000e+01	2.230929e-03	1.398834e-04	1.398834e-04
+9.500000e+01	1.150000e+02	1.533957e-03	1.040324e-04	1.040324e-04
+1.150000e+02	1.350000e+02	9.291480e-04	8.172272e-05	8.172272e-05
+1.350000e+02	1.600000e+02	4.487912e-04	5.498179e-05	5.498179e-05
+1.600000e+02	2.000000e+02	2.107374e-04	2.849171e-05	2.849171e-05
+2.000000e+02	2.600000e+02	6.979387e-05	1.477290e-05	1.477290e-05
+2.600000e+02	5.000000e+02	7.837729e-06	3.117664e-06	3.117664e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260061_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260061_]
+ScaledBy=3.75588007934707455e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022443e-02	4.793991e-04	4.793991e-04
+4.000000e+01	6.000000e+01	1.039468e-02	2.800199e-04	2.800199e-04
+6.000000e+01	7.500000e+01	4.531021e-03	2.175356e-04	2.175356e-04
+7.500000e+01	9.500000e+01	2.213338e-03	1.396339e-04	1.396339e-04
+9.500000e+01	1.150000e+02	1.550211e-03	1.040617e-04	1.040617e-04
+1.150000e+02	1.350000e+02	9.141750e-04	8.037139e-05	8.037139e-05
+1.350000e+02	1.600000e+02	4.609884e-04	5.678307e-05	5.678307e-05
+1.600000e+02	2.000000e+02	2.117864e-04	2.854980e-05	2.854980e-05
+2.000000e+02	2.600000e+02	6.917637e-05	1.476565e-05	1.476565e-05
+2.600000e+02	5.000000e+02	8.129921e-06	3.132876e-06	3.132876e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260060_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260060_]
+ScaledBy=3.73992626937839478e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023516e-02	4.785631e-04	4.785631e-04
+4.000000e+01	6.000000e+01	1.037923e-02	2.793641e-04	2.793641e-04
+6.000000e+01	7.500000e+01	4.547605e-03	2.171528e-04	2.171528e-04
+7.500000e+01	9.500000e+01	2.226455e-03	1.392637e-04	1.392637e-04
+9.500000e+01	1.150000e+02	1.536112e-03	1.043423e-04	1.043423e-04
+1.150000e+02	1.350000e+02	9.226110e-04	8.037139e-05	8.037139e-05
+1.350000e+02	1.600000e+02	4.439104e-04	5.493398e-05	5.493398e-05
+1.600000e+02	2.000000e+02	2.131849e-04	2.848445e-05	2.848445e-05
+2.000000e+02	2.600000e+02	7.021052e-05	1.481807e-05	1.481807e-05
+2.600000e+02	5.000000e+02	8.153525e-06	3.182049e-06	3.182049e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260059_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260059_]
+ScaledBy=3.70963287084435890e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024550e-02	4.798172e-04	4.798172e-04
+4.000000e+01	6.000000e+01	1.037540e-02	2.801409e-04	2.801409e-04
+6.000000e+01	7.500000e+01	4.539326e-03	2.178069e-04	2.178069e-04
+7.500000e+01	9.500000e+01	2.224411e-03	1.403207e-04	1.403207e-04
+9.500000e+01	1.150000e+02	1.538445e-03	1.048217e-04	1.048217e-04
+1.150000e+02	1.350000e+02	9.179790e-04	8.076190e-05	8.076190e-05
+1.350000e+02	1.600000e+02	4.526604e-04	5.512630e-05	5.512630e-05
+1.600000e+02	2.000000e+02	2.123530e-04	2.867879e-05	2.867879e-05
+2.000000e+02	2.600000e+02	6.894307e-05	1.472914e-05	1.472914e-05
+2.600000e+02	5.000000e+02	8.034025e-06	3.156613e-06	3.156613e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260058_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260058_]
+ScaledBy=3.75615020706827462e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.018218e-02	4.801008e-04	4.801008e-04
+4.000000e+01	6.000000e+01	1.037875e-02	2.846835e-04	2.846835e-04
+6.000000e+01	7.500000e+01	4.556017e-03	2.180673e-04	2.180673e-04
+7.500000e+01	9.500000e+01	2.236271e-03	1.403715e-04	1.403715e-04
+9.500000e+01	1.150000e+02	1.558937e-03	1.047985e-04	1.047985e-04
+1.150000e+02	1.350000e+02	9.383710e-04	8.242557e-05	8.242557e-05
+1.350000e+02	1.600000e+02	4.360564e-04	5.678104e-05	5.678104e-05
+1.600000e+02	2.000000e+02	2.144349e-04	2.898132e-05	2.898132e-05
+2.000000e+02	2.600000e+02	7.159677e-05	1.515677e-05	1.515677e-05
+2.600000e+02	5.000000e+02	8.311600e-06	3.280890e-06	3.280890e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260057_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260057_]
+ScaledBy=3.77510887148398665e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.030410e-02	4.791574e-04	4.791574e-04
+4.000000e+01	6.000000e+01	1.033496e-02	2.809621e-04	2.809621e-04
+6.000000e+01	7.500000e+01	4.540997e-03	2.171868e-04	2.171868e-04
+7.500000e+01	9.500000e+01	2.218205e-03	1.392320e-04	1.392320e-04
+9.500000e+01	1.150000e+02	1.537035e-03	1.039560e-04	1.039560e-04
+1.150000e+02	1.350000e+02	9.047830e-04	7.960006e-05	7.960006e-05
+1.350000e+02	1.600000e+02	4.506936e-04	5.432988e-05	5.432988e-05
+1.600000e+02	2.000000e+02	2.141955e-04	2.862814e-05	2.862814e-05
+2.000000e+02	2.600000e+02	6.870362e-05	1.465503e-05	1.465503e-05
+2.600000e+02	5.000000e+02	8.108417e-06	3.168035e-06	3.168035e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260056_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260056_]
+ScaledBy=3.70286811822816229e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.017940e-02	4.800437e-04	4.800437e-04
+4.000000e+01	6.000000e+01	1.036463e-02	2.810910e-04	2.810910e-04
+6.000000e+01	7.500000e+01	4.560667e-03	2.199926e-04	2.199926e-04
+7.500000e+01	9.500000e+01	2.229777e-03	1.419293e-04	1.419293e-04
+9.500000e+01	1.150000e+02	1.554317e-03	1.066294e-04	1.066294e-04
+1.150000e+02	1.350000e+02	9.282120e-04	8.179158e-05	8.179158e-05
+1.350000e+02	1.600000e+02	4.621828e-04	5.717763e-05	5.717763e-05
+1.600000e+02	2.000000e+02	2.163956e-04	2.975823e-05	2.975823e-05
+2.000000e+02	2.600000e+02	7.041032e-05	1.526506e-05	1.526506e-05
+2.600000e+02	5.000000e+02	8.450633e-06	3.398132e-06	3.398132e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260055_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260055_]
+ScaledBy=3.72487988741524020e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020542e-02	4.779745e-04	4.779745e-04
+4.000000e+01	6.000000e+01	1.039351e-02	2.802323e-04	2.802323e-04
+6.000000e+01	7.500000e+01	4.550094e-03	2.173783e-04	2.173783e-04
+7.500000e+01	9.500000e+01	2.223311e-03	1.394586e-04	1.394586e-04
+9.500000e+01	1.150000e+02	1.545718e-03	1.042985e-04	1.042985e-04
+1.150000e+02	1.350000e+02	9.217735e-04	8.043311e-05	8.043311e-05
+1.350000e+02	1.600000e+02	4.447772e-04	5.499180e-05	5.499180e-05
+1.600000e+02	2.000000e+02	2.163450e-04	2.886888e-05	2.886888e-05
+2.000000e+02	2.600000e+02	6.967903e-05	1.488526e-05	1.488526e-05
+2.600000e+02	5.000000e+02	8.333704e-06	3.248114e-06	3.248114e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260054_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260054_]
+ScaledBy=3.69202330748818639e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.017477e-02	4.792170e-04	4.792170e-04
+4.000000e+01	6.000000e+01	1.038468e-02	2.807688e-04	2.807688e-04
+6.000000e+01	7.500000e+01	4.564325e-03	2.188906e-04	2.188906e-04
+7.500000e+01	9.500000e+01	2.236509e-03	1.408540e-04	1.408540e-04
+9.500000e+01	1.150000e+02	1.544908e-03	1.053773e-04	1.053773e-04
+1.150000e+02	1.350000e+02	9.297640e-04	8.138166e-05	8.138166e-05
+1.350000e+02	1.600000e+02	4.400980e-04	5.634035e-05	5.634035e-05
+1.600000e+02	2.000000e+02	2.197103e-04	2.952102e-05	2.952102e-05
+2.000000e+02	2.600000e+02	7.131625e-05	1.527200e-05	1.527200e-05
+2.600000e+02	5.000000e+02	8.552833e-06	3.389810e-06	3.389810e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260053_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260053_]
+ScaledBy=3.72980593391871416e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022935e-02	4.770770e-04	4.770770e-04
+4.000000e+01	6.000000e+01	1.038037e-02	2.784808e-04	2.784808e-04
+6.000000e+01	7.500000e+01	4.545569e-03	2.169335e-04	2.169335e-04
+7.500000e+01	9.500000e+01	2.228924e-03	1.388015e-04	1.388015e-04
+9.500000e+01	1.150000e+02	1.546119e-03	1.033877e-04	1.033877e-04
+1.150000e+02	1.350000e+02	9.107130e-04	7.970078e-05	7.970078e-05
+1.350000e+02	1.600000e+02	4.445080e-04	5.433284e-05	5.433284e-05
+1.600000e+02	2.000000e+02	2.156318e-04	2.830438e-05	2.830438e-05
+2.000000e+02	2.600000e+02	6.924115e-05	1.465464e-05	1.465464e-05
+2.600000e+02	5.000000e+02	8.393996e-06	3.122522e-06	3.122522e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260052_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260052_]
+ScaledBy=3.73054140479844734e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019777e-02	4.780425e-04	4.780425e-04
+4.000000e+01	6.000000e+01	1.037998e-02	2.794376e-04	2.794376e-04
+6.000000e+01	7.500000e+01	4.548769e-03	2.173408e-04	2.173408e-04
+7.500000e+01	9.500000e+01	2.233575e-03	1.394848e-04	1.394848e-04
+9.500000e+01	1.150000e+02	1.540872e-03	1.043847e-04	1.043847e-04
+1.150000e+02	1.350000e+02	9.308075e-04	8.097046e-05	8.097046e-05
+1.350000e+02	1.600000e+02	4.532684e-04	5.523949e-05	5.523949e-05
+1.600000e+02	2.000000e+02	2.157423e-04	2.895787e-05	2.895787e-05
+2.000000e+02	2.600000e+02	6.999745e-05	1.491386e-05	1.491386e-05
+2.600000e+02	5.000000e+02	8.112696e-06	3.309938e-06	3.309938e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260051_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260051_]
+ScaledBy=3.76920419800669910e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023167e-02	4.790628e-04	4.790628e-04
+4.000000e+01	6.000000e+01	1.039775e-02	2.828567e-04	2.828567e-04
+6.000000e+01	7.500000e+01	4.538409e-03	2.170676e-04	2.170676e-04
+7.500000e+01	9.500000e+01	2.218062e-03	1.391904e-04	1.391904e-04
+9.500000e+01	1.150000e+02	1.548642e-03	1.042050e-04	1.042050e-04
+1.150000e+02	1.350000e+02	9.213745e-04	8.046257e-05	8.046257e-05
+1.350000e+02	1.600000e+02	4.379980e-04	5.532327e-05	5.532327e-05
+1.600000e+02	2.000000e+02	2.128250e-04	2.864983e-05	2.864983e-05
+2.000000e+02	2.600000e+02	6.980217e-05	1.483342e-05	1.483342e-05
+2.600000e+02	5.000000e+02	8.011808e-06	3.207825e-06	3.207825e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260050_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260050_]
+ScaledBy=3.73834043762137289e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019472e-02	4.794030e-04	4.794030e-04
+4.000000e+01	6.000000e+01	1.039319e-02	2.843451e-04	2.843451e-04
+6.000000e+01	7.500000e+01	4.547648e-03	2.173751e-04	2.173751e-04
+7.500000e+01	9.500000e+01	2.230624e-03	1.396719e-04	1.396719e-04
+9.500000e+01	1.150000e+02	1.547353e-03	1.042789e-04	1.042789e-04
+1.150000e+02	1.350000e+02	9.329810e-04	8.187736e-05	8.187736e-05
+1.350000e+02	1.600000e+02	4.408996e-04	5.545130e-05	5.545130e-05
+1.600000e+02	2.000000e+02	2.140986e-04	2.877956e-05	2.877956e-05
+2.000000e+02	2.600000e+02	7.068203e-05	1.497199e-05	1.497199e-05
+2.600000e+02	5.000000e+02	8.252796e-06	3.239533e-06	3.239533e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260049_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260049_]
+ScaledBy=3.69211318799285296e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020916e-02	4.791136e-04	4.791136e-04
+4.000000e+01	6.000000e+01	1.038520e-02	2.799963e-04	2.799963e-04
+6.000000e+01	7.500000e+01	4.550631e-03	2.182136e-04	2.182136e-04
+7.500000e+01	9.500000e+01	2.226830e-03	1.404566e-04	1.404566e-04
+9.500000e+01	1.150000e+02	1.545715e-03	1.050325e-04	1.050325e-04
+1.150000e+02	1.350000e+02	9.193965e-04	8.095928e-05	8.095928e-05
+1.350000e+02	1.600000e+02	4.568792e-04	5.559886e-05	5.559886e-05
+1.600000e+02	2.000000e+02	2.123775e-04	2.895151e-05	2.895151e-05
+2.000000e+02	2.600000e+02	6.984182e-05	1.492598e-05	1.492598e-05
+2.600000e+02	5.000000e+02	7.945033e-06	3.238910e-06	3.238910e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260048_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260048_]
+ScaledBy=3.70303297506035601e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020503e-02	4.787804e-04	4.787804e-04
+4.000000e+01	6.000000e+01	1.036973e-02	2.798448e-04	2.798448e-04
+6.000000e+01	7.500000e+01	4.557529e-03	2.186461e-04	2.186461e-04
+7.500000e+01	9.500000e+01	2.224076e-03	1.405034e-04	1.405034e-04
+9.500000e+01	1.150000e+02	1.555579e-03	1.051202e-04	1.051202e-04
+1.150000e+02	1.350000e+02	9.177915e-04	8.084748e-05	8.084748e-05
+1.350000e+02	1.600000e+02	4.562760e-04	5.579586e-05	5.579586e-05
+1.600000e+02	2.000000e+02	2.158233e-04	2.924256e-05	2.924256e-05
+2.000000e+02	2.600000e+02	6.921540e-05	1.500612e-05	1.500612e-05
+2.600000e+02	5.000000e+02	8.334467e-06	3.308026e-06	3.308026e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260047_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260047_]
+ScaledBy=3.74829594136670769e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.018300e-02	4.803339e-04	4.803339e-04
+4.000000e+01	6.000000e+01	1.038480e-02	2.813722e-04	2.813722e-04
+6.000000e+01	7.500000e+01	4.560980e-03	2.192413e-04	2.192413e-04
+7.500000e+01	9.500000e+01	2.232986e-03	1.413951e-04	1.413951e-04
+9.500000e+01	1.150000e+02	1.554008e-03	1.056768e-04	1.056768e-04
+1.150000e+02	1.350000e+02	9.260305e-04	8.135152e-05	8.135152e-05
+1.350000e+02	1.600000e+02	4.464192e-04	5.629617e-05	5.629617e-05
+1.600000e+02	2.000000e+02	2.153113e-04	2.955767e-05	2.955767e-05
+2.000000e+02	2.600000e+02	7.082655e-05	1.518006e-05	1.518006e-05
+2.600000e+02	5.000000e+02	8.109733e-06	3.373168e-06	3.373168e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260046_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260046_]
+ScaledBy=3.83562770605249065e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.029103e-02	4.800032e-04	4.800032e-04
+4.000000e+01	6.000000e+01	1.039435e-02	2.792706e-04	2.792706e-04
+6.000000e+01	7.500000e+01	4.523157e-03	2.163837e-04	2.163837e-04
+7.500000e+01	9.500000e+01	2.207481e-03	1.384268e-04	1.384268e-04
+9.500000e+01	1.150000e+02	1.541838e-03	1.035563e-04	1.035563e-04
+1.150000e+02	1.350000e+02	8.989115e-04	7.927651e-05	7.927651e-05
+1.350000e+02	1.600000e+02	4.474468e-04	5.447258e-05	5.447258e-05
+1.600000e+02	2.000000e+02	2.097454e-04	2.807276e-05	2.807276e-05
+2.000000e+02	2.600000e+02	6.738342e-05	1.434118e-05	1.434118e-05
+2.600000e+02	5.000000e+02	7.755967e-06	3.018178e-06	3.018178e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260045_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260045_]
+ScaledBy=3.76005718330254960e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.028645e-02	4.792955e-04	4.792955e-04
+4.000000e+01	6.000000e+01	1.035764e-02	2.811296e-04	2.811296e-04
+6.000000e+01	7.500000e+01	4.531121e-03	2.164843e-04	2.164843e-04
+7.500000e+01	9.500000e+01	2.216627e-03	1.385802e-04	1.385802e-04
+9.500000e+01	1.150000e+02	1.536607e-03	1.037307e-04	1.037307e-04
+1.150000e+02	1.350000e+02	9.099145e-04	7.986678e-05	7.986678e-05
+1.350000e+02	1.600000e+02	4.591768e-04	5.573114e-05	5.573114e-05
+1.600000e+02	2.000000e+02	2.112619e-04	2.829225e-05	2.829225e-05
+2.000000e+02	2.600000e+02	6.721945e-05	1.454013e-05	1.454013e-05
+2.600000e+02	5.000000e+02	8.022867e-06	3.137199e-06	3.137199e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260044_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260044_]
+ScaledBy=3.77077961404977732e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020124e-02	4.790466e-04	4.790466e-04
+4.000000e+01	6.000000e+01	1.038677e-02	2.800978e-04	2.800978e-04
+6.000000e+01	7.500000e+01	4.547535e-03	2.176517e-04	2.176517e-04
+7.500000e+01	9.500000e+01	2.230538e-03	1.397954e-04	1.397954e-04
+9.500000e+01	1.150000e+02	1.548453e-03	1.040053e-04	1.040053e-04
+1.150000e+02	1.350000e+02	9.321410e-04	8.143763e-05	8.143763e-05
+1.350000e+02	1.600000e+02	4.432548e-04	5.504913e-05	5.504913e-05
+1.600000e+02	2.000000e+02	2.128241e-04	2.870696e-05	2.870696e-05
+2.000000e+02	2.600000e+02	7.055312e-05	1.502722e-05	1.502722e-05
+2.600000e+02	5.000000e+02	8.235637e-06	3.230767e-06	3.230767e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260043_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260043_]
+ScaledBy=3.78834323698311456e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022841e-02	4.778224e-04	4.778224e-04
+4.000000e+01	6.000000e+01	1.041083e-02	2.791097e-04	2.791097e-04
+6.000000e+01	7.500000e+01	4.533589e-03	2.160888e-04	2.160888e-04
+7.500000e+01	9.500000e+01	2.217857e-03	1.382606e-04	1.382606e-04
+9.500000e+01	1.150000e+02	1.530804e-03	1.032571e-04	1.032571e-04
+1.150000e+02	1.350000e+02	9.164140e-04	7.970971e-05	7.970971e-05
+1.350000e+02	1.600000e+02	4.513692e-04	5.464287e-05	5.464287e-05
+1.600000e+02	2.000000e+02	2.143495e-04	2.829830e-05	2.829830e-05
+2.000000e+02	2.600000e+02	6.898675e-05	1.463035e-05	1.463035e-05
+2.600000e+02	5.000000e+02	7.968358e-06	3.141885e-06	3.141885e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260042_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260042_]
+ScaledBy=3.77021318932125584e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019269e-02	4.783950e-04	4.783950e-04
+4.000000e+01	6.000000e+01	1.039708e-02	2.810263e-04	2.810263e-04
+6.000000e+01	7.500000e+01	4.551837e-03	2.177104e-04	2.177104e-04
+7.500000e+01	9.500000e+01	2.227431e-03	1.396943e-04	1.396943e-04
+9.500000e+01	1.150000e+02	1.547562e-03	1.043652e-04	1.043652e-04
+1.150000e+02	1.350000e+02	9.250715e-04	8.080823e-05	8.080823e-05
+1.350000e+02	1.600000e+02	4.447068e-04	5.504794e-05	5.504794e-05
+1.600000e+02	2.000000e+02	2.146769e-04	2.879394e-05	2.879394e-05
+2.000000e+02	2.600000e+02	7.076555e-05	1.497779e-05	1.497779e-05
+2.600000e+02	5.000000e+02	8.230613e-06	3.261697e-06	3.261697e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260041_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260041_]
+ScaledBy=3.78956201481711955e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.028727e-02	4.789731e-04	4.789731e-04
+4.000000e+01	6.000000e+01	1.034949e-02	2.804100e-04	2.804100e-04
+6.000000e+01	7.500000e+01	4.536503e-03	2.169123e-04	2.169123e-04
+7.500000e+01	9.500000e+01	2.221690e-03	1.388917e-04	1.388917e-04
+9.500000e+01	1.150000e+02	1.541079e-03	1.037354e-04	1.037354e-04
+1.150000e+02	1.350000e+02	9.054540e-04	7.955801e-05	7.955801e-05
+1.350000e+02	1.600000e+02	4.523964e-04	5.440300e-05	5.440300e-05
+1.600000e+02	2.000000e+02	2.122885e-04	2.831302e-05	2.831302e-05
+2.000000e+02	2.600000e+02	6.840870e-05	1.460132e-05	1.460132e-05
+2.600000e+02	5.000000e+02	8.112308e-06	3.122677e-06	3.122677e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260040_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260040_]
+ScaledBy=3.78144508055780568e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023634e-02	4.784435e-04	4.784435e-04
+4.000000e+01	6.000000e+01	1.037053e-02	2.789575e-04	2.789575e-04
+6.000000e+01	7.500000e+01	4.543805e-03	2.170569e-04	2.170569e-04
+7.500000e+01	9.500000e+01	2.227696e-03	1.391890e-04	1.391890e-04
+9.500000e+01	1.150000e+02	1.547386e-03	1.037013e-04	1.037013e-04
+1.150000e+02	1.350000e+02	9.165040e-04	7.997762e-05	7.997762e-05
+1.350000e+02	1.600000e+02	4.448676e-04	5.458794e-05	5.458794e-05
+1.600000e+02	2.000000e+02	2.149414e-04	2.861131e-05	2.861131e-05
+2.000000e+02	2.600000e+02	6.955283e-05	1.479045e-05	1.479045e-05
+2.600000e+02	5.000000e+02	8.255296e-06	3.191711e-06	3.191711e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260039_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260039_]
+ScaledBy=3.77667739329284186e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.018294e-02	4.783684e-04	4.783684e-04
+4.000000e+01	6.000000e+01	1.038844e-02	2.799566e-04	2.799566e-04
+6.000000e+01	7.500000e+01	4.555992e-03	2.182237e-04	2.182237e-04
+7.500000e+01	9.500000e+01	2.227446e-03	1.399637e-04	1.399637e-04
+9.500000e+01	1.150000e+02	1.549703e-03	1.050707e-04	1.050707e-04
+1.150000e+02	1.350000e+02	9.171550e-04	8.075655e-05	8.075655e-05
+1.350000e+02	1.600000e+02	4.599208e-04	5.569021e-05	5.569021e-05
+1.600000e+02	2.000000e+02	2.170170e-04	2.895364e-05	2.895364e-05
+2.000000e+02	2.600000e+02	6.887648e-05	1.488154e-05	1.488154e-05
+2.600000e+02	5.000000e+02	8.479729e-06	3.238447e-06	3.238447e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260038_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260038_]
+ScaledBy=3.74445074059362145e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023328e-02	4.781210e-04	4.781210e-04
+4.000000e+01	6.000000e+01	1.038509e-02	2.792345e-04	2.792345e-04
+6.000000e+01	7.500000e+01	4.542997e-03	2.172643e-04	2.172643e-04
+7.500000e+01	9.500000e+01	2.222008e-03	1.393382e-04	1.393382e-04
+9.500000e+01	1.150000e+02	1.548778e-03	1.042117e-04	1.042117e-04
+1.150000e+02	1.350000e+02	9.147825e-04	8.020901e-05	8.020901e-05
+1.350000e+02	1.600000e+02	4.483532e-04	5.473121e-05	5.473121e-05
+1.600000e+02	2.000000e+02	2.127550e-04	2.848768e-05	2.848768e-05
+2.000000e+02	2.600000e+02	6.874618e-05	1.467791e-05	1.467791e-05
+2.600000e+02	5.000000e+02	8.052017e-06	3.151572e-06	3.151572e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260037_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260037_]
+ScaledBy=3.68754051516458417e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.018461e-02	4.798125e-04	4.798125e-04
+4.000000e+01	6.000000e+01	1.037868e-02	2.814321e-04	2.814321e-04
+6.000000e+01	7.500000e+01	4.557869e-03	2.190530e-04	2.190530e-04
+7.500000e+01	9.500000e+01	2.236501e-03	1.413284e-04	1.413284e-04
+9.500000e+01	1.150000e+02	1.545152e-03	1.056571e-04	1.056571e-04
+1.150000e+02	1.350000e+02	9.279220e-04	8.181355e-05	8.181355e-05
+1.350000e+02	1.600000e+02	4.534468e-04	5.581704e-05	5.581704e-05
+1.600000e+02	2.000000e+02	2.154804e-04	2.927173e-05	2.927173e-05
+2.000000e+02	2.600000e+02	7.057523e-05	1.508571e-05	1.508571e-05
+2.600000e+02	5.000000e+02	8.269638e-06	3.331709e-06	3.331709e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260036_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260036_]
+ScaledBy=3.76700548992122981e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026963e-02	4.780809e-04	4.780809e-04
+4.000000e+01	6.000000e+01	1.035936e-02	2.787229e-04	2.787229e-04
+6.000000e+01	7.500000e+01	4.534481e-03	2.167198e-04	2.167198e-04
+7.500000e+01	9.500000e+01	2.220407e-03	1.389400e-04	1.389400e-04
+9.500000e+01	1.150000e+02	1.538665e-03	1.035740e-04	1.035740e-04
+1.150000e+02	1.350000e+02	9.185445e-04	8.006146e-05	8.006146e-05
+1.350000e+02	1.600000e+02	4.511092e-04	5.474998e-05	5.474998e-05
+1.600000e+02	2.000000e+02	2.123430e-04	2.847407e-05	2.847407e-05
+2.000000e+02	2.600000e+02	6.962710e-05	1.473225e-05	1.473225e-05
+2.600000e+02	5.000000e+02	7.924004e-06	3.174746e-06	3.174746e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260035_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260035_]
+ScaledBy=3.58447300251335402e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.020452e-02	4.788828e-04	4.788828e-04
+4.000000e+01	6.000000e+01	1.036162e-02	2.800438e-04	2.800438e-04
+6.000000e+01	7.500000e+01	4.551451e-03	2.187387e-04	2.187387e-04
+7.500000e+01	9.500000e+01	2.226641e-03	1.407108e-04	1.407108e-04
+9.500000e+01	1.150000e+02	1.550488e-03	1.051648e-04	1.051648e-04
+1.150000e+02	1.350000e+02	9.280130e-04	8.131405e-05	8.131405e-05
+1.350000e+02	1.600000e+02	4.599236e-04	5.605991e-05	5.605991e-05
+1.600000e+02	2.000000e+02	2.149319e-04	2.928980e-05	2.928980e-05
+2.000000e+02	2.600000e+02	7.055262e-05	1.516898e-05	1.516898e-05
+2.600000e+02	5.000000e+02	8.224658e-06	3.331543e-06	3.331543e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260034_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260034_]
+ScaledBy=3.81779481230627282e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.031194e-02	4.789125e-04	4.789125e-04
+4.000000e+01	6.000000e+01	1.037136e-02	2.792210e-04	2.792210e-04
+6.000000e+01	7.500000e+01	4.527092e-03	2.162806e-04	2.162806e-04
+7.500000e+01	9.500000e+01	2.205911e-03	1.380603e-04	1.380603e-04
+9.500000e+01	1.150000e+02	1.538244e-03	1.032734e-04	1.032734e-04
+1.150000e+02	1.350000e+02	8.999535e-04	7.934998e-05	7.934998e-05
+1.350000e+02	1.600000e+02	4.423892e-04	5.390098e-05	5.390098e-05
+1.600000e+02	2.000000e+02	2.131268e-04	2.811668e-05	2.811668e-05
+2.000000e+02	2.600000e+02	6.689883e-05	1.444157e-05	1.444157e-05
+2.600000e+02	5.000000e+02	8.110946e-06	3.046280e-06	3.046280e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260033_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260033_]
+ScaledBy=3.77229769098486436e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026650e-02	4.781110e-04	4.781110e-04
+4.000000e+01	6.000000e+01	1.035572e-02	2.793657e-04	2.793657e-04
+6.000000e+01	7.500000e+01	4.541713e-03	2.173137e-04	2.173137e-04
+7.500000e+01	9.500000e+01	2.216794e-03	1.392590e-04	1.392590e-04
+9.500000e+01	1.150000e+02	1.541586e-03	1.038768e-04	1.038768e-04
+1.150000e+02	1.350000e+02	9.128780e-04	7.991298e-05	7.991298e-05
+1.350000e+02	1.600000e+02	4.540524e-04	5.496549e-05	5.496549e-05
+1.600000e+02	2.000000e+02	2.148470e-04	2.865565e-05	2.865565e-05
+2.000000e+02	2.600000e+02	6.846835e-05	1.474345e-05	1.474345e-05
+2.600000e+02	5.000000e+02	8.131025e-06	3.158513e-06	3.158513e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260032_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260032_]
+ScaledBy=3.71301767859374228e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023098e-02	4.786152e-04	4.786152e-04
+4.000000e+01	6.000000e+01	1.035340e-02	2.813657e-04	2.813657e-04
+6.000000e+01	7.500000e+01	4.551506e-03	2.178680e-04	2.178680e-04
+7.500000e+01	9.500000e+01	2.220645e-03	1.396826e-04	1.396826e-04
+9.500000e+01	1.150000e+02	1.546569e-03	1.044716e-04	1.044716e-04
+1.150000e+02	1.350000e+02	9.183635e-04	8.069453e-05	8.069453e-05
+1.350000e+02	1.600000e+02	4.633752e-04	5.621412e-05	5.621412e-05
+1.600000e+02	2.000000e+02	2.162907e-04	2.885703e-05	2.885703e-05
+2.000000e+02	2.600000e+02	6.868300e-05	1.486700e-05	1.486700e-05
+2.600000e+02	5.000000e+02	8.213113e-06	3.205615e-06	3.205615e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260031_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260031_]
+ScaledBy=3.73978394327617808e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024817e-02	4.772529e-04	4.772529e-04
+4.000000e+01	6.000000e+01	1.036576e-02	2.785188e-04	2.785188e-04
+6.000000e+01	7.500000e+01	4.544053e-03	2.169725e-04	2.169725e-04
+7.500000e+01	9.500000e+01	2.220299e-03	1.389299e-04	1.389299e-04
+9.500000e+01	1.150000e+02	1.542560e-03	1.037247e-04	1.037247e-04
+1.150000e+02	1.350000e+02	9.162615e-04	8.007843e-05	8.007843e-05
+1.350000e+02	1.600000e+02	4.496208e-04	5.447988e-05	5.447988e-05
+1.600000e+02	2.000000e+02	2.161031e-04	2.853813e-05	2.853813e-05
+2.000000e+02	2.600000e+02	6.858550e-05	1.471958e-05	1.471958e-05
+2.600000e+02	5.000000e+02	8.243167e-06	3.159735e-06	3.159735e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260030_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260030_]
+ScaledBy=3.72987571186896016e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026241e-02	4.785275e-04	4.785275e-04
+4.000000e+01	6.000000e+01	1.038822e-02	2.789568e-04	2.789568e-04
+6.000000e+01	7.500000e+01	4.529465e-03	2.165900e-04	2.165900e-04
+7.500000e+01	9.500000e+01	2.216149e-03	1.386733e-04	1.386733e-04
+9.500000e+01	1.150000e+02	1.545924e-03	1.032633e-04	1.032633e-04
+1.150000e+02	1.350000e+02	9.093165e-04	7.955311e-05	7.955311e-05
+1.350000e+02	1.600000e+02	4.451368e-04	5.434437e-05	5.434437e-05
+1.600000e+02	2.000000e+02	2.117853e-04	2.821790e-05	2.821790e-05
+2.000000e+02	2.600000e+02	6.812903e-05	1.454278e-05	1.454278e-05
+2.600000e+02	5.000000e+02	8.040867e-06	3.100785e-06	3.100785e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260029_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260029_]
+ScaledBy=3.68058449801915910e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019340e-02	4.799099e-04	4.799099e-04
+4.000000e+01	6.000000e+01	1.038146e-02	2.819050e-04	2.819050e-04
+6.000000e+01	7.500000e+01	4.553155e-03	2.189195e-04	2.189195e-04
+7.500000e+01	9.500000e+01	2.228953e-03	1.409904e-04	1.409904e-04
+9.500000e+01	1.150000e+02	1.556198e-03	1.053968e-04	1.053968e-04
+1.150000e+02	1.350000e+02	9.308390e-04	8.152970e-05	8.152970e-05
+1.350000e+02	1.600000e+02	4.444520e-04	5.583516e-05	5.583516e-05
+1.600000e+02	2.000000e+02	2.134601e-04	2.916065e-05	2.916065e-05
+2.000000e+02	2.600000e+02	7.046900e-05	1.510728e-05	1.510728e-05
+2.600000e+02	5.000000e+02	8.365054e-06	3.289889e-06	3.289889e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260028_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260028_]
+ScaledBy=3.69215546096954500e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019110e-02	4.791453e-04	4.791453e-04
+4.000000e+01	6.000000e+01	1.037043e-02	2.802048e-04	2.802048e-04
+6.000000e+01	7.500000e+01	4.560696e-03	2.191339e-04	2.191339e-04
+7.500000e+01	9.500000e+01	2.229330e-03	1.410270e-04	1.410270e-04
+9.500000e+01	1.150000e+02	1.550975e-03	1.056178e-04	1.056178e-04
+1.150000e+02	1.350000e+02	9.235345e-04	8.102358e-05	8.102358e-05
+1.350000e+02	1.600000e+02	4.557428e-04	5.568046e-05	5.568046e-05
+1.600000e+02	2.000000e+02	2.168456e-04	2.949317e-05	2.949317e-05
+2.000000e+02	2.600000e+02	6.995292e-05	1.512739e-05	1.512739e-05
+2.600000e+02	5.000000e+02	8.407267e-06	3.348659e-06	3.348659e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260027_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260027_]
+ScaledBy=3.60052249208662025e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.012619e-02	4.814947e-04	4.814947e-04
+4.000000e+01	6.000000e+01	1.036259e-02	2.824653e-04	2.824653e-04
+6.000000e+01	7.500000e+01	4.582855e-03	2.219637e-04	2.219637e-04
+7.500000e+01	9.500000e+01	2.234621e-03	1.433854e-04	1.433854e-04
+9.500000e+01	1.150000e+02	1.567705e-03	1.077474e-04	1.077474e-04
+1.150000e+02	1.350000e+02	9.355360e-04	8.288451e-05	8.288451e-05
+1.350000e+02	1.600000e+02	4.667388e-04	5.813298e-05	5.813298e-05
+1.600000e+02	2.000000e+02	2.171538e-04	3.046259e-05	3.046259e-05
+2.000000e+02	2.600000e+02	7.191245e-05	1.565472e-05	1.565472e-05
+2.600000e+02	5.000000e+02	8.561862e-06	3.583680e-06	3.583680e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260026_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260026_]
+ScaledBy=3.73494307200979581e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023027e-02	4.773910e-04	4.773910e-04
+4.000000e+01	6.000000e+01	1.037640e-02	2.786884e-04	2.786884e-04
+6.000000e+01	7.500000e+01	4.536996e-03	2.171045e-04	2.171045e-04
+7.500000e+01	9.500000e+01	2.226247e-03	1.390792e-04	1.390792e-04
+9.500000e+01	1.150000e+02	1.544969e-03	1.038079e-04	1.038079e-04
+1.150000e+02	1.350000e+02	9.162825e-04	8.017942e-05	8.017942e-05
+1.350000e+02	1.600000e+02	4.495096e-04	5.466278e-05	5.466278e-05
+1.600000e+02	2.000000e+02	2.163635e-04	2.858445e-05	2.858445e-05
+2.000000e+02	2.600000e+02	6.976723e-05	1.479282e-05	1.479282e-05
+2.600000e+02	5.000000e+02	8.263996e-06	3.209772e-06	3.209772e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260025_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260025_]
+ScaledBy=3.75060078110473882e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023051e-02	4.785579e-04	4.785579e-04
+4.000000e+01	6.000000e+01	1.036346e-02	2.792070e-04	2.792070e-04
+6.000000e+01	7.500000e+01	4.553240e-03	2.177105e-04	2.177105e-04
+7.500000e+01	9.500000e+01	2.226782e-03	1.397830e-04	1.397830e-04
+9.500000e+01	1.150000e+02	1.540275e-03	1.039871e-04	1.039871e-04
+1.150000e+02	1.350000e+02	9.251920e-04	8.065854e-05	8.065854e-05
+1.350000e+02	1.600000e+02	4.497164e-04	5.464471e-05	5.464471e-05
+1.600000e+02	2.000000e+02	2.149145e-04	2.880845e-05	2.880845e-05
+2.000000e+02	2.600000e+02	6.980568e-05	1.490660e-05	1.490660e-05
+2.600000e+02	5.000000e+02	8.121600e-06	3.213825e-06	3.213825e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260024_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260024_]
+ScaledBy=3.73661077866464407e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025944e-02	4.772383e-04	4.772383e-04
+4.000000e+01	6.000000e+01	1.038730e-02	2.780878e-04	2.780878e-04
+6.000000e+01	7.500000e+01	4.532810e-03	2.162587e-04	2.162587e-04
+7.500000e+01	9.500000e+01	2.217005e-03	1.381187e-04	1.381187e-04
+9.500000e+01	1.150000e+02	1.539247e-03	1.027685e-04	1.027685e-04
+1.150000e+02	1.350000e+02	9.088535e-04	7.937876e-05	7.937876e-05
+1.350000e+02	1.600000e+02	4.476296e-04	5.417050e-05	5.417050e-05
+1.600000e+02	2.000000e+02	2.142591e-04	2.816516e-05	2.816516e-05
+2.000000e+02	2.600000e+02	6.760337e-05	1.452654e-05	1.452654e-05
+2.600000e+02	5.000000e+02	8.139788e-06	3.106738e-06	3.106738e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260023_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260023_]
+ScaledBy=3.69011351785282623e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.030027e-02	4.777625e-04	4.777625e-04
+4.000000e+01	6.000000e+01	1.036742e-02	2.779506e-04	2.779506e-04
+6.000000e+01	7.500000e+01	4.526689e-03	2.155666e-04	2.155666e-04
+7.500000e+01	9.500000e+01	2.222080e-03	1.378510e-04	1.378510e-04
+9.500000e+01	1.150000e+02	1.530460e-03	1.026989e-04	1.026989e-04
+1.150000e+02	1.350000e+02	9.111435e-04	7.930733e-05	7.930733e-05
+1.350000e+02	1.600000e+02	4.376896e-04	5.408484e-05	5.408484e-05
+1.600000e+02	2.000000e+02	2.131052e-04	2.799795e-05	2.799795e-05
+2.000000e+02	2.600000e+02	6.837578e-05	1.446241e-05	1.446241e-05
+2.600000e+02	5.000000e+02	7.930200e-06	3.083958e-06	3.083958e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260022_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260022_]
+ScaledBy=3.78932626598247994e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022402e-02	4.785591e-04	4.785591e-04
+4.000000e+01	6.000000e+01	1.039139e-02	2.791170e-04	2.791170e-04
+6.000000e+01	7.500000e+01	4.545817e-03	2.169326e-04	2.169326e-04
+7.500000e+01	9.500000e+01	2.224141e-03	1.387723e-04	1.387723e-04
+9.500000e+01	1.150000e+02	1.537059e-03	1.037931e-04	1.037931e-04
+1.150000e+02	1.350000e+02	9.155370e-04	7.987331e-05	7.987331e-05
+1.350000e+02	1.600000e+02	4.539652e-04	5.447116e-05	5.447116e-05
+1.600000e+02	2.000000e+02	2.134556e-04	2.824545e-05	2.824545e-05
+2.000000e+02	2.600000e+02	6.904247e-05	1.468160e-05	1.468160e-05
+2.600000e+02	5.000000e+02	8.082888e-06	3.114819e-06	3.114819e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260021_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260021_]
+ScaledBy=3.73397564965031754e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025738e-02	4.781177e-04	4.781177e-04
+4.000000e+01	6.000000e+01	1.037298e-02	2.790450e-04	2.790450e-04
+6.000000e+01	7.500000e+01	4.539861e-03	2.168554e-04	2.168554e-04
+7.500000e+01	9.500000e+01	2.225212e-03	1.389930e-04	1.389930e-04
+9.500000e+01	1.150000e+02	1.548001e-03	1.035503e-04	1.035503e-04
+1.150000e+02	1.350000e+02	9.150345e-04	8.007699e-05	8.007699e-05
+1.350000e+02	1.600000e+02	4.336448e-04	5.574381e-05	5.574381e-05
+1.600000e+02	2.000000e+02	2.140124e-04	2.837507e-05	2.837507e-05
+2.000000e+02	2.600000e+02	6.935980e-05	1.472776e-05	1.472776e-05
+2.600000e+02	5.000000e+02	8.194925e-06	3.141309e-06	3.141309e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260020_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260020_]
+ScaledBy=3.67554589355618532e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025863e-02	4.790770e-04	4.790770e-04
+4.000000e+01	6.000000e+01	1.036501e-02	2.798850e-04	2.798850e-04
+6.000000e+01	7.500000e+01	4.536801e-03	2.173883e-04	2.173883e-04
+7.500000e+01	9.500000e+01	2.219939e-03	1.392918e-04	1.392918e-04
+9.500000e+01	1.150000e+02	1.537713e-03	1.043283e-04	1.043283e-04
+1.150000e+02	1.350000e+02	9.217025e-04	8.042369e-05	8.042369e-05
+1.350000e+02	1.600000e+02	4.525536e-04	5.460904e-05	5.460904e-05
+1.600000e+02	2.000000e+02	2.124982e-04	2.841604e-05	2.841604e-05
+2.000000e+02	2.600000e+02	6.841273e-05	1.467815e-05	1.467815e-05
+2.600000e+02	5.000000e+02	8.206521e-06	3.143054e-06	3.143054e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260019_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260019_]
+ScaledBy=3.78157269190334535e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.027334e-02	4.787305e-04	4.787305e-04
+4.000000e+01	6.000000e+01	1.036523e-02	2.790581e-04	2.790581e-04
+6.000000e+01	7.500000e+01	4.535952e-03	2.169925e-04	2.169925e-04
+7.500000e+01	9.500000e+01	2.213233e-03	1.390336e-04	1.390336e-04
+9.500000e+01	1.150000e+02	1.546666e-03	1.035934e-04	1.035934e-04
+1.150000e+02	1.350000e+02	9.087000e-04	7.965896e-05	7.965896e-05
+1.350000e+02	1.600000e+02	4.526096e-04	5.466686e-05	5.466686e-05
+1.600000e+02	2.000000e+02	2.120439e-04	2.839927e-05	2.839927e-05
+2.000000e+02	2.600000e+02	6.854955e-05	1.461995e-05	1.461995e-05
+2.600000e+02	5.000000e+02	7.947346e-06	3.108578e-06	3.108578e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260018_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260018_]
+ScaledBy=3.72065760756839885e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.021235e-02	4.807465e-04	4.807465e-04
+4.000000e+01	6.000000e+01	1.036501e-02	2.812129e-04	2.812129e-04
+6.000000e+01	7.500000e+01	4.550010e-03	2.197195e-04	2.197195e-04
+7.500000e+01	9.500000e+01	2.226862e-03	1.417307e-04	1.417307e-04
+9.500000e+01	1.150000e+02	1.547630e-03	1.060251e-04	1.060251e-04
+1.150000e+02	1.350000e+02	9.192510e-04	8.124043e-05	8.124043e-05
+1.350000e+02	1.600000e+02	4.634052e-04	5.733479e-05	5.733479e-05
+1.600000e+02	2.000000e+02	2.163557e-04	2.960933e-05	2.960933e-05
+2.000000e+02	2.600000e+02	6.916815e-05	1.506269e-05	1.506269e-05
+2.600000e+02	5.000000e+02	8.076858e-06	3.331849e-06	3.331849e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260017_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260017_]
+ScaledBy=3.60405879364080264e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.011851e-02	4.819408e-04	4.819408e-04
+4.000000e+01	6.000000e+01	1.036949e-02	2.830485e-04	2.830485e-04
+6.000000e+01	7.500000e+01	4.578272e-03	2.218388e-04	2.218388e-04
+7.500000e+01	9.500000e+01	2.244197e-03	1.436121e-04	1.436121e-04
+9.500000e+01	1.150000e+02	1.558412e-03	1.080524e-04	1.080524e-04
+1.150000e+02	1.350000e+02	9.407600e-04	8.312448e-05	8.312448e-05
+1.350000e+02	1.600000e+02	4.633228e-04	5.756988e-05	5.756988e-05
+1.600000e+02	2.000000e+02	2.177206e-04	3.059062e-05	3.059062e-05
+2.000000e+02	2.600000e+02	7.225562e-05	1.568744e-05	1.568744e-05
+2.600000e+02	5.000000e+02	8.630567e-06	3.620310e-06	3.620310e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260016_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260016_]
+ScaledBy=3.72628225492787441e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023465e-02	4.789717e-04	4.789717e-04
+4.000000e+01	6.000000e+01	1.037154e-02	2.795484e-04	2.795484e-04
+6.000000e+01	7.500000e+01	4.552053e-03	2.179725e-04	2.179725e-04
+7.500000e+01	9.500000e+01	2.220819e-03	1.398063e-04	1.398063e-04
+9.500000e+01	1.150000e+02	1.550514e-03	1.044817e-04	1.044817e-04
+1.150000e+02	1.350000e+02	9.175650e-04	8.051087e-05	8.051087e-05
+1.350000e+02	1.600000e+02	4.484488e-04	5.473627e-05	5.473627e-05
+1.600000e+02	2.000000e+02	2.127949e-04	2.869582e-05	2.869582e-05
+2.000000e+02	2.600000e+02	6.896578e-05	1.482783e-05	1.482783e-05
+2.600000e+02	5.000000e+02	8.151792e-06	3.194880e-06	3.194880e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260015_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260015_]
+ScaledBy=3.69271197199325715e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.021247e-02	4.797291e-04	4.797291e-04
+4.000000e+01	6.000000e+01	1.038225e-02	2.803920e-04	2.803920e-04
+6.000000e+01	7.500000e+01	4.553554e-03	2.183184e-04	2.183184e-04
+7.500000e+01	9.500000e+01	2.226530e-03	1.405490e-04	1.405490e-04
+9.500000e+01	1.150000e+02	1.542580e-03	1.052476e-04	1.052476e-04
+1.150000e+02	1.350000e+02	9.218590e-04	8.094112e-05	8.094112e-05
+1.350000e+02	1.600000e+02	4.506984e-04	5.506316e-05	5.506316e-05
+1.600000e+02	2.000000e+02	2.144311e-04	2.903602e-05	2.903602e-05
+2.000000e+02	2.600000e+02	6.998968e-05	1.491972e-05	1.491972e-05
+2.600000e+02	5.000000e+02	8.078337e-06	3.231543e-06	3.231543e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260014_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260014_]
+ScaledBy=3.62813556129682737e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.012551e-02	4.792209e-04	4.792209e-04
+4.000000e+01	6.000000e+01	1.036838e-02	2.809584e-04	2.809584e-04
+6.000000e+01	7.500000e+01	4.577620e-03	2.199657e-04	2.199657e-04
+7.500000e+01	9.500000e+01	2.243292e-03	1.418751e-04	1.418751e-04
+9.500000e+01	1.150000e+02	1.561836e-03	1.062295e-04	1.062295e-04
+1.150000e+02	1.350000e+02	9.390635e-04	8.230292e-05	8.230292e-05
+1.350000e+02	1.600000e+02	4.599600e-04	5.618196e-05	5.618196e-05
+1.600000e+02	2.000000e+02	2.172905e-04	2.972360e-05	2.972360e-05
+2.000000e+02	2.600000e+02	7.202773e-05	1.541282e-05	1.541282e-05
+2.600000e+02	5.000000e+02	8.590758e-06	3.420293e-06	3.420293e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260013_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260013_]
+ScaledBy=3.66741855431447017e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.019032e-02	4.785159e-04	4.785159e-04
+4.000000e+01	6.000000e+01	1.036263e-02	2.799533e-04	2.799533e-04
+6.000000e+01	7.500000e+01	4.561022e-03	2.184168e-04	2.184168e-04
+7.500000e+01	9.500000e+01	2.237073e-03	1.403924e-04	1.403924e-04
+9.500000e+01	1.150000e+02	1.547730e-03	1.046915e-04	1.046915e-04
+1.150000e+02	1.350000e+02	9.318075e-04	8.166877e-05	8.166877e-05
+1.350000e+02	1.600000e+02	4.455444e-04	5.537006e-05	5.537006e-05
+1.600000e+02	2.000000e+02	2.175488e-04	2.924267e-05	2.924267e-05
+2.000000e+02	2.600000e+02	7.232213e-05	1.529322e-05	1.529322e-05
+2.600000e+02	5.000000e+02	8.390675e-06	3.370989e-06	3.370989e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260012_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260012_]
+ScaledBy=3.72975070482701055e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023324e-02	4.791092e-04	4.791092e-04
+4.000000e+01	6.000000e+01	1.038611e-02	2.813940e-04	2.813940e-04
+6.000000e+01	7.500000e+01	4.543248e-03	2.170058e-04	2.170058e-04
+7.500000e+01	9.500000e+01	2.225135e-03	1.392961e-04	1.392961e-04
+9.500000e+01	1.150000e+02	1.543949e-03	1.041573e-04	1.041573e-04
+1.150000e+02	1.350000e+02	9.227075e-04	8.062025e-05	8.062025e-05
+1.350000e+02	1.600000e+02	4.369072e-04	5.555751e-05	5.555751e-05
+1.600000e+02	2.000000e+02	2.141055e-04	2.864018e-05	2.864018e-05
+2.000000e+02	2.600000e+02	7.033645e-05	1.484396e-05	1.484396e-05
+2.600000e+02	5.000000e+02	8.005192e-06	3.204435e-06	3.204435e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260011_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260011_]
+ScaledBy=3.77885192731450791e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.011140e-02	4.792152e-04	4.792152e-04
+4.000000e+01	6.000000e+01	1.041584e-02	2.830891e-04	2.830891e-04
+6.000000e+01	7.500000e+01	4.569758e-03	2.191404e-04	2.191404e-04
+7.500000e+01	9.500000e+01	2.236782e-03	1.411256e-04	1.411256e-04
+9.500000e+01	1.150000e+02	1.556360e-03	1.057109e-04	1.057109e-04
+1.150000e+02	1.350000e+02	9.379570e-04	8.177626e-05	8.177626e-05
+1.350000e+02	1.600000e+02	4.487168e-04	5.634488e-05	5.634488e-05
+1.600000e+02	2.000000e+02	2.177196e-04	2.944683e-05	2.944683e-05
+2.000000e+02	2.600000e+02	7.210225e-05	1.534830e-05	1.534830e-05
+2.600000e+02	5.000000e+02	8.474833e-06	3.340940e-06	3.340940e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260010_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260010_]
+ScaledBy=3.67900338272182052e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.015779e-02	4.774059e-04	4.774059e-04
+4.000000e+01	6.000000e+01	1.039136e-02	2.798831e-04	2.798831e-04
+6.000000e+01	7.500000e+01	4.560249e-03	2.181016e-04	2.181016e-04
+7.500000e+01	9.500000e+01	2.232103e-03	1.400152e-04	1.400152e-04
+9.500000e+01	1.150000e+02	1.551399e-03	1.048798e-04	1.048798e-04
+1.150000e+02	1.350000e+02	9.340895e-04	8.140023e-05	8.140023e-05
+1.350000e+02	1.600000e+02	4.576076e-04	5.570989e-05	5.570989e-05
+1.600000e+02	2.000000e+02	2.158020e-04	2.901800e-05	2.901800e-05
+2.000000e+02	2.600000e+02	6.990333e-05	1.503165e-05	1.503165e-05
+2.600000e+02	5.000000e+02	8.312163e-06	3.294836e-06	3.294836e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260009_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260009_]
+ScaledBy=3.70619221309409150e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.025805e-02	4.800669e-04	4.800669e-04
+4.000000e+01	6.000000e+01	1.034073e-02	2.825867e-04	2.825867e-04
+6.000000e+01	7.500000e+01	4.550478e-03	2.179936e-04	2.179936e-04
+7.500000e+01	9.500000e+01	2.227117e-03	1.399328e-04	1.399328e-04
+9.500000e+01	1.150000e+02	1.537435e-03	1.048672e-04	1.048672e-04
+1.150000e+02	1.350000e+02	9.172830e-04	8.047896e-05	8.047896e-05
+1.350000e+02	1.600000e+02	4.571720e-04	5.523941e-05	5.523941e-05
+1.600000e+02	2.000000e+02	2.152254e-04	2.893597e-05	2.893597e-05
+2.000000e+02	2.600000e+02	6.910720e-05	1.487182e-05	1.487182e-05
+2.600000e+02	5.000000e+02	8.106937e-06	3.260650e-06	3.260650e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260008_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260008_]
+ScaledBy=3.72250794383824140e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023016e-02	4.796194e-04	4.796194e-04
+4.000000e+01	6.000000e+01	1.037665e-02	2.803817e-04	2.803817e-04
+6.000000e+01	7.500000e+01	4.550034e-03	2.183087e-04	2.183087e-04
+7.500000e+01	9.500000e+01	2.221635e-03	1.404350e-04	1.404350e-04
+9.500000e+01	1.150000e+02	1.543817e-03	1.052051e-04	1.052051e-04
+1.150000e+02	1.350000e+02	9.208965e-04	8.090088e-05	8.090088e-05
+1.350000e+02	1.600000e+02	4.517700e-04	5.552365e-05	5.552365e-05
+1.600000e+02	2.000000e+02	2.132196e-04	2.907150e-05	2.907150e-05
+2.000000e+02	2.600000e+02	6.911085e-05	1.489833e-05	1.489833e-05
+2.600000e+02	5.000000e+02	7.985950e-06	3.249165e-06	3.249165e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260007_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260007_]
+ScaledBy=3.71979751038862497e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.026476e-02	4.780284e-04	4.780284e-04
+4.000000e+01	6.000000e+01	1.036363e-02	2.796475e-04	2.796475e-04
+6.000000e+01	7.500000e+01	4.538263e-03	2.170958e-04	2.170958e-04
+7.500000e+01	9.500000e+01	2.218581e-03	1.390147e-04	1.390147e-04
+9.500000e+01	1.150000e+02	1.540858e-03	1.038137e-04	1.038137e-04
+1.150000e+02	1.350000e+02	9.057045e-04	7.982301e-05	7.982301e-05
+1.350000e+02	1.600000e+02	4.581920e-04	5.532422e-05	5.532422e-05
+1.600000e+02	2.000000e+02	2.143060e-04	2.849568e-05	2.849568e-05
+2.000000e+02	2.600000e+02	6.816822e-05	1.467893e-05	1.467893e-05
+2.600000e+02	5.000000e+02	8.075575e-06	3.167681e-06	3.167681e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260006_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260006_]
+ScaledBy=3.75693058815817355e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024995e-02	4.795692e-04	4.795692e-04
+4.000000e+01	6.000000e+01	1.036965e-02	2.800724e-04	2.800724e-04
+6.000000e+01	7.500000e+01	4.549817e-03	2.181992e-04	2.181992e-04
+7.500000e+01	9.500000e+01	2.219542e-03	1.401231e-04	1.401231e-04
+9.500000e+01	1.150000e+02	1.550133e-03	1.049182e-04	1.049182e-04
+1.150000e+02	1.350000e+02	9.114775e-04	8.037632e-05	8.037632e-05
+1.350000e+02	1.600000e+02	4.426580e-04	5.512157e-05	5.512157e-05
+1.600000e+02	2.000000e+02	2.134553e-04	2.898672e-05	2.898672e-05
+2.000000e+02	2.600000e+02	6.992878e-05	1.491300e-05	1.491300e-05
+2.600000e+02	5.000000e+02	8.072296e-06	3.256808e-06	3.256808e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260005_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260005_]
+ScaledBy=3.71525015838415802e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.013942e-02	4.776538e-04	4.776538e-04
+4.000000e+01	6.000000e+01	1.039481e-02	2.807522e-04	2.807522e-04
+6.000000e+01	7.500000e+01	4.567709e-03	2.190020e-04	2.190020e-04
+7.500000e+01	9.500000e+01	2.224979e-03	1.404217e-04	1.404217e-04
+9.500000e+01	1.150000e+02	1.556563e-03	1.055865e-04	1.055865e-04
+1.150000e+02	1.350000e+02	9.230980e-04	8.143356e-05	8.143356e-05
+1.350000e+02	1.600000e+02	4.743276e-04	5.885679e-05	5.885679e-05
+1.600000e+02	2.000000e+02	2.181198e-04	2.915929e-05	2.915929e-05
+2.000000e+02	2.600000e+02	6.900732e-05	1.506046e-05	1.506046e-05
+2.600000e+02	5.000000e+02	8.264492e-06	3.255098e-06	3.255098e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260004_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260004_]
+ScaledBy=3.75593586580918364e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023266e-02	4.774491e-04	4.774491e-04
+4.000000e+01	6.000000e+01	1.037559e-02	2.785022e-04	2.785022e-04
+6.000000e+01	7.500000e+01	4.546320e-03	2.171185e-04	2.171185e-04
+7.500000e+01	9.500000e+01	2.217744e-03	1.388935e-04	1.388935e-04
+9.500000e+01	1.150000e+02	1.540748e-03	1.038160e-04	1.038160e-04
+1.150000e+02	1.350000e+02	9.096845e-04	7.995366e-05	7.995366e-05
+1.350000e+02	1.600000e+02	4.594268e-04	5.591880e-05	5.591880e-05
+1.600000e+02	2.000000e+02	2.180496e-04	2.883355e-05	2.883355e-05
+2.000000e+02	2.600000e+02	6.822337e-05	1.473445e-05	1.473445e-05
+2.600000e+02	5.000000e+02	8.231167e-06	3.228109e-06	3.228109e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260003_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260003_]
+ScaledBy=3.67456012926111603e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.024613e-02	4.788094e-04	4.788094e-04
+4.000000e+01	6.000000e+01	1.038421e-02	2.799500e-04	2.799500e-04
+6.000000e+01	7.500000e+01	4.534877e-03	2.172726e-04	2.172726e-04
+7.500000e+01	9.500000e+01	2.217950e-03	1.395261e-04	1.395261e-04
+9.500000e+01	1.150000e+02	1.545043e-03	1.041980e-04	1.041980e-04
+1.150000e+02	1.350000e+02	9.211850e-04	8.040516e-05	8.040516e-05
+1.350000e+02	1.600000e+02	4.500584e-04	5.508908e-05	5.508908e-05
+1.600000e+02	2.000000e+02	2.107802e-04	2.872043e-05	2.872043e-05
+2.000000e+02	2.600000e+02	6.817592e-05	1.475901e-05	1.475901e-05
+2.600000e+02	5.000000e+02	7.971375e-06	3.223154e-06	3.223154e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260002_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260002_]
+ScaledBy=3.72832096315249160e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022667e-02	4.797610e-04	4.797610e-04
+4.000000e+01	6.000000e+01	1.035182e-02	2.804473e-04	2.804473e-04
+6.000000e+01	7.500000e+01	4.552225e-03	2.187373e-04	2.187373e-04
+7.500000e+01	9.500000e+01	2.233734e-03	1.410109e-04	1.410109e-04
+9.500000e+01	1.150000e+02	1.545807e-03	1.054766e-04	1.054766e-04
+1.150000e+02	1.350000e+02	9.244625e-04	8.109487e-05	8.109487e-05
+1.350000e+02	1.600000e+02	4.525912e-04	5.540280e-05	5.540280e-05
+1.600000e+02	2.000000e+02	2.139062e-04	2.927177e-05	2.927177e-05
+2.000000e+02	2.600000e+02	6.999828e-05	1.506992e-05	1.506992e-05
+2.600000e+02	5.000000e+02	8.316483e-06	3.321475e-06	3.321475e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260001_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260001_]
+ScaledBy=3.78404221377608109e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.016446e-02	4.786491e-04	4.786491e-04
+4.000000e+01	6.000000e+01	1.037530e-02	2.803774e-04	2.803774e-04
+6.000000e+01	7.500000e+01	4.561191e-03	2.189223e-04	2.189223e-04
+7.500000e+01	9.500000e+01	2.238235e-03	1.408961e-04	1.408961e-04
+9.500000e+01	1.150000e+02	1.561632e-03	1.052875e-04	1.052875e-04
+1.150000e+02	1.350000e+02	9.272435e-04	8.144893e-05	8.144893e-05
+1.350000e+02	1.600000e+02	4.567848e-04	5.574696e-05	5.574696e-05
+1.600000e+02	2.000000e+02	2.150055e-04	2.912435e-05	2.912435e-05
+2.000000e+02	2.600000e+02	7.054857e-05	1.507016e-05	1.507016e-05
+2.600000e+02	5.000000e+02	8.299667e-06	3.270702e-06	3.270702e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF10_PDF260000_]
+ScaledBy=3.72827957561448807e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022171e-02	4.780987e-04	4.780987e-04
+4.000000e+01	6.000000e+01	1.037388e-02	2.793048e-04	2.793048e-04
+6.000000e+01	7.500000e+01	4.548801e-03	2.177585e-04	2.177585e-04
+7.500000e+01	9.500000e+01	2.225313e-03	1.398021e-04	1.398021e-04
+9.500000e+01	1.150000e+02	1.546265e-03	1.044518e-04	1.044518e-04
+1.150000e+02	1.350000e+02	9.203960e-04	8.047253e-05	8.047253e-05
+1.350000e+02	1.600000e+02	4.516076e-04	5.495493e-05	5.495493e-05
+1.600000e+02	2.000000e+02	2.147591e-04	2.885285e-05	2.885285e-05
+2.000000e+02	2.600000e+02	6.954103e-05	1.487457e-05	1.487457e-05
+2.600000e+02	5.000000e+02	8.181296e-06	3.233942e-06	3.233942e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF05_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR10_MUF05_PDF260000_]
+ScaledBy=3.59671729524205707e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.013425e-02	4.918540e-04	4.918540e-04
+4.000000e+01	6.000000e+01	1.044489e-02	2.898336e-04	2.898336e-04
+6.000000e+01	7.500000e+01	4.531423e-03	2.252419e-04	2.252419e-04
+7.500000e+01	9.500000e+01	2.211295e-03	1.467455e-04	1.467455e-04
+9.500000e+01	1.150000e+02	1.555406e-03	1.092975e-04	1.092975e-04
+1.150000e+02	1.350000e+02	9.431035e-04	8.558579e-05	8.558579e-05
+1.350000e+02	1.600000e+02	4.570776e-04	5.799370e-05	5.799370e-05
+1.600000e+02	2.000000e+02	2.174909e-04	3.066804e-05	3.066804e-05
+2.000000e+02	2.600000e+02	6.989862e-05	1.582245e-05	1.582245e-05
+2.600000e+02	5.000000e+02	8.038429e-06	3.489705e-06	3.489705e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF20_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF20_PDF260000_]
+ScaledBy=3.46713116636704474e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.023110e-02	5.287393e-04	5.287393e-04
+4.000000e+01	6.000000e+01	1.034507e-02	3.046481e-04	3.046481e-04
+6.000000e+01	7.500000e+01	4.583577e-03	2.368886e-04	2.368886e-04
+7.500000e+01	9.500000e+01	2.232049e-03	1.520778e-04	1.520778e-04
+9.500000e+01	1.150000e+02	1.580868e-03	1.117312e-04	1.117312e-04
+1.150000e+02	1.350000e+02	8.986390e-04	9.842454e-05	9.842454e-05
+1.350000e+02	1.600000e+02	4.486600e-04	5.889297e-05	5.889297e-05
+1.600000e+02	2.000000e+02	2.098975e-04	3.017334e-05	3.017334e-05
+2.000000e+02	2.600000e+02	6.882578e-05	1.566759e-05	1.566759e-05
+2.600000e+02	5.000000e+02	7.290929e-06	3.338632e-06	3.338632e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF10_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF10_PDF260000_]
+ScaledBy=3.38233808435843900e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.015101e-02	5.393628e-04	5.393628e-04
+4.000000e+01	6.000000e+01	1.042234e-02	3.098233e-04	3.098233e-04
+6.000000e+01	7.500000e+01	4.558483e-03	2.428494e-04	2.428494e-04
+7.500000e+01	9.500000e+01	2.210113e-03	1.561582e-04	1.561582e-04
+9.500000e+01	1.150000e+02	1.591737e-03	1.157465e-04	1.157465e-04
+1.150000e+02	1.350000e+02	9.244120e-04	9.135194e-05	9.135194e-05
+1.350000e+02	1.600000e+02	4.533368e-04	6.132642e-05	6.132642e-05
+1.600000e+02	2.000000e+02	2.117216e-04	3.182782e-05	3.182782e-05
+2.000000e+02	2.600000e+02	6.887278e-05	1.649238e-05	1.649238e-05
+2.600000e+02	5.000000e+02	7.066546e-06	3.574910e-06	3.574910e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF05_PDF260000_]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[_MUR05_MUF05_PDF260000_]
+ScaledBy=3.28452940862491343e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.007031e-02	5.603004e-04	5.603004e-04
+4.000000e+01	6.000000e+01	1.050826e-02	3.224981e-04	3.224981e-04
+6.000000e+01	7.500000e+01	4.531489e-03	2.527237e-04	2.527237e-04
+7.500000e+01	9.500000e+01	2.186988e-03	1.644396e-04	1.644396e-04
+9.500000e+01	1.150000e+02	1.599467e-03	1.217433e-04	1.217433e-04
+1.150000e+02	1.350000e+02	9.494565e-04	9.267635e-05	9.267635e-05
+1.350000e+02	1.600000e+02	4.576712e-04	6.484053e-05	6.484053e-05
+1.600000e+02	2.000000e+02	2.136600e-04	3.414084e-05	3.414084e-05
+2.000000e+02	2.600000e+02	6.884453e-05	1.765224e-05	1.765224e-05
+2.600000e+02	5.000000e+02	6.745654e-06	3.883462e-06	3.883462e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[AUX_bare_not_for_analyses]
+LineColor=red!30
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt[AUX_bare_not_for_analyses]
+ScaledBy=-3.72827957561357084e-04
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022171e-02	4.780987e-04	4.780987e-04
+4.000000e+01	6.000000e+01	1.037388e-02	2.793048e-04	2.793048e-04
+6.000000e+01	7.500000e+01	4.548801e-03	2.177585e-04	2.177585e-04
+7.500000e+01	9.500000e+01	2.225313e-03	1.398021e-04	1.398021e-04
+9.500000e+01	1.150000e+02	1.546265e-03	1.044518e-04	1.044518e-04
+1.150000e+02	1.350000e+02	9.203960e-04	8.047253e-05	8.047253e-05
+1.350000e+02	1.600000e+02	4.516076e-04	5.495493e-05	5.495493e-05
+1.600000e+02	2.000000e+02	2.147591e-04	2.885285e-05	2.885285e-05
+2.000000e+02	2.600000e+02	6.954103e-05	1.487457e-05	1.487457e-05
+2.600000e+02	5.000000e+02	8.181296e-06	3.233942e-06	3.233942e-06
+# END HISTO1D
+
+
+# BEGIN HISTO1D //eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt
+LineColor=red
+LineStyle=solid
+Path=//eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/nlo_routine/tty_To_ttyy_modified/Rivet.yoda.gz/Ac_ttg_test/norm_sl_ph1_pt
+ScaledBy=3.72827957561448807e-03
+Title=Rivet
+# xlow	 xhigh	 val	 errminus	 errplus
+2.000000e+01	4.000000e+01	3.022171e-02	4.780987e-04	4.780987e-04
+4.000000e+01	6.000000e+01	1.037388e-02	2.793048e-04	2.793048e-04
+6.000000e+01	7.500000e+01	4.548801e-03	2.177585e-04	2.177585e-04
+7.500000e+01	9.500000e+01	2.225313e-03	1.398021e-04	1.398021e-04
+9.500000e+01	1.150000e+02	1.546265e-03	1.044518e-04	1.044518e-04
+1.150000e+02	1.350000e+02	9.203960e-04	8.047253e-05	8.047253e-05
+1.350000e+02	1.600000e+02	4.516076e-04	5.495493e-05	5.495493e-05
+1.600000e+02	2.000000e+02	2.147591e-04	2.885285e-05	2.885285e-05
+2.000000e+02	2.600000e+02	6.954103e-05	1.487457e-05	1.487457e-05
+2.600000e+02	5.000000e+02	8.181296e-06	3.233942e-06	3.233942e-06
+# END HISTO1D
+

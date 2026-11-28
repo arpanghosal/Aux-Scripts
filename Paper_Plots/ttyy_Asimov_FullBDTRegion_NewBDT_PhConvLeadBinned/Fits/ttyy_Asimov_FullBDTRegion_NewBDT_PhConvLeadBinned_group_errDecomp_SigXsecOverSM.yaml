@@ -1,0 +1,72 @@
+- Category: Background modelling
+  Impact: 0.012026065233265815
+  ImpactUp: 0.012607498449418287
+  ImpactDown: 0.011529790502917766
+- Category: Fake-photon background estimates
+  Impact: 0.059372606814840655
+  ImpactUp: 0.06224313886851838
+  ImpactDown: 0.0569225016586179
+- Category: JET
+  Impact: 0.09318211352415515
+  ImpactUp: 0.0976872592142323
+  ImpactDown: 0.08933680524039961
+- Category: Leptons
+  Impact: 0.013550039378484384
+  ImpactUp: 0.01420515331824848
+  ImpactDown: 0.012990875428486693
+- Category: Luminosity
+  Impact: 0.013559791630818338
+  ImpactUp: 0.014215377070057057
+  ImpactDown: 0.01300022523860007
+- Category: MET
+  Impact: 0.003849545209900227
+  ImpactUp: 0.004035662065970931
+  ImpactDown: 0.003690687597376945
+- Category: Photon
+  Impact: 0.060995281280249586
+  ImpactUp: 0.0639442659961149
+  ImpactDown: 0.058478213878509
+- Category: Pileup
+  Impact: 0.016301215360106265
+  ImpactUp: 0.01708934247318752
+  ImpactDown: 0.015628519752668144
+- Category: Prompt background normalisation
+  Impact: 0.03754908137555431
+  ImpactUp: 0.039364495039482236
+  ImpactDown: 0.03599955874508295
+- Category: b-tagging
+  Impact: 0.031169814363250437
+  ImpactUp: 0.03267680480946628
+  ImpactDown: 0.02988354234342703
+- Category: tty (dec.) normalisation
+  Impact: 0.001169435526408094
+  ImpactUp: 0.0012259751048997838
+  ImpactDown: 0.0011211769073776363
+- Category: tty decay modelling
+  Impact: 0.0032020857272104463
+  ImpactUp: 0.003356899372958675
+  ImpactDown: 0.0030699465611574482
+- Category: tty production Herwig7
+  Impact: 0.0020519778947657597
+  ImpactUp: 0.002151186412571499
+  ImpactDown: 0.0019672997596773063
+- Category: tty production modelling
+  Impact: 0.00274165120181819
+  ImpactUp: 0.002874203873446144
+  ImpactDown: 0.0026285125995821838
+- Category: ttyy modelling
+  Impact: 0.012180716921695459
+  ImpactUp: 0.012769627199284312
+  ImpactDown: 0.011678060243180273
+- Category: MC stat.
+  Impact: 0.023321478516734013
+  ImpactUp: 0.022359080572126572
+  ImpactDown: -0.02444901956997118
+- Category: Total syst.
+  Impact: 0.1407770709405739
+  ImpactUp: 0.13628577040904552
+  ImpactDown: -0.14636701044070077
+- Category: Stat unc.
+  Impact: 0.1646953073799191
+  ImpactUp: 0.18170799745915467
+  ImpactDown: -0.14739414390628927

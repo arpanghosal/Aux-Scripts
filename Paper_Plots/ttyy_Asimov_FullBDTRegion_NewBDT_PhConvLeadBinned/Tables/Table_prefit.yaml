@@ -1,0 +1,20 @@
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 69.1111381142783
+      Error: 4.917702542705526
+    - Sample: "h-fake #gamma"
+      Yield: 13.329050411527115
+      Error: 4.129152292241143
+    - Sample: "e-fake #gamma"
+      Yield: 24.582085285216152
+      Error: 4.377318143598926
+    - Sample: "t#bar{t}#gamma (prompt #gamma)"
+      Yield: 2.369542523171055
+      Error: 0.4248904085492591
+    - Sample: "Other #gamma"
+      Yield: 15.31622442153428
+      Error: 3.476536690830239
+    - Sample: Total
+      Yield: 124.7080407557269
+      Error: 11.559415337601937

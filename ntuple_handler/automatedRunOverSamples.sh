@@ -1,5 +1,4 @@
 #!/bin/bash
-
 # List of arguments
 ARGS=("Vgamma" "Wty_nominal" "diboson" "singletop_schan" "singletop_tchan" "ttH346189" "ttV")
 

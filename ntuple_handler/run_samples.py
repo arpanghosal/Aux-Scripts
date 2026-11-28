@@ -27,7 +27,7 @@ def modify_config_file(argument):
     except Exception as e:
         print(f"An error occurred: {e}")
 
-# To use with command line arguments, you would call the function as follows:
+# To use with args, Call the function as follows:
 # modify_config_file(sys.argv[1]) if len(sys.argv) > 1 else print("No argument provided")
 
 if len(sys.argv) > 1:

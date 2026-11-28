@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2025-4-11
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="ttyy_Asimov_FullBDTRegion_NewBDT_PhConvLeadBinned/RooStats/ttyy_Asimov_FullBDTRegion_NewBDT_PhConvLeadBinned" >
+
+
+  <Input>./ttyy_Asimov_FullBDTRegion_NewBDT_PhConvLeadBinned/RooStats//ttyy_Asimov_FullBDTRegion_NewBDT_PhConvLeadBinned_BDT_Output70_BinnedLead.xml</Input>
+
+  <Measurement Name="ttyy_Asimov_FullBDTRegion_NewBDT_PhConvLeadBinned" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>SigXsecOverSM</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>
